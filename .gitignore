@@ -1,0 +1,6 @@
+data/raw/gene2pubmed.gz
+data/raw/gene_info.gz
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
