@@ -10,7 +10,7 @@ message: >-
 type: software
 authors:
   - given-names: Alireza
-    family-names: Alinejad
+    family-names: Alinejad Lashkariani
 repository-code: https://github.com/alinejad-a/adc-label-audit
 url: https://alinejad-a.github.io/adc-label-audit/
 abstract: >-
