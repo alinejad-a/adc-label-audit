@@ -24,7 +24,7 @@ This is an audit of an evaluation metric. No ranking method was run here, and no
 | Offer a fix | An attention-matched AUC on which a citation-only ranking scores exactly 0.5. |
 | Test the fix where it was not tuned | Seventeen simple signals scored across three drug classes, split into blood and solid tumours, tested forward in time and against a negative control, with intervals and a correction for the number of signals tested. |
 | Make it usable | `python src/score_list.py my_genes.txt` checks any gene list against attention, offline. The live demo runs the same check, and the matched metric itself, in the browser. |
-| Make it checkable | 39 unit tests run on every push, pinned versions, one command, and a frozen snapshot of every downloaded input. |
+| Make it checkable | 39 unit tests run on every push, pinned versions, one command, and a frozen snapshot of every downloaded input that rebuilds the numbers exactly. |
 
 ## Results in short
 
@@ -74,7 +74,7 @@ python src/run_all.py        # every step, in order
 pytest                       # 39 tests, no network needed
 ```
 
-The first run downloads NCBI `gene2pubmed` (about 300 MB) and makes a few thousand API requests; allow fifteen minutes. The sources drift, so a fresh run can differ from the published numbers by a few counts. To rebuild them exactly, download `snapshot.tar.gz` from the [latest release](https://github.com/alinejad-a/adc-label-audit/releases/latest) into the repository root and run `python src/snapshot.py restore` first. All results land in `results/results.json`, the source of every number here and on the live demo.
+The first run downloads NCBI `gene2pubmed` (about 300 MB) and makes a few thousand API requests; allow fifteen minutes. The sources drift, so a fresh run can differ from the published numbers by a few counts. Rebuilding them exactly needs the frozen snapshot of the downloaded inputs, `snapshot.tar.gz` (38 MB), which is too large to upload to the repository through the browser: it is attached to the repository's release when there is one, and otherwise available on request. Put it in the repository root and run `python src/snapshot.py restore` first. All results land in `results/results.json`, the source of every number here and on the live demo.
 
 ## What is borrowed and what is new
 
