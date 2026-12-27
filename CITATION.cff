@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: >-
+  Does "recovers known ADC targets" measure biology, or citations?
+  An audit of the label set behind antibody-drug conjugate target
+  prioritisation benchmarks
+message: >-
+  If you refer to this audit, please cite it as below. For the
+  underlying data, cite NCBI, UniProt, ClinicalTrials.gov, ChEMBL
+  and Open Targets directly.
+type: software
+authors:
+  - given-names: Alireza
+    family-names: Alinejad
+repository-code: https://github.com/alinejad-a/adc-label-audit
+url: https://alinejad-a.github.io/adc-label-audit/
+abstract: >-
+  Methods that prioritise antibody-drug conjugate targets are judged
+  on how well they recover known targets. This audit runs that
+  benchmark with the biology removed, ranking the human cell-surface
+  proteome by the number of PubMed records NCBI links to each gene.
+  Attention alone reaches ROC-AUC 0.808 on a hand-assembled label set
+  and 0.890 on one derived by rule from ClinicalTrials.gov and ChEMBL.
+  The rule-built set scores higher because ChEMBL has no target
+  annotation for the newest ADCs, and those are the least-studied
+  genes, so automated curation concentrates the bias rather than
+  removing it. Open Targets does not repair the gap: its drug records
+  are a subset of ChEMBL's.
+keywords:
+  - antibody-drug conjugates
+  - target prioritisation
+  - benchmarking
+  - evaluation metrics
+  - reproducibility
+  - computational biology
+license: MIT
+date-released: '2026-12-27'

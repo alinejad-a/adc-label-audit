@@ -1,0 +1,32 @@
+{
+ "run_utc": "2026-12-27T15:28:24+00:00",
+ "uniprot_release": "2026_04",
+ "uniprot_release_date": "04-November-2026",
+ "gene2pubmed.gz": {
+  "bytes": 295906409,
+  "sha256": "3b3cf98d6194a6a3",
+  "mtime_utc": "2026-12-27T14:09:42+00:00"
+ },
+ "gene_info.gz": {
+  "bytes": 5186658,
+  "sha256": "7f3874469e169e06",
+  "mtime_utc": "2026-12-27T14:16:12+00:00"
+ },
+ "ct_adc_drugs.json": {
+  "bytes": 30537,
+  "sha256": "5e8813a714246cac",
+  "mtime_utc": "2026-12-27T14:54:40+00:00"
+ },
+ "counts": {
+  "adc_names_raw": 47,
+  "adc_entities_deduped": 43,
+  "drugs_mapped_to_target": 31,
+  "target_genes_v1": 24,
+  "surfaceome_background": 4055
+ },
+ "headline": {
+  "v0_hand_n54_auc": 0.808,
+  "v1_gap_closed_n31_auc": 0.859,
+  "v1_chembl_n24_auc": 0.89
+ }
+}

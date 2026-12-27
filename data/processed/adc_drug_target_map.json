@@ -1,0 +1,349 @@
+{
+ "records": [
+  {
+   "drug": "brentuximab vedotin",
+   "chembl": "CHEMBL1742994",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL2364161",
+   "gene": "TNFRSF8",
+   "n_trials": 179,
+   "phases": "EARLY_PHASE1;NA;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "trastuzumab deruxtecan",
+   "chembl": "CHEMBL4297844",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL1824",
+   "gene": "ERBB2",
+   "n_trials": 145,
+   "phases": "EARLY_PHASE1;NA;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "sacituzumab govitecan",
+   "chembl": "CHEMBL3545262",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL3856163",
+   "gene": "TACSTD2",
+   "n_trials": 136,
+   "phases": "EARLY_PHASE1;NA;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "trastuzumab emtansine",
+   "chembl": "CHEMBL1743082",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL1824",
+   "gene": "ERBB2",
+   "n_trials": 95,
+   "phases": "EARLY_PHASE1;NA;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "disitamab vedotin",
+   "chembl": "CHEMBL5095273",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL1824",
+   "gene": "ERBB2",
+   "n_trials": 89,
+   "phases": "EARLY_PHASE1;NA;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "polatuzumab vedotin",
+   "chembl": "CHEMBL3301582",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL3712852",
+   "gene": "CD79B",
+   "n_trials": 88,
+   "phases": "PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "enfortumab vedotin",
+   "chembl": "CHEMBL3301589",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL3712928",
+   "gene": "NECTIN4",
+   "n_trials": 84,
+   "phases": "NA;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "gemtuzumab ozogamicin",
+   "chembl": "CHEMBL1201506",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL1842",
+   "gene": "CD33",
+   "n_trials": 83,
+   "phases": "EARLY_PHASE1;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "belantamab mafodotin",
+   "chembl": "CHEMBL4298209",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL4523587",
+   "gene": "TNFRSF17",
+   "n_trials": 73,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "inotuzumab ozogamicin",
+   "chembl": "CHEMBL2108611",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL3218",
+   "gene": "CD22",
+   "n_trials": 68,
+   "phases": "NA;PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "datopotamab deruxtecan",
+   "chembl": "CHEMBL4297939",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL3856163",
+   "gene": "TACSTD2",
+   "n_trials": 31,
+   "phases": "PHASE1;PHASE2;PHASE3;PHASE4"
+  },
+  {
+   "drug": "loncastuximab tesirine",
+   "chembl": "CHEMBL4297778",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL3390821",
+   "gene": "CD19",
+   "n_trials": 31,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "mirvetuximab soravtansine",
+   "chembl": "CHEMBL3545132",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL2121",
+   "gene": "FOLR1",
+   "n_trials": 27,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "patritumab deruxtecan",
+   "chembl": "CHEMBL4594611",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL5838",
+   "gene": "ERBB3",
+   "n_trials": 18,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "rovalpituzumab tesirine",
+   "chembl": "CHEMBL3990011",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL4630888",
+   "gene": "DLL3",
+   "n_trials": 13,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "tisotumab vedotin",
+   "chembl": "CHEMBL4297841",
+   "max_phase": "4.0",
+   "target_chembl": "CHEMBL4081",
+   "gene": "F3",
+   "n_trials": 12,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "anetumab ravtansine",
+   "chembl": "CHEMBL2109629",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL3712878",
+   "gene": "MSLN",
+   "n_trials": 12,
+   "phases": "PHASE1;PHASE2"
+  },
+  {
+   "drug": "telisotuzumab vedotin",
+   "chembl": "CHEMBL3990032",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL3717",
+   "gene": "MET",
+   "n_trials": 8,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "glembatumumab vedotin",
+   "chembl": "CHEMBL1743028",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL3712919",
+   "gene": "GPNMB",
+   "n_trials": 7,
+   "phases": "EARLY_PHASE1;PHASE1;PHASE2"
+  },
+  {
+   "drug": "tusamitamab ravtansine",
+   "chembl": "CHEMBL4298098",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL3712881",
+   "gene": "CEACAM5",
+   "n_trials": 7,
+   "phases": "PHASE1;PHASE2"
+  },
+  {
+   "drug": "sigvotatug vedotin",
+   "chembl": "CHEMBL5314879",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL4876",
+   "gene": "ITGB6",
+   "n_trials": 5,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "ladiratuzumab vedotin",
+   "chembl": "CHEMBL4298101",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL4523581",
+   "gene": "SLC39A6",
+   "n_trials": 4,
+   "phases": "PHASE1;PHASE2"
+  },
+  {
+   "drug": "bivatuzumab mertansine",
+   "chembl": "CHEMBL2109288",
+   "max_phase": "1.0",
+   "target_chembl": "CHEMBL3232692",
+   "gene": "CD44",
+   "n_trials": 4,
+   "phases": "PHASE1"
+  },
+  {
+   "drug": "depatuxizumab mafodotin",
+   "chembl": "CHEMBL3707277",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL203",
+   "gene": "EGFR",
+   "n_trials": 3,
+   "phases": "PHASE2;PHASE3"
+  },
+  {
+   "drug": "trastuzumab duocarmazine",
+   "chembl": "CHEMBL4298178",
+   "max_phase": "3.0",
+   "target_chembl": "CHEMBL1824",
+   "gene": "ERBB2",
+   "n_trials": 3,
+   "phases": "PHASE1;PHASE2;PHASE3"
+  },
+  {
+   "drug": "denintuzumab mafodotin",
+   "chembl": "CHEMBL3545371",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL3390821",
+   "gene": "CD19",
+   "n_trials": 2,
+   "phases": "PHASE2"
+  },
+  {
+   "drug": "camidanlumab tesirine",
+   "chembl": "CHEMBL4297871",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL1778",
+   "gene": "IL2RA",
+   "n_trials": 2,
+   "phases": "PHASE1;PHASE2"
+  },
+  {
+   "drug": "lorvotuzumab mertansine",
+   "chembl": "CHEMBL1743037",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL3712938",
+   "gene": "NCAM1",
+   "n_trials": 2,
+   "phases": "PHASE2"
+  },
+  {
+   "drug": "pinatuzumab vedotin",
+   "chembl": "CHEMBL3301585",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL3218",
+   "gene": "CD22",
+   "n_trials": 1,
+   "phases": "PHASE1;PHASE2"
+  },
+  {
+   "drug": "enapotamab vedotin",
+   "chembl": "CHEMBL4297987",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL4895",
+   "gene": "AXL",
+   "n_trials": 1,
+   "phases": "PHASE1;PHASE2"
+  },
+  {
+   "drug": "labetuzumab govitecan",
+   "chembl": "CHEMBL3544923",
+   "max_phase": "2.0",
+   "target_chembl": "CHEMBL3712881",
+   "gene": "CEACAM5",
+   "n_trials": 1,
+   "phases": "PHASE1;PHASE2"
+  }
+ ],
+ "unmapped": [
+  [
+   "sacituzumab tirumotecan",
+   "CHEMBL5314875: no non-payload target"
+  ],
+  [
+   "becotatug vedotin",
+   "CHEMBL6068210: no non-payload target"
+  ],
+  [
+   "ifinatamab deruxtecan",
+   "CHEMBL5095331: no non-payload target"
+  ],
+  [
+   "zilovertamab vedotin",
+   "no ChEMBL molecule"
+  ],
+  [
+   "sonesitatug vedotin",
+   "CHEMBL6068297: no non-payload target"
+  ],
+  [
+   "raludotatug deruxtecan",
+   "CHEMBL5095329: no non-payload target"
+  ],
+  [
+   "upifitamab rilsodotin",
+   "no ChEMBL molecule"
+  ],
+  [
+   "vobramitamab duocarmazine",
+   "CHEMBL4594576: no non-payload target"
+  ],
+  [
+   "disitamb vedotin",
+   "no ChEMBL molecule"
+  ],
+  [
+   "felmetatug vedotin",
+   "CHEMBL6068249: no non-payload target"
+  ],
+  [
+   "distitamab vedotin",
+   "no ChEMBL molecule"
+  ],
+  [
+   "ozuriftamab vedotin",
+   "CHEMBL5095285: no non-payload target"
+  ],
+  [
+   "trastuzmab deruxtecan",
+   "no ChEMBL molecule"
+  ],
+  [
+   "trastzumab deruxtecan",
+   "no ChEMBL molecule"
+  ],
+  [
+   "cofetuzumab pelidotin",
+   "CHEMBL3989983: no non-payload target"
+  ],
+  [
+   "upifitimab rilsodotin",
+   "no ChEMBL molecule"
+  ]
+ ]
+}
