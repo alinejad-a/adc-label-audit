@@ -92,8 +92,8 @@ input[type=range]{width:300px;max-width:calc(100vw - 190px);accent-color:var(--v
 .val{font:400 1rem/1 var(--ui);min-width:92px;display:inline-block;font-variant-numeric:tabular-nums}
 textarea:focus,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,
 [tabindex]:focus-visible{outline:2px solid var(--vessel);outline-offset:2px}
-.readout{font:400 .95rem/1.5 var(--ui);margin:10px 0 0;max-width:62em}
-.readout:empty{display:none}
+.readout{font:400 .95rem/1.5 var(--ui);margin:10px 0 0;max-width:62em;min-height:3em;color:var(--muted)}
+.readout b{color:var(--found)}
 .swipe{margin:10px 0 0}
 .swipe[hidden]{display:none}
 .readout b{color:var(--found)}
@@ -290,7 +290,7 @@ was run here, and nothing on this page is a claim about which genes make good ta
       <datalist id="geneList"></datalist>
     </div>
   </div>
-  <p class="readout" id="findOut" aria-live="polite"></p>
+  <p class="readout" id="findOut" aria-live="polite">Select a target's dot in the chart, or type a gene symbol, to see where it ranks.</p>
   <div class="split">
     <div>
       <div id="stripWrap" class="chart"></div>
@@ -812,6 +812,7 @@ G.forEach((r, i) => {
   cum.bg[i + 1] = cum.bg[i] + (r[2] === 0 ? 1 : 0);
 });
 let mode = "v1", picked = null;
+const FIND_HINT = "Select a target's dot in the chart, or type a gene symbol, to see where it ranks.";
 const TOP_MIN = 10, TOP_MAX = 1500;
 const rocOf = m => {                               // ties in the count move the curve diagonally
   const P = cum[m][NG], B = cum.bg[NG], pts = [[0, 0]];
@@ -950,7 +951,7 @@ function fillRanking(){
 function pick(gi){
   picked = gi;
   const g = $("sPick");
-  if (gi == null) { g.innerHTML = ""; $("findOut").textContent = ""; return; }
+  if (gi == null) { g.innerHTML = ""; $("findOut").textContent = FIND_HINT; return; }
   const r = G[gi], p = strip.pos[gi];
   const right = p[0] < strip.W - 110;
   g.innerHTML = '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="8" fill="none" stroke="' + C.ink + '" stroke-width="2"/>' +
@@ -973,7 +974,7 @@ $("find").addEventListener("input", () => {
   if (!q) { pick(null); return; }
   if (q in INDEX) pick(INDEX[q]);
   else { picked = null; $("sPick").innerHTML = "";
-    $("findOut").textContent = q.length < 3 ? "" : q + " is not in the pool of " + fmt(NG) + " surface genes. Use the official symbol, such as ERBB2 for HER2."; }
+    $("findOut").textContent = q.length < 3 ? FIND_HINT : q + " is not in the pool of " + fmt(NG) + " surface genes. Use the official symbol, such as ERBB2 for HER2."; }
 });
 $("topn").addEventListener("input", update);
 $("reset").addEventListener("click", () => setN(300));
