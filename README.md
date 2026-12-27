@@ -1,14 +1,18 @@
-# Biology or citations?
+# Biology or citations? An audit of the ADC target benchmark
 
-Methods that prioritise antibody-drug conjugate (ADC) targets are usually judged on how well they recover the targets already in the clinic. This repository runs that benchmark with the biology removed: it ranks 4,112 human cell-surface genes by one number, the count of PubMed records linked to each gene, and asks how much of the benchmark that satisfies. The answer is most of it. It then builds a fairer version of the benchmark, shows what that version rewards, and gives you one command to run it on a list of your own.
+[![tests](https://github.com/alinejad-a/adc-label-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/alinejad-a/adc-label-audit/actions/workflows/tests.yml)
+[![python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](requirements.txt)
+[![licence MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
+Methods that prioritise antibody-drug conjugate (ADC) targets are usually judged on how many of the targets already in the clinic they recover. This repository runs that benchmark with the biology removed. It ranks 4,112 human cell-surface genes by one number, the count of PubMed records linked to each gene, and that alone reaches ROC-AUC 0.890. It then builds a fairer version of the benchmark, shows what that version rewards, and gives you one command to run it on a gene list of your own.
 
 **Live demo:** https://alinejad-a.github.io/adc-label-audit/
+
+[![Biology or citations? Citation count alone scores 0.89 on the standard benchmark and 0.50 once attention is held fixed.](docs/preview.png)](https://alinejad-a.github.io/adc-label-audit/)
 
 Built by Alireza Alinejad. Companion to [virtual-adc-demo](https://github.com/alinejad-a/virtual-adc-demo), a published ADC transport model run on real cell positions.
 
 This is an audit of an evaluation metric. No ranking method was run here, and nothing in this repository is a claim about which genes make good ADC targets.
-
-![Attention alone recovers known ADC targets](results/attention_bias_adc_targets.png)
 
 ## What it demonstrates
 
@@ -19,50 +23,33 @@ This is an audit of an evaluation metric. No ranking method was run here, and no
 | Ask whether the attention came first | Publications are counted up to each target's first registered trial, and a frozen literature is scored on the targets that came later. |
 | Offer a fix | An attention-matched AUC on which a citation-only ranking scores exactly 0.5. |
 | Test the fix where it was not tuned | Seventeen simple signals scored across three drug classes, split into blood and solid tumours, tested forward in time and against a negative control, with intervals and a correction for the number of signals tested. |
-| Make it usable | `python src/score_list.py my_genes.txt` checks any gene list against attention, offline. The live page does the same in the browser. |
-| Make it checkable | 35 unit tests, pinned versions, one command, and a frozen snapshot of every downloaded input. |
+| Make it usable | `python src/score_list.py my_genes.txt` checks any gene list against attention, offline. The live demo runs the same check, and the matched metric itself, in the browser. |
+| Make it checkable | 39 unit tests run on every push, pinned versions, one command, and a frozen snapshot of every downloaded input. |
 
 ## Results in short
 
-**Attention alone recovers the benchmark.** Ranking the surfaceome by publication count gives ROC-AUC 0.890 (0.850 to 0.925) on the 24 targets derived by rule, and 0.808 on 54 assembled by hand. The hand list scores lower because it reaches further into newer, less-studied targets, which the curated databases have not caught up with: ChEMBL has no target for 11 of 42 ADCs, and Open Targets recovers 0 of them.
+| Question | Answer |
+|---|---|
+| How far does counting papers get? | ROC-AUC **0.890** (0.850 to 0.925) on the 24 ADC targets derived by rule. |
+| Is that one label set? | No. Seven label sets across three drug classes score **0.81 to 0.89**. The hand-assembled list scores lowest because curated databases drop the newest, least-studied targets: ChEMBL has no target for 11 of 42 ADCs. |
+| Did the papers come before the trials? | Yes. At its first registered ADC trial the median target already sat at the **82nd percentile** for publications. The literature frozen in 2010 still forecasts the 48 targets first tried afterwards at ROC-AUC 0.745. |
+| What does a fairer test reward? | Compare each target only with equally studied genes, and a citation-only ranking scores exactly **0.500**. Generic cancer evidence falls to chance (0.45 to 0.54). Tissue-restricted expression, invisible on the raw benchmark (0.50 and 0.46), scores 0.65 and 0.67. |
+| Is that specific to ADC targets? | No. Small-molecule drug targets show it as strongly (0.70 to 0.73). What is specific is the tumour side: protein raised in tumour over matched normal scores **0.71** on solid-tumour targets and **0.27** on the control. |
+| Do published shortlists survive it? | The two checked here do: 8 and 7 known targets where attention alone would give 1.9 and 0.4. |
 
-**It is not an artefact of one label recipe or one drug class.**
+<p align="center">
+  <img src="results/biology_signals_tests.png" width="760" alt="Attention-matched AUC of fourteen biology signals on four tests: solid tumours, blood cancers, targets new from 2015, and small-molecule drug targets as a control. The four normal-tissue measures pass on all four. Tumour over matched normal passes on solid tumours and scores 0.27 on the control.">
+</p>
 
-| Labels | Targets | ROC-AUC, citations alone | 95% interval | Median percentile at first trial |
-|---|---|---|---|---|
-| ADC, rule-built from ChEMBL and trial text | 27 | 0.886 | 0.849 to 0.920 | 82 |
-| ADC, read from trial text alone | 36 | 0.851 | 0.803 to 0.892 | 84 |
-| Bispecific antibodies | 17 | 0.880 | 0.813 to 0.932 | 89 |
-| CAR-T cell therapies | 56 | 0.816 | 0.769 to 0.861 | 86 |
+*Attention-matched AUC of each biology signal on three harder tests and a control. Filled points pass a Holm correction across the 14 signals in their panel. The four tissue measures pass everywhere, the control included. Tumour over matched normal passes on solid tumours and falls to 0.27 on the control.*
 
-For ADCs the percentile is taken over all 56 dated known targets, rule-built and hand-assembled.
+**The fairer test.** Each known target is compared only with the ten background genes just below it in publication count and the ten just above. A score that is nothing but attention wins every comparison below and loses every one above, so it lands on 0.5; whatever a signal reaches beyond that is not explained by publication count.
 
-**The attention was there before the trials.** At its first registered ADC trial the median target already sat at the 82nd percentile of the surfaceome for publications. Freeze the literature in 2010 and it still forecasts the 48 targets first tried afterwards at ROC-AUC 0.745.
+**How far the tissue result replicates.** On the first label set it was a hint: 14 biology signals were tested on 25 matched targets, and after correcting for that only one tissue measure passes. On each of the four other label sets (ADC targets read from trial text, bispecific, CAR-T, and CAR-T with every ADC target removed) at least three of the four pass, in two independent expression datasets. All four pass on the 57 solid-tumour targets (0.64 to 0.70) and on the 56 targets first tried after publication counts were frozen at 2015 (0.65 to 0.67). The smallest subsets are weaker, and [METHODS.md](METHODS.md) reports them.
 
-**Hold attention fixed and the picture changes.** Compare each known target only with the ten background genes just below it in publication count and the ten just above. A citation-only ranking then scores exactly 0.500. On that attention-matched AUC, generic cancer evidence (somatic mutation, genetic association, animal models, pathways) cannot be told from a random score on any label set. Tissue-restricted expression goes the other way: invisible on the raw benchmark (0.50 and 0.46), it scores 0.65 and 0.67 once attention is matched.
+**What the tumour result rests on.** CPTAC proteomes are the only measured tumour-against-normal contrast here. Merely being detected in them scores 0.53, so it is not a detection effect, but it is one dataset and it was the last signal added.
 
-**That finding replicates.** On the first label set it was a hint: 14 biology signals were tested on 25 matched targets, and after correcting for that only one tissue measure passes. On every other label set at least three of the four tissue measures pass, including two computed from a different expression dataset (GTEx) and including CAR-T targets with every ADC target removed.
-
-| Signal | ADC, rule-built (25) | ADC, from trial text (33) | Bispecific (14) | CAR-T (52) | CAR-T, no ADC targets (30) |
-|---|---|---|---|---|---|
-| Normal-tissue specificity | 0.65 | **0.67** | **0.73** | **0.73** | **0.74** |
-| Normal-tissue restriction | **0.67** | **0.68** | **0.79** | **0.71** | **0.70** |
-| Normal-tissue specificity (GTEx) | 0.66 | **0.67** | **0.76** | **0.73** | **0.73** |
-| Normal-tissue restriction (GTEx) | 0.62 | 0.63 | **0.77** | **0.70** | **0.71** |
-| Somatic mutation evidence | 0.54 | 0.57 | 0.53 | 0.52 | 0.53 |
-| Genetic association | 0.45 | 0.49 | 0.61 | 0.48 | 0.49 |
-| Animal model evidence | 0.48 | 0.47 | 0.39 | 0.46 | 0.50 |
-| Pathway evidence | 0.50 | 0.50 | 0.55 | 0.49 | 0.50 |
-
-Attention-matched AUC; bold passes a Holm correction across the 14 biology signals in its column. The number after each label set is the count of matched targets. Only the four tissue measures and the four kinds of cancer evidence are shown; [METHODS.md](METHODS.md) has all 14.
-
-**It survives three harder tests, and one of them narrows the claim.** It is not a blood-cancer artefact: on the 57 solid-tumour targets, sorted by rule from each target's own trials, the tissue measures score 0.64 to 0.70. It holds forward in time: with publication counts frozen at 2015, they score 0.65 to 0.67 on the 56 targets first tried later. But it is not specific to these drugs: on 298 surface proteins with an approved small-molecule drug and no antibody in the clinic they score 0.70 to 0.73. Tissue restriction marks drugged surface proteins in general.
-
-**What is specific is the tumour side.** Protein abundance in tumour against matched normal tissue (CPTAC proteomes, the only measured tumour-against-normal contrast here) scores 0.71 on solid-tumour targets and 0.76 on solid-tumour ADC targets, both passing, and 0.27 on the control. Merely being detected in those proteomes scores 0.53.
-
-**Two published shortlists survive the fairer test.** Kathad et al. (2024) shortlist 82 targets and Razzaghdoust et al. (2021) validate 23; both cite the known targets on their lists as validation. Their lists hold 8 and 7 known targets where attention alone would give 1.9 and 0.4. The 82 most-cited surface genes also hold 8 known targets, and for them that is what attention predicts.
-
-Every number, table and caveat is in [METHODS.md](METHODS.md).
+The [live demo](https://alinejad-a.github.io/adc-label-audit/) shows all 14 signals on eleven tests. Every number, table and caveat is in [METHODS.md](METHODS.md).
 
 ## Check your own list
 
@@ -77,17 +64,17 @@ expected from attention alone  1.7  (95th percentile 4)
 swapped lists doing as well    0 in 10,000
 ```
 
-It needs no network and no download: it reads `data/processed/universe.tsv`, which ships with the repository. Each listed gene is swapped for one drawn from its twenty nearest neighbours in publication count, 10,000 times. If your method's recall of known targets is no better than the swapped lists', the recall is not evidence that the method uses biology.
+It needs no network and no download: it reads `data/processed/universe.tsv`, which ships with the repository. Each listed gene is swapped for one drawn from its twenty nearest neighbours in publication count, 10,000 times. If your method's recall of known targets is no better than the swapped lists', the recall is not evidence that the method uses biology. The output above is the Kathad et al. shortlist, which passes.
 
 ## Run it
 
 ```bash
 pip install -r requirements.txt
 python src/run_all.py        # every step, in order
-pytest                       # 35 tests, no network needed
+pytest                       # 39 tests, no network needed
 ```
 
-The first run downloads NCBI `gene2pubmed` (about 300 MB) and makes a few thousand API requests; allow fifteen minutes. To rebuild the published numbers exactly, download `snapshot.tar.gz` from the Releases page into the repository root and run `python src/snapshot.py restore` first. All results land in `results/results.json`, the source of every number here and on the live page.
+The first run downloads NCBI `gene2pubmed` (about 300 MB) and makes a few thousand API requests; allow fifteen minutes. The sources drift, so a fresh run can differ from the published numbers by a few counts. To rebuild them exactly, download `snapshot.tar.gz` from the [latest release](https://github.com/alinejad-a/adc-label-audit/releases/latest) into the repository root and run `python src/snapshot.py restore` first. All results land in `results/results.json`, the source of every number here and on the live demo.
 
 ## What is borrowed and what is new
 
@@ -118,17 +105,22 @@ New here: the audit for ADC targets with labels derived by rule; the observation
 | `src/fetch_biology_signals.py`, `fetch_gtex.py`, `build_hpa_signals.py`, `build_hpa_cancer_signals.py` | per-gene signals from Open Targets, GTEx and the Human Protein Atlas |
 | `src/check_missing_targets.py` | checks four clinical targets no route finds against the registry |
 | `src/open_targets_check.py` | Open Targets lookup for the drugs ChEMBL leaves without a target |
-| `src/run_audit.py` | every analysis, the figures, `results.json`, the page data |
+| `src/run_audit.py` | every analysis, the figures, `results.json`, the data behind the live demo |
 | `src/run_all.py`, `src/snapshot.py` | run everything; freeze or restore the downloaded inputs |
-| `tests/` | unit tests for the metrics, the text rules and the list checker |
+| `tests/` | unit tests for the metrics, the text rules, the list checker and the live demo's data |
 | `data/curated/` | the 54 hand-assembled targets, four company codes, and published shortlists to score |
 | `data/processed/` | label tables, drug tables, signal tables, the gene universe |
-| `results/results.json` | every reported number |
-| `docs/` | the live page |
+| `results/` | `results.json`, which holds every reported number, and the figures |
+| `docs/` | the live demo, one self-contained page |
+| `METHODS.md` | methods, full results and limits |
 
 ## Data
 
 NCBI `gene2pubmed` and `gene_info` (public domain). UniProtKB release 2026_04 (CC BY 4.0). ClinicalTrials.gov API v2. ChEMBL web services (CC BY-SA 3.0). Open Targets Platform (CC0 1.0). GTEx Analysis V8, from the GTEx Portal. Human Protein Atlas version 26 (CC BY-SA 4.0): the per-gene table, the CPTAC tumour proteome comparison and the tumour staining table. Supplements of Kathad et al. 2024 and Razzaghdoust et al. 2021 (both CC BY 4.0).
+
+## Cite
+
+Use **Cite this repository** in the sidebar, which reads [`CITATION.cff`](CITATION.cff).
 
 ## Licence
 

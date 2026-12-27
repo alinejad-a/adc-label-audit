@@ -112,7 +112,7 @@ The control, Open Targets' clinical evidence, contains the labels and scores 0.8
 
 Attention-matched AUC; bold passes the Holm correction in its column; the number after each label set is the count of matched targets. Intervals for the tissue measures on CAR-T targets that are not ADC targets: 0.68 to 0.81, 0.63 to 0.77, 0.65 to 0.81 and 0.64 to 0.78. Matched on both attention measures at once, the two Open Targets tissue measures score 0.62 and 0.64 on rule-built ADC targets and 0.72 and 0.70 on CAR-T targets.
 
-The bispecific set with ADC targets removed has only 7 matched targets; it is in `results.json` and not in the table.
+The bispecific set with ADC targets removed has only 7 matched targets, and 1 of the 4 tissue measures passes there; it is in `results.json` and not in the table.
 
 ## Three harder tests
 
@@ -135,7 +135,7 @@ The bispecific set with ADC targets removed has only 7 matched targets; it is in
 | Animal model evidence | 0.49 | 0.43 | 0.52 | 0.48 | 0.50 |
 | Pathway evidence | 0.48 | 0.50 | 0.50 | 0.52 | 0.50 |
 
-**Blood against solid.** Lineage markers such as CD19 are tissue-restricted by nature. `classify_indications.py` sorts every target by rule: a trial is a blood-cancer trial when its title, official title or keywords name one, and a gene is a blood-cancer target when at least half of the trials behind it are. Of 97 targets on any list, 25 are blood-cancer targets, 57 are not, and 15 hand-list targets have no harvested trial and stay unclassified. "Solid" here means "not a blood cancer": it includes a few non-cancer targets of bispecifics. The tissue measures pass on both halves (4 of 4 and 4 of 4), and on solid-tumour ADC targets alone (3 of 4, 31 matched).
+**Blood against solid.** Lineage markers such as CD19 are tissue-restricted by nature. `classify_indications.py` sorts every target by rule: a trial is a blood-cancer trial when its title, official title or keywords name one, and a gene is a blood-cancer target when at least half of the trials behind it are. Of 97 targets on any list, 25 are blood-cancer targets, 57 are not, and 15 hand-list targets have no harvested trial and stay unclassified. "Solid" here means "not a blood cancer": it includes a few non-cancer targets of bispecifics. The tissue measures pass on both halves (4 of 4 and 4 of 4), and on solid-tumour ADC targets alone (3 of 4, 31 matched). The 12 blood-cancer ADC targets alone are too few to read: 0 of the 4 pass there.
 
 **Forward in time.** Attention is frozen at a year, and the positives are the targets whose first trial in any class came later. Normal-tissue expression is not time-stamped, which is a fair assumption for bulk tissue; the Open Targets cancer-evidence signals are current and could only be helped by that, and they still score at chance. With solid-tumour targets only, from 2015 (34 targets) 2 of the 4 tissue measures pass and all four score 0.62 to 0.65; from 2020 (15 targets) 4 pass.
 
@@ -175,7 +175,7 @@ My reading of the Kathad supplement reproduces the paper's score-5 and score-4 l
 
 | Check | Result |
 |---|---|
-| Unit tests | 35 pass, none needs the network |
+| Unit tests | 39 pass, none needs the network |
 | Rebuild from the snapshot with the network cut | every value in `results.json` identical |
 | Bootstrap interval, 2,000 resamples | 0.850 to 0.925 (rule-built), 0.758 to 0.854 (hand) |
 | Second surface definition | 0.893 |
@@ -191,6 +191,7 @@ My reading of the Kathad supplement reproduces the paper's score-5 and score-4 l
 | Forward in time, attention frozen at 2015 and 2020 | 0.65 to 0.67 and 0.73 to 0.76 |
 | Negative control, small-molecule drug targets | tissue measures 0.70 to 0.73; tumour over matched normal 0.272 |
 | The list checker against the audit | command and page both return 8 known targets against 1.7 expected for the Kathad shortlist |
+| The matched metric, recomputed by the live demo in the browser | exactly 0.500 for a citation-only ranking, and the published value for each of four signals |
 | Open Targets through the repository's own request function | a batch of 200 targets fetched live equals the cached answer |
 | Sanity of the attention measure | ERBB2 17,050 records, EGFR 20,322 |
 

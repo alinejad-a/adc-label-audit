@@ -20,7 +20,6 @@ import gzip
 import hashlib
 import json
 import re
-import shutil
 import sys
 import time
 from pathlib import Path
@@ -788,6 +787,24 @@ def figure_classes(signals: dict, path: Path, panels=CLASS_PANELS):
 
 
 # ---------------------------------------------------------------- page data
+PAGE_SIGNALS = ("prio_tissueSpecificity", "cptac_max_logfc", "cancer_somatic_mutation", "ot_literature_count")
+
+
+def page_match_data(plot: dict, order: list[str]) -> dict:
+    """What the page needs to redo the attention-matched AUC in the browser.
+
+    The rule-built ADC targets, and a few signals per gene in the page's gene
+    order. A gene a signal cannot score is null and ranks last, as in
+    score_signals. The page's numbers are tested against results.json.
+    """
+    table = signal_table()
+    labels = {column: label for label, column, _ in SIGNALS}
+    value = lambda g, c: float(table[g][c]) if g in table and table[g].get(c, "") != "" else None
+    return {"rule": sorted(plot["rule"]),
+            "signals": [{"column": c, "label": labels[c], "values": [value(g, c) for g in order]}
+                        for c in PAGE_SIGNALS if any(rec.get(c, "") != "" for rec in table.values())]}
+
+
 def write_page_data(plot: dict, drugs_by_gene: dict, results: dict):
     page = ROOT / "docs" / "index.html"
     if not page.exists():
@@ -800,15 +817,13 @@ def write_page_data(plot: dict, drugs_by_gene: dict, results: dict):
               d["percentile_five_years_earlier"], d["records_then"], d["records_now"], d["curation_found"],
               d["first_registered"]] for d in plot["dated"]]
     data = {"generated": results["generated"], "n_genes": len(genes), "genes": genes, "dated": dated,
+            "match": page_match_data(plot, [g[0] for g in genes]),
             "results": {k: v for k, v in results.items() if k != "generated"}}
     html = page.read_text()
     html, n = re.subn(r"const DATA = .*?;\n", lambda _: "const DATA = " + json.dumps(data, separators=(",", ":")) + ";\n",
                       html, count=1, flags=re.S)
     if n:
         page.write_text(html)
-    (ROOT / "docs" / "results").mkdir(parents=True, exist_ok=True)
-    for path in RESULTS.glob("*.png"):
-        shutil.copy(path, ROOT / "docs" / "results" / path.name)
 
 
 # ---------------------------------------------------------------- main
