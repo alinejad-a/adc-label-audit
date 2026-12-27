@@ -1,0 +1,27 @@
+{
+  "title": "adc-label-audit: does \"recovers known ADC targets\" measure biology or citations?",
+  "upload_type": "software",
+  "description": "<p>An audit of the benchmark most often used to validate computational target prioritisation for antibody-drug conjugates: recall of known targets. Ranking human cell-surface genes by the number of PubMed records linked to each gene, with no biology at all, largely satisfies that benchmark. The repository builds the label sets from public sources by rule, dates each target's first registered trial, proposes an attention-matched score on which a citation-only ranking scores exactly 0.5, re-scores simple biology signals and published shortlists on it, and ships a one-command check for any gene list.</p><p>This is an audit of an evaluation metric. No ranking method was run.</p>",
+  "creators": [
+    {"name": "Alinejad, Alireza"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "antibody-drug conjugate",
+    "target prioritisation",
+    "benchmarking",
+    "literature bias",
+    "bispecific antibodies",
+    "CAR-T",
+    "surfaceome",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://github.com/alinejad-a/adc-label-audit", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://alinejad-a.github.io/adc-label-audit/", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "10.20944/preprints202611.0748.v1", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.1371/journal.pone.0308604", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.1155/2021/2670573", "relation": "references", "scheme": "doi"}
+  ]
+}
