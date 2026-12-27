@@ -1,0 +1,96 @@
+{
+ "modality": "bispecific",
+ "names_harvested": 33,
+ "distinct_drugs": 33,
+ "spellings_merged": {},
+ "closest_distinct_pair": [
+  0.9285714285714286,
+  "cardonilizumab",
+  "cardunilizumab"
+ ],
+ "chembl_status": {
+  "mapped": 15,
+  "no target annotation": 16,
+  "no ChEMBL molecule": 2
+ },
+ "drugs_without_target": [
+  "ivonescimab",
+  "rilvegostomig",
+  "linvoseltamab",
+  "volrustomig",
+  "etentamig",
+  "surovatamig",
+  "lorigerlimab",
+  "vudalimab",
+  "cardonilizumab",
+  "izalontamab",
+  "sabestomig",
+  "givastomig",
+  "sutacimig",
+  "cardunilizumab",
+  "nivatrotamab",
+  "peluntamig",
+  "spevatamig",
+  "velinotamig"
+ ],
+ "text_recovered": {
+  "ivonescimab": [
+   "PDCD1"
+  ],
+  "rilvegostomig": [
+   "PDCD1",
+   "TIGIT"
+  ],
+  "linvoseltamab": [
+   "TNFRSF17"
+  ],
+  "volrustomig": [
+   "PDCD1"
+  ],
+  "vudalimab": [
+   "CTLA4",
+   "PDCD1"
+  ],
+  "cardunilizumab": [
+   "CTLA4",
+   "PDCD1"
+  ],
+  "peluntamig": [
+   "DLL3"
+  ],
+  "spevatamig": [
+   "CLDN18"
+  ],
+  "velinotamig": [
+   "TNFRSF17"
+  ]
+ },
+ "text_rule_validation": {
+  "drugs_with_chembl_target": 15,
+  "text_agrees": 12,
+  "text_disagrees": 1,
+  "text_makes_no_call": 2
+ },
+ "drugs_dated_earlier_by_code_name": 11,
+ "genes_chembl": [
+  "CD19",
+  "CTLA4",
+  "DLL3",
+  "EGFR",
+  "ERBB2",
+  "ERBB3",
+  "F10",
+  "F9",
+  "GPRC5D",
+  "IL3RA",
+  "LAG3",
+  "MET",
+  "MS4A1",
+  "PDCD1",
+  "TNFRSF17"
+ ],
+ "genes_text_only": [
+  "CLDN18",
+  "TIGIT"
+ ]
+}

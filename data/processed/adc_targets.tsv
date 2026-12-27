@@ -1,0 +1,58 @@
+symbol	chembl	text	hand	hand_trial	hand_named	first_registered	drugs
+ADAM9	0	0	1	1	1	2020-10-27	imgc936
+AXL	1	0	1	1	1	2016-12-01	enapotamab vedotin
+CD19	1	0	1	1	1	2013-02-05	denintuzumab mafodotin;loncastuximab tesirine
+CD22	1	0	1	1	1	2003-12-04	inotuzumab ozogamicin;pinatuzumab vedotin
+CD276	0	1	1	1	1	2018-10-30	ifinatamab deruxtecan;vobramitamab duocarmazine
+CD33	1	0	1	1	1	1999-11-01	gemtuzumab ozogamicin
+CD37	0	0	1	1	0	2012-02-14	naratuximab emtansine
+CD44	1	0	0	0	0	2014-09-30	bivatuzumab mertansine
+CD70	0	0	1	1	1	2009-11-13	vorsetuzumab mafodotin
+CD74	0	0	1	1	1	2010-03-11	milatuzumab doxorubicin
+CD79B	1	0	1	1	1	2011-02-03	polatuzumab vedotin
+CDH3	0	0	1	1	0	2015-02-09	pca062
+CDH6	0	0	1	1	1	2020-12-16	raludotatug deruxtecan
+CEACAM5	1	0	1	1	1	2011-01-03	labetuzumab govitecan;tusamitamab ravtansine
+CLDN18	0	0	1	1	1	2021-03-16	cmg901
+CLDN6	0	0	1	1	1	2021-10-21	torl-1-23
+DLL3	1	0	1	1	1	2013-07-11	rovalpituzumab tesirine
+EFNA4	0	0	1	1	0	2014-03-03	pf-06647263
+EGFR	1	0	1	1	1	2012-09-19	depatuxizumab mafodotin
+ENPP3	0	0	1	1	0	2012-08-22	ags-16c3f
+ERBB2	1	0	1	1	1	2007-07-27	disitamab vedotin;trastuzumab deruxtecan;trastuzumab duocarmazine;trastuzumab emtansine
+ERBB3	1	0	1	1	1	2016-11-28	patritumab deruxtecan
+F3	1	0	1	1	1	2013-11-14	tisotumab vedotin
+FGFR2	0	0	1	1	1	2015-02-16	aprutumab ixadotin
+FOLH1	0	0	1	1	1	2011-08-09	psma adc
+FOLR1	1	0	1	1	1	2012-05-30	mirvetuximab soravtansine
+GPC3	0	0	1	0	0		
+GPNMB	1	0	1	1	1	2006-12-18	glembatumumab vedotin
+GUCY2C	0	0	1	1	1	2012-04-02	indusatumab vedotin
+HAVCR1	0	0	1	1	0	2016-07-13	cdx-014
+IGF1R	0	0	1	1	0	2017-09-28	w0101
+IL2RA	1	0	1	1	1	2015-02-26	camidanlumab tesirine
+ITGB6	1	0	1	1	1	2020-05-12	sigvotatug vedotin
+LAMP1	0	0	1	1	0	2015-10-08	sar428926
+LRRC15	0	0	1	1	0	2015-09-30	samrotamab vedotin
+LY6E	0	0	1	1	0	2014-03-18	dlye5953a
+LY75	0	0	1	1	1	2018-01-04	men1309
+MET	1	0	1	1	1	2014-03-26	telisotuzumab vedotin
+MSLN	1	0	1	1	1	2011-09-01	anetumab ravtansine
+MUC16	0	0	1	1	0	2011-04-13	sofituzumab vedotin
+NCAM1	1	0	0	0	0	2003-07-23	lorvotuzumab mertansine
+NECTIN4	1	0	1	1	1	2011-07-29	enfortumab vedotin
+NOTCH3	0	0	1	1	0	2014-04-30	pf-06650808
+PTK7	0	1	1	1	1	2014-08-20	cofetuzumab pelidotin
+ROR1	0	0	1	1	1	2019-02-04	zilovertamab vedotin
+ROR2	0	1	0	0	0	2018-04-12	ozuriftamab vedotin
+SDC1	0	0	1	1	0	2008-07-24	indatuximab ravtansine
+SEZ6	0	0	1	1	0	2018-08-17	abbv-011
+SLC34A2	0	0	1	1	1	2017-10-17	upifitamab rilsodotin
+SLC39A6	1	0	1	1	1	2013-10-21	ladiratuzumab vedotin
+SLITRK6	0	0	1	1	0	2013-10-07	sirtratumab vedotin
+STEAP1	0	0	1	1	1	2011-01-21	vandortuzumab vedotin
+TACSTD2	1	1	1	1	1	2012-06-26	datopotamab deruxtecan;sacituzumab govitecan;sacituzumab tirumotecan
+TNFRSF17	1	0	1	1	1	2014-02-13	belantamab mafodotin
+TNFRSF8	1	0	1	1	1	2007-02-01	brentuximab vedotin
+TPBG	0	0	1	1	1	2013-06-10	pf-06263507
+VTCN1	0	0	1	1	0	2022-01-03	felmetatug vedotin

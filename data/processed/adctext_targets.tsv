@@ -1,0 +1,37 @@
+symbol	chembl	text	hand	hand_trial	hand_named	first_registered	drugs	n_trials	first_nct	example_text
+ERBB2	0	1	0	0	0	2016-03-18		102	NCT02725541	DS 8201a Trastuzumab Deruxtecan an Anti HER2 Antibody Drug Conjugate ADC Versus Ado
+TACSTD2	0	1	0	0	0	2019-03-22		62	NCT03901469	Study of DS 1062a an Anti TROP 2 Antibody Drug Conjugate ADC in Patients
+EGFR	0	1	0	0	0	2021-01-04		48	NCT04695847	ALX2004 an Antibody Drug Conjugate Targeting EGFR in Participants With Advanced or Metastatic
+TNFRSF8	0	1	0	0	0	2011-07-08		43	NCT01393717	8 ADC SGN 35 Adcetris Anti CD30 Antibody Drug Conjugate SGN 35 Anti
+NECTIN4	0	1	0	0	0	2018-07-20		29	NCT03606174	701 an Antibody drug Conjugate Targeting Nectin 4 in Patients With Advanced Solid Tumors
+CD276	0	1	0	0	0	2018-10-30		20	NCT03729596	label Clinical Study of GSK5764227 a B7 H3 Antibody Drug Conjugate ADC Compared With
+CD274	0	1	0	0	0	2023-10-30		16	NCT06115642	Clinical Study to Evaluate HLX43 Anti PD L1 ADC in Patients With Locally Advanced
+ERBB3	0	1	0	0	0	2020-10-27		12	NCT04610528	ENV 501 ENV 501 is a HER3 targeted antibody drug conjugate ADC with
+CD22	0	1	0	0	0	2012-08-10		11	NCT01664910	Inotuzumab CD22 directed antibody drug conjugate BESPONSA Inotuzumab
+CLDN18	0	1	0	0	0	2021-08-30		11	NCT05043987	A Study to Evaluate Claudin 18 2 Directed ADC LCB02A in Advanced
+TNFRSF17	0	1	0	0	0	2019-07-25		11	NCT04036461	Humanized anti B cell maturation antigen BCMA antibody drug conjugate
+FOLH1	0	1	0	0	0	2011-08-09		7	NCT01414283	Extended 39 Week Study of PSMA ADC Following the Initial 12 Week
+CD38	0	1	0	0	0	2020-03-16		6	NCT04316442	Safety and Efficacy of an Anti CD38 Antibody Drug Conjugate STI 6129 in
+F3	0	1	0	0	0	2013-11-14		6	NCT02001623	antibody drug conjugate ADC directed against tissue factor TF and is composed of an
+MSLN	0	1	0	0	0	2011-09-01		6	NCT01439152	II Study of the Human Anti Mesothelin Antibody Drug Conjugate Anetumab Ravtansine AR
+CEACAM5	0	1	0	0	0	2022-07-15		5	NCT05464030	preliminary efficacy of KIVU 305 a CEACAM5 directed antibody drug conjugate in participants
+DLL3	0	1	0	0	0	2016-01-29		5	NCT02674568	Rovalpituzumab tesirine Rovalpituzumab tesirine is a DLL3 targeted antibody drug conjugate ADC SC16LD6
+PTK7	0	1	0	0	0	2017-08-03		5	NCT03243331	and tolerability of KIVU 107 a PTK7 directed antibody drug conjugate in participants
+CD46	0	1	0	0	0	2018-06-20		4	NCT03575819	IV Antibody Drug Conjugate ADC anti CD46 antibody conjugate
+CD79B	0	1	0	0	0	2022-08-09		4	NCT05498220	Polatuzumab Vedotin CD79b directed antibody drug conjugate single dose
+CDH6	0	1	0	0	0	2016-09-12		4	NCT02947152	Study of CUSP06 a Cadherin 6 CDH6 Directed Antibody Drug Conjugate in Patients
+IL3RA	0	1	0	0	0	2017-12-21		4	NCT03386513	IMGN632 CD123 targeted ADC
+MET	0	1	0	0	0	2019-02-13		4	NCT03856541	an Antibody drug Conjugate That Targets MET Protein on Tumors
+AXL	0	1	0	0	0	2016-12-01		3	NCT02988817	Enapotamab Vedotin HuMax AXL ADC Safety Study in Patients With
+CD19	0	1	0	0	0	2022-05-02		3	NCT05365659	Loncastuximab Tesirine Anti CD19 Antibody Drug Conjugate Loncastuximab Tesirine is
+CD74	0	1	0	0	0	2018-01-24		3	NCT03424603	Clinical Trial of S227928 an Anti CD74 Antibody Drug Conjugate Targeting MCL 1
+GPC3	0	1	0	0	0	2025-08-27		3	NCT07164313	Multicenter Study of ZW251 a Novel Glypican 3 Targeting Antibody Drug Conjugate in Participants
+LY75	0	1	0	0	0	2018-01-04		3	NCT03403725	and Preliminary Efficacy of OBT076 a CD205 directed ADC in Recurrent and or
+ROR1	0	1	0	0	0	2020-06-18		3	NCT04441099	tumor Activities of CS5001 an Anti ROR1 Antibody Drug Conjugate Used as A
+SLC34A2	0	1	0	0	0	2024-02-06		3	NCT06303505	Optimization Study of TUB 040 a NaPi2b Antibody drug Conjugate in Participants With
+TPBG	0	1	0	0	0	2024-10-15		3	NCT06657222	Tolerability Pharmacokinetics and Efficacy of the 5T4 Antibody Drug Conjugate TUB 030 in
+VTCN1	0	1	0	0	0	2021-10-29		3	NCT05263479	C9074 an Antibody Drug Conjugate Targeting B7H4 as Monotherapy and in Combination With
+ADAM9	0	1	0	0	0	2020-10-27		2	NCT04622774	an antibody drug conjugate targeted against ADAM9
+FOLR1	0	1	0	0	0	2023-05-12		2	NCT05870748	is an antibody drug conjugate targeting FOLR1 It consists of an IgG1 antibody
+ITGB6	0	1	0	0	0	2024-12-26		2	NCT06758401	clinical trial of HC029 a novel ITGB6 targeted antibody drug conjugate designed to
+ROR2	0	1	0	0	0	2018-04-12		2	NCT03504488	CAB ROR2 ADC Safety and Efficacy Study in

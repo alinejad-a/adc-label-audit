@@ -1,0 +1,305 @@
+{
+ "source": "Open Targets Platform GraphQL API, drug.mechanismsOfAction",
+ "checked": "2026-12-27",
+ "query": "query drug($id: String!) { drug(chemblId: $id) { id name drugType maximumClinicalStage mechanismsOfAction { rows { mechanismOfAction actionType targets { id approvedSymbol } } } } }",
+ "control": {
+  "drug": "trastuzumab emtansine",
+  "chembl_id": "CHEMBL1743082",
+  "found": true,
+  "name": "TRASTUZUMAB EMTANSINE",
+  "stage": "APPROVAL",
+  "targets": [
+   "ERBB2",
+   "TUBA1A",
+   "TUBA1B",
+   "TUBA1C",
+   "TUBA3C",
+   "TUBA3E",
+   "TUBA4A",
+   "TUBB",
+   "TUBB1",
+   "TUBB2A",
+   "TUBB2B",
+   "TUBB3",
+   "TUBB4A",
+   "TUBB4B",
+   "TUBB6",
+   "TUBB8"
+  ],
+  "antibody_targets": [
+   "ERBB2"
+  ]
+ },
+ "adc": {
+  "drugs_without_chembl_target": 11,
+  "with_open_targets_record": 9,
+  "antibody_target_recovered": 0,
+  "at_approval_stage": [],
+  "drugs": [
+   {
+    "drug": "sacituzumab tirumotecan",
+    "chembl_id": "CHEMBL5314875",
+    "found": true,
+    "name": "SACITUZUMAB TIRUMOTECAN",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "becotatug vedotin",
+    "chembl_id": "CHEMBL6068210",
+    "found": true,
+    "name": "BECOTATUG VEDOTIN",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "ifinatamab deruxtecan",
+    "chembl_id": "CHEMBL5095331",
+    "found": true,
+    "name": "IFINATAMAB DERUXTECAN",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "zilovertamab vedotin",
+    "chembl_id": "",
+    "found": false,
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "raludotatug deruxtecan",
+    "chembl_id": "CHEMBL5095329",
+    "found": true,
+    "name": "RALUDOTATUG DERUXTECAN",
+    "stage": "PHASE_2_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "sonesitatug vedotin",
+    "chembl_id": "CHEMBL6068297",
+    "found": true,
+    "name": "SONESITATUG VEDOTIN",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "upifitamab rilsodotin",
+    "chembl_id": "",
+    "found": false,
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "vobramitamab duocarmazine",
+    "chembl_id": "CHEMBL4594576",
+    "found": true,
+    "name": "VOBRAMITAMAB DUOCARMAZINE",
+    "stage": "PHASE_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "cofetuzumab pelidotin",
+    "chembl_id": "CHEMBL3989983",
+    "found": true,
+    "name": "COFETUZUMAB PELIDOTIN",
+    "stage": "PHASE_1",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "felmetatug vedotin",
+    "chembl_id": "CHEMBL6068249",
+    "found": true,
+    "name": "FELMETATUG VEDOTIN",
+    "stage": "PHASE_1",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "ozuriftamab vedotin",
+    "chembl_id": "CHEMBL5095285",
+    "found": true,
+    "name": "OZURIFTAMAB VEDOTIN",
+    "stage": "PHASE_2",
+    "targets": [],
+    "antibody_targets": []
+   }
+  ]
+ },
+ "bispecific": {
+  "drugs_without_chembl_target": 18,
+  "with_open_targets_record": 16,
+  "antibody_target_recovered": 0,
+  "at_approval_stage": [
+   "ivonescimab",
+   "linvoseltamab"
+  ],
+  "drugs": [
+   {
+    "drug": "ivonescimab",
+    "chembl_id": "CHEMBL6068451",
+    "found": true,
+    "name": "IVONESCIMAB",
+    "stage": "APPROVAL",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "rilvegostomig",
+    "chembl_id": "CHEMBL5314706",
+    "found": true,
+    "name": "RILVEGOSTOMIG",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "linvoseltamab",
+    "chembl_id": "CHEMBL5095373",
+    "found": true,
+    "name": "LINVOSELTAMAB",
+    "stage": "APPROVAL",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "volrustomig",
+    "chembl_id": "CHEMBL5095362",
+    "found": true,
+    "name": "VOLRUSTOMIG",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "etentamig",
+    "chembl_id": "CHEMBL5314973",
+    "found": true,
+    "name": "ETENTAMIG",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "surovatamig",
+    "chembl_id": "CHEMBL6068301",
+    "found": true,
+    "name": "SUROVATAMIG",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "lorigerlimab",
+    "chembl_id": "CHEMBL5095278",
+    "found": true,
+    "name": "LORIGERLIMAB",
+    "stage": "PHASE_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "vudalimab",
+    "chembl_id": "CHEMBL4594617",
+    "found": true,
+    "name": "VUDALIMAB",
+    "stage": "PHASE_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "cardonilizumab",
+    "chembl_id": "",
+    "found": false,
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "izalontamab",
+    "chembl_id": "CHEMBL5095384",
+    "found": true,
+    "name": "IZALONTAMAB",
+    "stage": "PHASE_3",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "sabestomig",
+    "chembl_id": "CHEMBL5314771",
+    "found": true,
+    "name": "SABESTOMIG",
+    "stage": "PHASE_1",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "givastomig",
+    "chembl_id": "CHEMBL5314837",
+    "found": true,
+    "name": "GIVASTOMIG",
+    "stage": "PHASE_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "sutacimig",
+    "chembl_id": "CHEMBL6068302",
+    "found": true,
+    "name": "SUTACIMIG",
+    "stage": "PHASE_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "cardunilizumab",
+    "chembl_id": "",
+    "found": false,
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "nivatrotamab",
+    "chembl_id": "CHEMBL4650409",
+    "found": true,
+    "name": "NIVATROTAMAB",
+    "stage": "PHASE_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "peluntamig",
+    "chembl_id": "CHEMBL6068281",
+    "found": true,
+    "name": "PELUNTAMIG",
+    "stage": "PHASE_1_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "spevatamig",
+    "chembl_id": "CHEMBL6068300",
+    "found": true,
+    "name": "SPEVATAMIG",
+    "stage": "PHASE_1_2",
+    "targets": [],
+    "antibody_targets": []
+   },
+   {
+    "drug": "velinotamig",
+    "chembl_id": "CHEMBL6068313",
+    "found": true,
+    "name": "VELINOTAMIG",
+    "stage": "UNKNOWN",
+    "targets": [],
+    "antibody_targets": []
+   }
+  ]
+ }
+}

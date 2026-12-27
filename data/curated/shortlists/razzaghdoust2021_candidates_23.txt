@@ -1,0 +1,26 @@
+# Razzaghdoust et al. 2021, BioMed Research International, doi:10.1155/2021/2670573, Supplementary Materials (CC BY 4.0).
+# The 23 candidate ADC targets that passed all three of the paper's validation steps
+# (Supplementary Table S3, rows whose membrane localisation is verified).
+ABCB1
+ANO7
+AQP5
+ATP2B2
+CD19
+CD276
+CD79B
+CDCP1
+CNR1
+ERBB2
+GPBAR1
+HTR2B
+ITGA3
+MS4A1
+MSLN
+MUC16
+NECTIN4
+PCDH7
+SIT1
+SLC2A14
+SLC39A10
+SLC6A6
+UPK1B

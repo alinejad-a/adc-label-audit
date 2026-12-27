@@ -1,0 +1,43 @@
+drug	n_trials	first_registered	first_nct	first_registered_by_name	code_names	chembl_id	chembl_status	chembl_genes	text_genes	text_trials	text_example_nct	spellings_merged
+brentuximab vedotin	179	2007-02-01	NCT00430846	2009-02-18	adcsgn35;cac1010064;cac10vcmmae;cac10vcmmae4;sgn30;sgn35	CHEMBL1742994	mapped	TNFRSF8	TNFRSF8	58	NCT00848926	
+trastuzumab deruxtecan	147	2015-09-21	NCT02564900	2017-09-22	ds8201;ds8201a;ds8201atdxd;who10516	CHEMBL4297844	mapped	ERBB2	ERBB2	40	NCT03505710	trastuzmab deruxtecan;trastzumab deruxtecan
+sacituzumab govitecan	136	2012-06-26	NCT01631552	2012-06-26	gs0132;hrs7sn38;immu132;rs7sn38	CHEMBL3545262	mapped	TACSTD2	TACSTD2	24	NCT03725761	
+sacituzumab tirumotecan	98	2019-10-29	NCT04152499	2023-09-15	mk2870;skb264;skb264mk2870	CHEMBL5314875	no target annotation		TACSTD2	21	NCT07108816	
+trastuzumab emtansine	95	2007-07-27	NCT00509769	2007-07-27	pro132365;rg3502;ro5304020	CHEMBL1743082	mapped	ERBB2				
+disitamab vedotin	92	2016-08-20	NCT02881138	2021-04-19	dvrc48;dvrc48adc;r48adc;rc48adc;rc48rc48adc	CHEMBL5095273	mapped	ERBB2	ERBB2	22	NCT05333809	disitamb vedotin;distitamab vedotin
+polatuzumab vedotin	88	2011-02-03	NCT01290549	2011-02-03	acd79bvcmmae;adcdcds4501a;dcds4501a;fcu2711;rg7596;ro5541077000	CHEMBL3301582	mapped	CD79B				
+enfortumab vedotin	84	2011-07-29	NCT01409135	2014-03-18	asg22ce;asg22me	CHEMBL3301589	mapped	NECTIN4	NECTIN4	22	NCT03606174	
+gemtuzumab ozogamicin	83	1999-11-01	NCT00003131	1999-11-01	cdp771;cma676;cmc676;l01xc05;waycma676	CHEMBL1201506	mapped	CD33	CD33	24	NCT00460447	
+belantamab mafodotin	73	2014-02-13	NCT02064387	2018-04-30	gsk2857916;j6m0mcmmaf	CHEMBL4298209	mapped	TNFRSF17	TNFRSF17	13	NCT04126200	
+inotuzumab ozogamicin	68	2003-12-04	NCT00073749	2003-12-04	cmc544;pf05208773;way207294	CHEMBL2108611	mapped	CD22	CD22	14	NCT01535989	
+becotatug vedotin	51	2021-04-06	NCT04838964	2025-05-30	mrg003	CHEMBL6068210	no target annotation					
+datopotamab deruxtecan	31	2018-01-09	NCT03401385	2018-01-09	adcds1062a;ds1062;ds1062a	CHEMBL4297939	mapped	TACSTD2	TACSTD2	8	NCT03401385	
+loncastuximab tesirine	31	2016-01-21	NCT02669017	2018-05-04	adcadct402;adct402	CHEMBL4297778	mapped	CD19	CD19	6	NCT05228249	
+mirvetuximab soravtansine	27	2012-05-30	NCT01609556	2012-05-30	imgn853	CHEMBL3545132	mapped	FOLR1				
+patritumab deruxtecan	18	2016-11-28	NCT02980341	2016-11-28	mk1022;u31402;u31402a	CHEMBL4594611	mapped	ERBB3	ERBB3	3	NCT02980341	
+ifinatamab deruxtecan	15	2019-10-17	NCT04145622	2019-10-17	ds7300a;mk2400	CHEMBL5095331	no target annotation		CD276	5	NCT04145622	
+rovalpituzumab tesirine	13	2013-07-11	NCT01901653	2013-07-11	sc0002;sc002;sc16ld65;sc16ld65adc	CHEMBL3990011	mapped	DLL3	DLL3	3	NCT02674568	
+anetumab ravtansine	12	2011-09-01	NCT01439152	2015-11-09	bay949343	CHEMBL2109629	mapped	MSLN	MSLN	4	NCT02839681	
+tisotumab vedotin	12	2013-11-14	NCT02001623	2013-11-14	gct101504;tf011mmae	CHEMBL4297841	mapped	F3	F3	4	NCT02001623	
+zilovertamab vedotin	12	2019-02-04	NCT03833180	2019-02-04	mk2140;vls101		no ChEMBL molecule					
+telisotuzumab vedotin	8	2014-03-26	NCT02099058	2014-03-26	abbv399;abt399;abt700vcmmae;pr1420682	CHEMBL3990032	mapped	MET				
+glembatumumab vedotin	7	2006-12-18	NCT00412828	2014-11-19	cdx011;cr011vcmmae	CHEMBL1743028	mapped	GPNMB				
+tusamitamab ravtansine	7	2014-06-24	NCT02187848	2020-08-20	sar408701	CHEMBL4298098	mapped	CEACAM5				
+sigvotatug vedotin	5	2020-05-12	NCT04389632	2020-05-12	pf08046047	CHEMBL5314879	mapped	ITGB6				
+bivatuzumab mertansine	4	2014-09-30	NCT02254005	2014-09-30		CHEMBL2109288	mapped	CD44				
+ladiratuzumab vedotin	4	2013-10-21	NCT01969643	2013-10-21		CHEMBL4298101	mapped	SLC39A6				
+raludotatug deruxtecan	4	2020-12-16	NCT04707248	2024-10-25	ds6000a;mk5909	CHEMBL5095329	no target annotation					
+sonesitatug vedotin	4	2022-12-07	NCT05702229	2024-08-01	azd0901	CHEMBL6068297	no target annotation					
+upifitamab rilsodotin	5	2017-10-17	NCT03319628	2017-10-17	xmt1536		no ChEMBL molecule					upifitimab rilsodotin
+depatuxizumab mafodotin	3	2012-09-19	NCT01741727	2014-12-22	abt414	CHEMBL3707277	mapped	EGFR				
+trastuzumab duocarmazine	3	2014-10-21	NCT02277717	2017-08-16	syd985	CHEMBL4298178	mapped	ERBB2				
+vobramitamab duocarmazine	3	2018-10-30	NCT03729596	2018-10-30	aex4089dc1;mgc018	CHEMBL4594576	no target annotation		CD276	2	NCT03729596	
+camidanlumab tesirine	2	2015-02-26	NCT02432235	2015-02-26	adct301;adct502	CHEMBL4297871	mapped	IL2RA				
+denintuzumab mafodotin	2	2013-02-05	NCT01786096	2015-10-29	sgn19a;sgncd19a	CHEMBL3545371	mapped	CD19				
+lorvotuzumab mertansine	2	2003-07-23	NCT00065429	2015-04-15	bb10901;imgn901	CHEMBL1743037	mapped	NCAM1	NCAM1	1	NCT02452554	
+cofetuzumab pelidotin	1	2014-08-20	NCT02222922	2019-12-05	abbv647;pf06647020	CHEMBL3989983	no target annotation		PTK7	1	NCT04189614	
+enapotamab vedotin	1	2016-12-01	NCT02988817	2016-12-01	axl107mmae	CHEMBL4297987	mapped	AXL	AXL	1	NCT02988817	
+felmetatug vedotin	1	2022-01-03	NCT05194072	2022-01-03	pf08046048;sgnb7h4v	CHEMBL6068249	no target annotation					
+labetuzumab govitecan	1	2011-01-03	NCT01270698	2012-05-22	gs0130;hmn14sn38;immu0130;immu130	CHEMBL3544923	mapped	CEACAM5				
+ozuriftamab vedotin	1	2018-04-12	NCT03504488	2022-02-28	ba3021	CHEMBL5095285	no target annotation		ROR2	1	NCT05271604	
+pinatuzumab vedotin	1	2010-09-23	NCT01209130	2012-09-16	acd22vcmmae;dcdt2980s;fcu2703;rg7593;ro5541072000	CHEMBL3301585	mapped	CD22				

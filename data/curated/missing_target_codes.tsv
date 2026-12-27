@@ -1,0 +1,8 @@
+# Four targets that Kathad et al. 2024 mark as clinically tested as ADCs and that none of this audit's
+# label routes finds. The company codes were supplied from the author's recollection, which makes this
+# the second hand-made input; src/check_missing_targets.py checks each against ClinicalTrials.gov.
+symbol	code
+EDNRB	DEDN6526A
+FGFR3	LY3076226
+SLC44A4	ASG-5ME
+MMP14	BT1718

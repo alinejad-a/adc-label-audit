@@ -10,7 +10,7 @@ message: >-
 type: software
 authors:
   - given-names: Alireza
-    family-names: Alinejad Lashkariani
+    family-names: Alinejad
 repository-code: https://github.com/alinejad-a/adc-label-audit
 url: https://alinejad-a.github.io/adc-label-audit/
 abstract: >-
@@ -18,15 +18,24 @@ abstract: >-
   on how well they recover known targets. This audit runs that
   benchmark with the biology removed, ranking the human cell-surface
   proteome by the number of PubMed records NCBI links to each gene.
-  Attention alone reaches ROC-AUC 0.808 on a hand-assembled label set
-  and 0.890 on one derived by rule from ClinicalTrials.gov and ChEMBL.
-  The rule-built set scores higher because ChEMBL has no target
-  annotation for the newest ADCs, and those are the least-studied
-  genes, so automated curation concentrates the bias rather than
-  removing it. Open Targets does not repair the gap: its drug records
-  are a subset of ChEMBL's.
+  Attention alone reaches ROC-AUC 0.890 on a label set derived by
+  rule from ClinicalTrials.gov and ChEMBL, 0.880 on bispecific
+  antibody targets and 0.816 on CAR-T targets. Publications counted
+  only up to each target's first registered trial show the attention
+  preceded the trials, and a literature frozen in 2010 forecasts later
+  targets at 0.745. ChEMBL and Open Targets carry no antibody target
+  for the newest drugs. The repository includes an attention-matched
+  AUC on which a citation-only ranking scores exactly 0.5. Scored on
+  it, generic cancer evidence cannot be told from a random score.
+  Tissue-restricted expression passes in solid-tumour and blood-cancer
+  targets and forward in time, but equally in a control set of
+  small-molecule drug targets, so it marks drugged surface proteins in
+  general. Protein abundance in tumour over matched normal tissue is
+  what separates solid-tumour antibody targets from that control. A
+  single command checks any gene list against attention.
 keywords:
-  - antibody-drug conjugates
+  - antibody-drug conjugate
+  - bispecific antibodies
   - target prioritisation
   - benchmarking
   - evaluation metrics

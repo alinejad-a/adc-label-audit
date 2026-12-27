@@ -1,0 +1,98 @@
+symbol	trials	blood_trials	blood_share	group	routes
+ACKR2	2	2	1.0	blood	cart
+ADAM9	2	0	0.0	solid	adctext
+ALPP	5	0	0.0	solid	cart
+AXL	5	0	0.0	solid	adc;adctext;cart
+BSG	3	1	0.333	solid	cart
+CA9	3	0	0.0	solid	cart
+CCR9	2	2	1.0	blood	cart
+CD19	888	637	0.717	blood	adc;adctext;bispecific;cart
+CD1A	2	2	1.0	blood	cart
+CD22	171	155	0.906	blood	adc;adctext;cart
+CD274	22	0	0.0	solid	adctext;cart
+CD276	33	0	0.0	solid	adc;adctext
+CD33	106	104	0.981	blood	adc;cart
+CD37	0	0		unclassified	
+CD38	12	9	0.75	blood	adctext;cart
+CD44	4	0	0.0	solid	adc
+CD46	4	1	0.25	solid	adctext
+CD5	18	15	0.833	blood	cart
+CD6	2	0	0.0	solid	cart
+CD70	37	9	0.243	solid	cart
+CD74	3	2	0.667	blood	adctext
+CD79B	90	90	1.0	blood	adc;adctext;cart
+CD84	2	2	1.0	blood	cart
+CDH17	5	0	0.0	solid	cart
+CDH3	0	0		unclassified	
+CDH6	8	0	0.0	solid	adc;adctext
+CEACAM5	39	0	0.0	solid	adc;adctext;cart
+CLDN18	12	0	0.0	solid	adctext;bispecific
+CLDN6	2	0	0.0	solid	cart
+CLEC12A	21	20	0.952	blood	cart
+CTLA4	149	0	0.0	solid	bispecific
+DLL3	58	0	0.0	solid	adc;adctext;bispecific
+EFNA4	0	0		unclassified	
+EGFR	110	0	0.0	solid	adc;adctext;bispecific;cart
+ENPP3	0	0		unclassified	
+EPCAM	3	0	0.0	solid	cart
+EPHA2	4	1	0.25	solid	cart
+ERBB2	421	1	0.002	solid	adc;adctext;bispecific;cart
+ERBB3	31	0	0.0	solid	adc;adctext;bispecific
+F10	36	0	0.0	solid	bispecific
+F3	14	0	0.0	solid	adc;adctext
+F9	36	0	0.0	solid	bispecific
+FCRL5	2	2	1.0	blood	cart
+FGFR2	0	0		unclassified	
+FOLH1	15	0	0.0	solid	adctext;cart
+FOLR1	31	1	0.032	solid	adc;adctext;cart
+GEM	5	2	0.4	solid	cart
+GPC2	2	0	0.0	solid	cart
+GPC3	41	0	0.0	solid	adctext;cart
+GPNMB	11	0	0.0	solid	adc;cart
+GPRC5D	70	66	0.943	blood	bispecific;cart
+GUCY2C	6	0	0.0	solid	cart
+HAVCR1	0	0		unclassified	
+HLA-G	2	0	0.0	solid	cart
+IGF1R	0	0		unclassified	
+IL13RA2	8	0	0.0	solid	cart
+IL2RA	2	2	1.0	blood	adc
+IL3RA	40	38	0.95	blood	adctext;bispecific;cart
+IL7R	3	1	0.333	solid	cart
+ITGB6	6	0	0.0	solid	adc;adctext
+KIR3DL1	4	1	0.25	solid	cart
+KIT	2	2	1.0	blood	cart
+KLRK1	14	2	0.143	solid	cart
+L1CAM	2	0	0.0	solid	cart
+LAG3	3	0	0.0	solid	bispecific
+LAMP1	0	0		unclassified	
+LRRC15	0	0		unclassified	
+LY6E	0	0		unclassified	
+LY75	3	1	0.333	solid	adctext
+MET	63	0	0.0	solid	adc;adctext;bispecific
+MS4A1	292	265	0.908	blood	bispecific;cart
+MSLN	52	0	0.0	solid	adc;adctext;cart
+MUC1	9	0	0.0	solid	cart
+MUC16	0	0		unclassified	
+NCAM1	6	4	0.667	blood	adc;cart
+NECTIN4	100	0	0.0	solid	adc;adctext;cart
+NOTCH3	0	0		unclassified	
+PDCD1	316	6	0.019	solid	bispecific;cart
+PROM1	2	1	0.5	blood	cart
+PSCA	5	0	0.0	solid	cart
+PTK7	5	0	0.0	solid	adc;adctext
+ROR1	19	12	0.632	blood	adc;adctext;cart
+ROR2	2	0	0.0	solid	adc;adctext
+SDC1	0	0		unclassified	
+SEZ6	0	0		unclassified	
+SLC34A2	8	0	0.0	solid	adc;adctext
+SLC39A6	4	0	0.0	solid	adc
+SLITRK6	0	0		unclassified	
+STEAP1	2	0	0.0	solid	cart
+TACSTD2	295	1	0.003	solid	adc;adctext
+TIGIT	33	1	0.03	solid	bispecific
+TNFRSF17	465	352	0.757	blood	adc;adctext;bispecific;cart
+TNFRSF8	215	190	0.884	blood	adc;adctext;cart
+TNFSF13B	9	6	0.667	blood	cart
+TPBG	3	0	0.0	solid	adctext
+TRBC1	3	3	1.0	blood	cart
+VTCN1	4	0	0.0	solid	adc;adctext

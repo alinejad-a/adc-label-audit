@@ -1,0 +1,90 @@
+{
+ "modality": "adc",
+ "names_harvested": 47,
+ "distinct_drugs": 42,
+ "spellings_merged": {
+  "disitamb vedotin": "disitamab vedotin",
+  "distitamab vedotin": "disitamab vedotin",
+  "trastuzmab deruxtecan": "trastuzumab deruxtecan",
+  "trastzumab deruxtecan": "trastuzumab deruxtecan",
+  "upifitimab rilsodotin": "upifitamab rilsodotin"
+ },
+ "closest_distinct_pair": [
+  0.8947368421052632,
+  "tisotumab vedotin",
+  "telisotuzumab vedotin"
+ ],
+ "chembl_status": {
+  "mapped": 31,
+  "no target annotation": 9,
+  "no ChEMBL molecule": 2
+ },
+ "drugs_without_target": [
+  "sacituzumab tirumotecan",
+  "becotatug vedotin",
+  "ifinatamab deruxtecan",
+  "zilovertamab vedotin",
+  "raludotatug deruxtecan",
+  "sonesitatug vedotin",
+  "upifitamab rilsodotin",
+  "vobramitamab duocarmazine",
+  "cofetuzumab pelidotin",
+  "felmetatug vedotin",
+  "ozuriftamab vedotin"
+ ],
+ "text_recovered": {
+  "sacituzumab tirumotecan": [
+   "TACSTD2"
+  ],
+  "ifinatamab deruxtecan": [
+   "CD276"
+  ],
+  "vobramitamab duocarmazine": [
+   "CD276"
+  ],
+  "cofetuzumab pelidotin": [
+   "PTK7"
+  ],
+  "ozuriftamab vedotin": [
+   "ROR2"
+  ]
+ },
+ "text_rule_validation": {
+  "drugs_with_chembl_target": 31,
+  "text_agrees": 16,
+  "text_disagrees": 0,
+  "text_makes_no_call": 15
+ },
+ "drugs_dated_earlier_by_code_name": 21,
+ "genes_chembl": [
+  "AXL",
+  "CD19",
+  "CD22",
+  "CD33",
+  "CD44",
+  "CD79B",
+  "CEACAM5",
+  "DLL3",
+  "EGFR",
+  "ERBB2",
+  "ERBB3",
+  "F3",
+  "FOLR1",
+  "GPNMB",
+  "IL2RA",
+  "ITGB6",
+  "MET",
+  "MSLN",
+  "NCAM1",
+  "NECTIN4",
+  "SLC39A6",
+  "TACSTD2",
+  "TNFRSF17",
+  "TNFRSF8"
+ ],
+ "genes_text_only": [
+  "CD276",
+  "PTK7",
+  "ROR2"
+ ]
+}

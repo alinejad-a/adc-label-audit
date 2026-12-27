@@ -1,0 +1,8284 @@
+{
+ "generated": "2026-12-27",
+ "sanity_records": {
+  "ERBB2": 17050,
+  "EGFR": 20322
+ },
+ "adc": {
+  "modality": "adc",
+  "universe": 4112,
+  "background": 4055,
+  "known_targets": 57,
+  "background_median_records": 55.0,
+  "rule_targets": [
+   "AXL",
+   "CD19",
+   "CD22",
+   "CD276",
+   "CD33",
+   "CD44",
+   "CD79B",
+   "CEACAM5",
+   "DLL3",
+   "EGFR",
+   "ERBB2",
+   "ERBB3",
+   "F3",
+   "FOLR1",
+   "GPNMB",
+   "IL2RA",
+   "ITGB6",
+   "MET",
+   "MSLN",
+   "NCAM1",
+   "NECTIN4",
+   "PTK7",
+   "ROR2",
+   "SLC39A6",
+   "TACSTD2",
+   "TNFRSF17",
+   "TNFRSF8"
+  ],
+  "rule_targets_outside_surface_set": [
+   "CD276",
+   "DLL3",
+   "F3",
+   "IL2RA",
+   "MET",
+   "TACSTD2"
+  ],
+  "label_sets": {
+   "rule_chembl": {
+    "n": 24,
+    "roc_auc": 0.89,
+    "ci95": [
+     0.85,
+     0.925
+    ],
+    "pr_auc": 0.121,
+    "pr_baseline": 0.0059,
+    "pr_lift": 20.5,
+    "median_records": 428.0
+   },
+   "rule_chembl_plus_text": {
+    "n": 27,
+    "roc_auc": 0.886,
+    "ci95": [
+     0.849,
+     0.92
+    ],
+    "pr_auc": 0.112,
+    "pr_baseline": 0.0066,
+    "pr_lift": 17.0,
+    "median_records": 427.0
+   },
+   "rule_surface_only": {
+    "n": 21,
+    "roc_auc": 0.874,
+    "ci95": [
+     0.831,
+     0.914
+    ],
+    "pr_auc": 0.121,
+    "pr_baseline": 0.0052,
+    "pr_lift": 23.5,
+    "median_records": 329.0
+   },
+   "hand": {
+    "n": 54,
+    "roc_auc": 0.808,
+    "ci95": [
+     0.758,
+     0.854
+    ],
+    "pr_auc": 0.084,
+    "pr_baseline": 0.0131,
+    "pr_lift": 6.4,
+    "median_records": 286.5
+   },
+   "hand_with_trial": {
+    "n": 53,
+    "roc_auc": 0.806,
+    "ci95": [
+     0.755,
+     0.852
+    ],
+    "pr_auc": 0.083,
+    "pr_baseline": 0.0129,
+    "pr_lift": 6.5,
+    "median_records": 279.0
+   },
+   "hand_named_in_trial": {
+    "n": 38,
+    "roc_auc": 0.83,
+    "ci95": [
+     0.784,
+     0.875
+    ],
+    "pr_auc": 0.087,
+    "pr_baseline": 0.0093,
+    "pr_lift": 9.4,
+    "median_records": 291.0
+   }
+  },
+  "second_surface_definition": {
+   "genes": 3119,
+   "shared_with_main": 2473,
+   "rule_targets_it_contains": 27,
+   "rule_targets": 27,
+   "roc_auc": 0.893,
+   "ci95": [
+    0.858,
+    0.925
+   ]
+  },
+  "curation": {
+   "found_n": 24,
+   "found_median": 428.0,
+   "missed_n": 33,
+   "missed_median": 200.0
+  },
+  "attention_matched": {
+   "label_set": "rule_chembl_plus_text",
+   "neighbours_each_side": 10,
+   "null_draws": 10000,
+   "positives_matched": 25,
+   "positives_total": 27,
+   "citation_only_auc": 0.5,
+   "random_score_mean": 0.5,
+   "random_score_sd": 0.061,
+   "random_score_95th_percentile": 0.599
+  },
+  "before_first_trial": {
+   "genes_dated": 56,
+   "median_percentile_then": 0.818,
+   "mean_percentile_then": 0.778,
+   "mean_percentile_now": 0.807,
+   "median_percentile_now": 0.85,
+   "mean_percentile_five_years_earlier": 0.762,
+   "moved_up": 38,
+   "moved_down": 18,
+   "median_records_then": 102.0,
+   "earliest": "1999-11-01",
+   "share_top_quartile_then": 0.643,
+   "share_top_decile_then": 0.339
+  },
+  "forecast": {
+   "2010": {
+    "targets_first_tried_later": 48,
+    "known_targets_left_out": 9,
+    "roc_auc": 0.745,
+    "ci95": [
+     0.694,
+     0.796
+    ],
+    "roc_auc_with_today_counts": 0.792
+   },
+   "2015": {
+    "targets_first_tried_later": 21,
+    "known_targets_left_out": 36,
+    "roc_auc": 0.75,
+    "ci95": [
+     0.663,
+     0.83
+    ],
+    "roc_auc_with_today_counts": 0.777
+   },
+   "2020": {
+    "targets_first_tried_later": 6,
+    "known_targets_left_out": 51,
+    "roc_auc": 0.693,
+    "ci95": [
+     0.572,
+     0.796
+    ],
+    "roc_auc_with_today_counts": 0.724
+   }
+  },
+  "drugs": {
+   "distinct": 42,
+   "with_chembl_target": 31,
+   "without_chembl_target": 11,
+   "median_first_year_with": 2013.5,
+   "median_first_year_without": 2019.8,
+   "recovered_from_text": 5,
+   "dated_earlier_by_code_name": 21
+  },
+  "labels": {
+   "names_harvested": 47,
+   "distinct_drugs": 42,
+   "chembl_status": {
+    "mapped": 31,
+    "no target annotation": 9,
+    "no ChEMBL molecule": 2
+   },
+   "text_rule_validation": {
+    "drugs_with_chembl_target": 31,
+    "text_agrees": 16,
+    "text_disagrees": 0,
+    "text_makes_no_call": 15
+   },
+   "closest_distinct_pair": [
+    0.8947368421052632,
+    "tisotumab vedotin",
+    "telisotuzumab vedotin"
+   ],
+   "spellings_merged": 5
+  }
+ },
+ "adctext": {
+  "modality": "adctext",
+  "universe": 4113,
+  "background": 4052,
+  "known_targets": 36,
+  "background_median_records": 54.5,
+  "rule_targets": [
+   "ADAM9",
+   "AXL",
+   "CD19",
+   "CD22",
+   "CD274",
+   "CD276",
+   "CD38",
+   "CD46",
+   "CD74",
+   "CD79B",
+   "CDH6",
+   "CEACAM5",
+   "CLDN18",
+   "DLL3",
+   "EGFR",
+   "ERBB2",
+   "ERBB3",
+   "F3",
+   "FOLH1",
+   "FOLR1",
+   "GPC3",
+   "IL3RA",
+   "ITGB6",
+   "LY75",
+   "MET",
+   "MSLN",
+   "NECTIN4",
+   "PTK7",
+   "ROR1",
+   "ROR2",
+   "SLC34A2",
+   "TACSTD2",
+   "TNFRSF17",
+   "TNFRSF8",
+   "TPBG",
+   "VTCN1"
+  ],
+  "rule_targets_outside_surface_set": [
+   "CD276",
+   "CD46",
+   "DLL3",
+   "F3",
+   "LY75",
+   "MET",
+   "TACSTD2"
+  ],
+  "label_sets": {
+   "rule_chembl_plus_text": {
+    "n": 36,
+    "roc_auc": 0.851,
+    "ci95": [
+     0.803,
+     0.892
+    ],
+    "pr_auc": 0.114,
+    "pr_baseline": 0.0088,
+    "pr_lift": 12.9,
+    "median_records": 307.0
+   },
+   "rule_surface_only": {
+    "n": 29,
+    "roc_auc": 0.85,
+    "ci95": [
+     0.801,
+     0.892
+    ],
+    "pr_auc": 0.122,
+    "pr_baseline": 0.0071,
+    "pr_lift": 17.2,
+    "median_records": 294.0
+   },
+   "every_adc_list_together": {
+    "n": 61,
+    "roc_auc": 0.824,
+    "ci95": [
+     0.78,
+     0.867
+    ],
+    "pr_auc": 0.108,
+    "pr_baseline": 0.0148,
+    "pr_lift": 7.2,
+    "median_records": 311.0
+   }
+  },
+  "second_surface_definition": {
+   "genes": 3119,
+   "shared_with_main": 2473,
+   "rule_targets_it_contains": 36,
+   "rule_targets": 36,
+   "roc_auc": 0.861,
+   "ci95": [
+    0.817,
+    0.899
+   ]
+  },
+  "attention_matched": {
+   "label_set": "rule_chembl_plus_text",
+   "neighbours_each_side": 10,
+   "null_draws": 10000,
+   "positives_matched": 33,
+   "positives_total": 36,
+   "citation_only_auc": 0.5,
+   "random_score_mean": 0.5,
+   "random_score_sd": 0.052,
+   "random_score_95th_percentile": 0.585
+  },
+  "before_first_trial": {
+   "genes_dated": 36,
+   "median_percentile_then": 0.84,
+   "mean_percentile_then": 0.826,
+   "mean_percentile_now": 0.846,
+   "median_percentile_now": 0.86,
+   "mean_percentile_five_years_earlier": 0.812,
+   "moved_up": 17,
+   "moved_down": 16,
+   "median_records_then": 205.0,
+   "earliest": "2011-07-08",
+   "share_top_quartile_then": 0.722,
+   "share_top_decile_then": 0.361
+  },
+  "forecast": {
+   "2010": {
+    "targets_first_tried_later": 36,
+    "known_targets_left_out": 0,
+    "roc_auc": 0.794,
+    "ci95": [
+     0.738,
+     0.842
+    ],
+    "roc_auc_with_today_counts": 0.851
+   },
+   "2015": {
+    "targets_first_tried_later": 31,
+    "known_targets_left_out": 5,
+    "roc_auc": 0.802,
+    "ci95": [
+     0.747,
+     0.853
+    ],
+    "roc_auc_with_today_counts": 0.84
+   },
+   "2020": {
+    "targets_first_tried_later": 16,
+    "known_targets_left_out": 20,
+    "roc_auc": 0.842,
+    "ci95": [
+     0.787,
+     0.896
+    ],
+    "roc_auc_with_today_counts": 0.851
+   }
+  },
+  "labels": {
+   "trials_searched": 4605,
+   "genes_named_once_or_more": 55,
+   "min_trials": 2,
+   "recovery": {
+    "rule_built_from_chembl": {
+     "targets": 24,
+     "also_found_in_trial_text": 18,
+     "not_found": [
+      "CD33",
+      "CD44",
+      "GPNMB",
+      "IL2RA",
+      "NCAM1",
+      "SLC39A6"
+     ]
+    },
+    "hand_assembled": {
+     "targets": 54,
+     "also_found_in_trial_text": 31,
+     "not_found": [
+      "CD33",
+      "CD37",
+      "CD70",
+      "CDH3",
+      "CLDN6",
+      "EFNA4",
+      "ENPP3",
+      "FGFR2",
+      "GPNMB",
+      "GUCY2C",
+      "HAVCR1",
+      "IGF1R",
+      "IL2RA",
+      "LAMP1",
+      "LRRC15",
+      "LY6E",
+      "MUC16",
+      "NOTCH3",
+      "SDC1",
+      "SEZ6",
+      "SLC39A6",
+      "SLITRK6",
+      "STEAP1"
+     ]
+    },
+    "new_to_every_other_list": [
+     "CD274",
+     "CD38",
+     "CD46",
+     "IL3RA"
+    ]
+   }
+  }
+ },
+ "bispecific": {
+  "modality": "bispecific",
+  "universe": 4108,
+  "background": 4091,
+  "known_targets": 17,
+  "background_median_records": 55.0,
+  "rule_targets": [
+   "CD19",
+   "CLDN18",
+   "CTLA4",
+   "DLL3",
+   "EGFR",
+   "ERBB2",
+   "ERBB3",
+   "F10",
+   "F9",
+   "GPRC5D",
+   "IL3RA",
+   "LAG3",
+   "MET",
+   "MS4A1",
+   "PDCD1",
+   "TIGIT",
+   "TNFRSF17"
+  ],
+  "rule_targets_outside_surface_set": [
+   "DLL3",
+   "F10",
+   "F9",
+   "MET"
+  ],
+  "label_sets": {
+   "rule_chembl": {
+    "n": 15,
+    "roc_auc": 0.879,
+    "ci95": [
+     0.805,
+     0.941
+    ],
+    "pr_auc": 0.19,
+    "pr_baseline": 0.0037,
+    "pr_lift": 52.1,
+    "median_records": 366.0
+   },
+   "rule_chembl_plus_text": {
+    "n": 17,
+    "roc_auc": 0.88,
+    "ci95": [
+     0.813,
+     0.932
+    ],
+    "pr_auc": 0.171,
+    "pr_baseline": 0.0041,
+    "pr_lift": 41.4,
+    "median_records": 366.0
+   },
+   "rule_surface_only": {
+    "n": 13,
+    "roc_auc": 0.881,
+    "ci95": [
+     0.793,
+     0.945
+    ],
+    "pr_auc": 0.206,
+    "pr_baseline": 0.0032,
+    "pr_lift": 65.0,
+    "median_records": 513.0
+   }
+  },
+  "second_surface_definition": {
+   "genes": 3119,
+   "shared_with_main": 2473,
+   "rule_targets_it_contains": 15,
+   "rule_targets": 17,
+   "roc_auc": 0.888,
+   "ci95": [
+    0.824,
+    0.939
+   ]
+  },
+  "curation": {
+   "found_n": 15,
+   "found_median": 366.0,
+   "missed_n": 2,
+   "missed_median": 414.0
+  },
+  "attention_matched": {
+   "label_set": "rule_chembl_plus_text",
+   "neighbours_each_side": 10,
+   "null_draws": 10000,
+   "positives_matched": 14,
+   "positives_total": 17,
+   "citation_only_auc": 0.5,
+   "random_score_mean": 0.498,
+   "random_score_sd": 0.08,
+   "random_score_95th_percentile": 0.633
+  },
+  "before_first_trial": {
+   "genes_dated": 17,
+   "median_percentile_then": 0.887,
+   "mean_percentile_then": 0.833,
+   "mean_percentile_now": 0.879,
+   "median_percentile_now": 0.886,
+   "mean_percentile_five_years_earlier": 0.801,
+   "moved_up": 10,
+   "moved_down": 5,
+   "median_records_then": 227.0,
+   "earliest": "2006-01-10",
+   "share_top_quartile_then": 0.824,
+   "share_top_decile_then": 0.471
+  },
+  "forecast": {
+   "2010": {
+    "targets_first_tried_later": 16,
+    "known_targets_left_out": 1,
+    "roc_auc": 0.783,
+    "ci95": [
+     0.656,
+     0.896
+    ],
+    "roc_auc_with_today_counts": 0.888
+   },
+   "2015": {
+    "targets_first_tried_later": 13,
+    "known_targets_left_out": 4,
+    "roc_auc": 0.78,
+    "ci95": [
+     0.638,
+     0.902
+    ],
+    "roc_auc_with_today_counts": 0.898
+   }
+  },
+  "drugs": {
+   "distinct": 33,
+   "with_chembl_target": 15,
+   "without_chembl_target": 18,
+   "median_first_year_with": 2017.3,
+   "median_first_year_without": 2020.7,
+   "recovered_from_text": 9,
+   "dated_earlier_by_code_name": 11
+  },
+  "labels": {
+   "names_harvested": 33,
+   "distinct_drugs": 33,
+   "chembl_status": {
+    "mapped": 15,
+    "no target annotation": 16,
+    "no ChEMBL molecule": 2
+   },
+   "text_rule_validation": {
+    "drugs_with_chembl_target": 15,
+    "text_agrees": 12,
+    "text_disagrees": 1,
+    "text_makes_no_call": 2
+   },
+   "closest_distinct_pair": [
+    0.9285714285714286,
+    "cardonilizumab",
+    "cardunilizumab"
+   ],
+   "spellings_merged": 0
+  }
+ },
+ "cart": {
+  "modality": "cart",
+  "universe": 4104,
+  "background": 4048,
+  "known_targets": 56,
+  "background_median_records": 54.0,
+  "rule_targets": [
+   "ACKR2",
+   "ALPP",
+   "AXL",
+   "BSG",
+   "CA9",
+   "CCR9",
+   "CD19",
+   "CD1A",
+   "CD22",
+   "CD274",
+   "CD33",
+   "CD38",
+   "CD5",
+   "CD6",
+   "CD70",
+   "CD79B",
+   "CD84",
+   "CDH17",
+   "CEACAM5",
+   "CLDN6",
+   "CLEC12A",
+   "EGFR",
+   "EPCAM",
+   "EPHA2",
+   "ERBB2",
+   "FCRL5",
+   "FOLH1",
+   "FOLR1",
+   "GEM",
+   "GPC2",
+   "GPC3",
+   "GPNMB",
+   "GPRC5D",
+   "GUCY2C",
+   "HLA-G",
+   "IL13RA2",
+   "IL3RA",
+   "IL7R",
+   "KIR3DL1",
+   "KIT",
+   "KLRK1",
+   "L1CAM",
+   "MS4A1",
+   "MSLN",
+   "MUC1",
+   "NCAM1",
+   "NECTIN4",
+   "PDCD1",
+   "PROM1",
+   "PSCA",
+   "ROR1",
+   "STEAP1",
+   "TNFRSF17",
+   "TNFRSF8",
+   "TNFSF13B",
+   "TRBC1"
+  ],
+  "rule_targets_outside_surface_set": [],
+  "label_sets": {
+   "rule_chembl_plus_text": {
+    "n": 56,
+    "roc_auc": 0.816,
+    "ci95": [
+     0.769,
+     0.861
+    ],
+    "pr_auc": 0.113,
+    "pr_baseline": 0.0136,
+    "pr_lift": 8.3,
+    "median_records": 346.0
+   },
+   "rule_surface_only": {
+    "n": 56,
+    "roc_auc": 0.816,
+    "ci95": [
+     0.769,
+     0.861
+    ],
+    "pr_auc": 0.113,
+    "pr_baseline": 0.0136,
+    "pr_lift": 8.3,
+    "median_records": 346.0
+   }
+  },
+  "second_surface_definition": {
+   "genes": 3119,
+   "shared_with_main": 2473,
+   "rule_targets_it_contains": 53,
+   "rule_targets": 56,
+   "roc_auc": 0.828,
+   "ci95": [
+    0.78,
+    0.871
+   ]
+  },
+  "attention_matched": {
+   "label_set": "rule_chembl_plus_text",
+   "neighbours_each_side": 10,
+   "null_draws": 10000,
+   "positives_matched": 52,
+   "positives_total": 56,
+   "citation_only_auc": 0.5,
+   "random_score_mean": 0.5,
+   "random_score_sd": 0.042,
+   "random_score_95th_percentile": 0.57
+  },
+  "before_first_trial": {
+   "genes_dated": 56,
+   "median_percentile_then": 0.863,
+   "mean_percentile_then": 0.803,
+   "mean_percentile_now": 0.812,
+   "median_percentile_now": 0.879,
+   "mean_percentile_five_years_earlier": 0.792,
+   "moved_up": 29,
+   "moved_down": 25,
+   "median_records_then": 195.0,
+   "earliest": "2009-05-13",
+   "share_top_quartile_then": 0.679,
+   "share_top_decile_then": 0.411
+  },
+  "forecast": {
+   "2010": {
+    "targets_first_tried_later": 54,
+    "known_targets_left_out": 2,
+    "roc_auc": 0.789,
+    "ci95": [
+     0.736,
+     0.841
+    ],
+    "roc_auc_with_today_counts": 0.814
+   },
+   "2015": {
+    "targets_first_tried_later": 45,
+    "known_targets_left_out": 11,
+    "roc_auc": 0.785,
+    "ci95": [
+     0.722,
+     0.843
+    ],
+    "roc_auc_with_today_counts": 0.802
+   },
+   "2020": {
+    "targets_first_tried_later": 25,
+    "known_targets_left_out": 31,
+    "roc_auc": 0.715,
+    "ci95": [
+     0.64,
+     0.789
+    ],
+    "roc_auc_with_today_counts": 0.73
+   }
+  },
+  "by_trial_support": {
+   "2": {
+    "n": 56,
+    "roc_auc": 0.816
+   },
+   "5": {
+    "n": 29,
+    "roc_auc": 0.849
+   },
+   "10": {
+    "n": 16,
+    "roc_auc": 0.844
+   }
+  },
+  "labels": {
+   "trials_searched": 2771,
+   "genes_named_once_or_more": 95,
+   "min_trials": 2
+  }
+ },
+ "biology_signals": {
+  "signals": [
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.501,
+    "ci95": [
+     0.416,
+     0.589
+    ],
+    "matched_auc": 0.648,
+    "matched_ci95": [
+     0.557,
+     0.735
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0071,
+    "matched_auc_on_text_mined_count": 0.583,
+    "matched_auc_on_both": 0.622,
+    "p_holm": 0.0781
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.552,
+    "roc_auc": 0.459,
+    "ci95": [
+     0.396,
+     0.527
+    ],
+    "matched_auc": 0.671,
+    "matched_ci95": [
+     0.582,
+     0.755
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0028,
+    "matched_auc_on_text_mined_count": 0.594,
+    "matched_auc_on_both": 0.642,
+    "p_holm": 0.0392
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.496,
+    "ci95": [
+     0.421,
+     0.577
+    ],
+    "matched_auc": 0.655,
+    "matched_ci95": [
+     0.561,
+     0.737
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0053,
+    "matched_auc_on_text_mined_count": 0.567,
+    "matched_auc_on_both": 0.608,
+    "p_holm": 0.0636
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.403,
+    "ci95": [
+     0.335,
+     0.479
+    ],
+    "matched_auc": 0.621,
+    "matched_ci95": [
+     0.538,
+     0.7
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0227,
+    "matched_auc_on_text_mined_count": 0.549,
+    "matched_auc_on_both": 0.569,
+    "p_holm": 0.2043
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.498,
+    "roc_auc": 0.663,
+    "ci95": [
+     0.593,
+     0.723
+    ],
+    "matched_auc": 0.483,
+    "matched_ci95": [
+     0.396,
+     0.567
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.6065,
+    "matched_auc_on_text_mined_count": 0.527,
+    "matched_auc_on_both": 0.509,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.647,
+    "ci95": [
+     0.57,
+     0.724
+    ],
+    "matched_auc": 0.59,
+    "matched_ci95": [
+     0.499,
+     0.684
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.067,
+    "matched_auc_on_text_mined_count": 0.604,
+    "matched_auc_on_both": 0.615,
+    "p_holm": 0.536
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.26,
+    "roc_auc": 0.796,
+    "ci95": [
+     0.708,
+     0.866
+    ],
+    "matched_auc": 0.662,
+    "matched_ci95": [
+     0.545,
+     0.769
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0041,
+    "matched_auc_on_text_mined_count": 0.692,
+    "matched_auc_on_both": 0.676,
+    "p_holm": 0.0533
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.668,
+    "ci95": [
+     0.61,
+     0.707
+    ],
+    "matched_auc": 0.541,
+    "matched_ci95": [
+     0.484,
+     0.583
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.2566,
+    "matched_auc_on_text_mined_count": 0.553,
+    "matched_auc_on_both": 0.538,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.624,
+    "ci95": [
+     0.526,
+     0.719
+    ],
+    "matched_auc": 0.492,
+    "matched_ci95": [
+     0.371,
+     0.601
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.5578,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.487,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.715,
+    "ci95": [
+     0.618,
+     0.801
+    ],
+    "matched_auc": 0.646,
+    "matched_ci95": [
+     0.545,
+     0.744
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0076,
+    "matched_auc_on_text_mined_count": 0.627,
+    "matched_auc_on_both": 0.612,
+    "p_holm": 0.0781
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.614,
+    "ci95": [
+     0.534,
+     0.709
+    ],
+    "matched_auc": 0.538,
+    "matched_ci95": [
+     0.452,
+     0.631
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.2697,
+    "matched_auc_on_text_mined_count": 0.539,
+    "matched_auc_on_both": 0.525,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.606,
+    "ci95": [
+     0.52,
+     0.715
+    ],
+    "matched_auc": 0.446,
+    "matched_ci95": [
+     0.344,
+     0.546
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.8078,
+    "matched_auc_on_text_mined_count": 0.462,
+    "matched_auc_on_both": 0.457,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.202,
+    "roc_auc": 0.629,
+    "ci95": [
+     0.525,
+     0.744
+    ],
+    "matched_auc": 0.48,
+    "matched_ci95": [
+     0.374,
+     0.593
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.626,
+    "matched_auc_on_text_mined_count": 0.47,
+    "matched_auc_on_both": 0.484,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.575,
+    "ci95": [
+     0.502,
+     0.651
+    ],
+    "matched_auc": 0.498,
+    "matched_ci95": [
+     0.444,
+     0.563
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.5143,
+    "matched_auc_on_text_mined_count": 0.495,
+    "matched_auc_on_both": 0.488,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.907,
+    "ci95": [
+     0.855,
+     0.951
+    ],
+    "matched_auc": 0.764,
+    "matched_ci95": [
+     0.65,
+     0.866
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.748,
+    "matched_auc_on_both": 0.737
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.894,
+    "ci95": [
+     0.855,
+     0.932
+    ],
+    "matched_auc": 0.656,
+    "matched_ci95": [
+     0.575,
+     0.731
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0051,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.564
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "rule_chembl_plus_text",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.134,
+    "roc_auc": 0.926,
+    "ci95": [
+     0.865,
+     0.97
+    ],
+    "matched_auc": 0.858,
+    "matched_ci95": [
+     0.781,
+     0.924
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.834,
+    "matched_auc_on_both": 0.829
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.537,
+    "ci95": [
+     0.471,
+     0.604
+    ],
+    "matched_auc": 0.656,
+    "matched_ci95": [
+     0.59,
+     0.716
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.604,
+    "matched_auc_on_both": 0.643,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.552,
+    "roc_auc": 0.477,
+    "ci95": [
+     0.424,
+     0.53
+    ],
+    "matched_auc": 0.657,
+    "matched_ci95": [
+     0.591,
+     0.715
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.597,
+    "matched_auc_on_both": 0.637,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.521,
+    "ci95": [
+     0.463,
+     0.579
+    ],
+    "matched_auc": 0.654,
+    "matched_ci95": [
+     0.59,
+     0.71
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.579,
+    "matched_auc_on_both": 0.628,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.435,
+    "ci95": [
+     0.378,
+     0.494
+    ],
+    "matched_auc": 0.607,
+    "matched_ci95": [
+     0.544,
+     0.667
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0037,
+    "matched_auc_on_text_mined_count": 0.549,
+    "matched_auc_on_both": 0.591,
+    "p_holm": 0.0296
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.498,
+    "roc_auc": 0.642,
+    "ci95": [
+     0.596,
+     0.686
+    ],
+    "matched_auc": 0.496,
+    "matched_ci95": [
+     0.448,
+     0.549
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.5442,
+    "matched_auc_on_text_mined_count": 0.529,
+    "matched_auc_on_both": 0.498,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.668,
+    "ci95": [
+     0.617,
+     0.721
+    ],
+    "matched_auc": 0.635,
+    "matched_ci95": [
+     0.574,
+     0.702
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0005,
+    "matched_auc_on_text_mined_count": 0.636,
+    "matched_auc_on_both": 0.64,
+    "p_holm": 0.005
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.26,
+    "roc_auc": 0.818,
+    "ci95": [
+     0.764,
+     0.867
+    ],
+    "matched_auc": 0.723,
+    "matched_ci95": [
+     0.655,
+     0.786
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.739,
+    "matched_auc_on_both": 0.705,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.678,
+    "ci95": [
+     0.645,
+     0.704
+    ],
+    "matched_auc": 0.562,
+    "matched_ci95": [
+     0.528,
+     0.59
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0647,
+    "matched_auc_on_text_mined_count": 0.578,
+    "matched_auc_on_both": 0.552,
+    "p_holm": 0.4529
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.634,
+    "ci95": [
+     0.563,
+     0.701
+    ],
+    "matched_auc": 0.539,
+    "matched_ci95": [
+     0.452,
+     0.621
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.1677,
+    "matched_auc_on_text_mined_count": 0.545,
+    "matched_auc_on_both": 0.513,
+    "p_holm": 0.8385
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.686,
+    "ci95": [
+     0.623,
+     0.744
+    ],
+    "matched_auc": 0.618,
+    "matched_ci95": [
+     0.546,
+     0.687
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0013,
+    "matched_auc_on_text_mined_count": 0.604,
+    "matched_auc_on_both": 0.603,
+    "p_holm": 0.0117
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.604,
+    "ci95": [
+     0.548,
+     0.663
+    ],
+    "matched_auc": 0.553,
+    "matched_ci95": [
+     0.497,
+     0.612
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0965,
+    "matched_auc_on_text_mined_count": 0.551,
+    "matched_auc_on_both": 0.546,
+    "p_holm": 0.579
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.635,
+    "ci95": [
+     0.574,
+     0.696
+    ],
+    "matched_auc": 0.501,
+    "matched_ci95": [
+     0.422,
+     0.578
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.493,
+    "matched_auc_on_text_mined_count": 0.521,
+    "matched_auc_on_both": 0.517,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.202,
+    "roc_auc": 0.59,
+    "ci95": [
+     0.521,
+     0.663
+    ],
+    "matched_auc": 0.477,
+    "matched_ci95": [
+     0.402,
+     0.555
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.7141,
+    "matched_auc_on_text_mined_count": 0.471,
+    "matched_auc_on_both": 0.477,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "all_known",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.543,
+    "ci95": [
+     0.506,
+     0.588
+    ],
+    "matched_auc": 0.491,
+    "matched_ci95": [
+     0.461,
+     0.526
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.5952,
+    "matched_auc_on_text_mined_count": 0.492,
+    "matched_auc_on_both": 0.488,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "all_known",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.875,
+    "ci95": [
+     0.834,
+     0.91
+    ],
+    "matched_auc": 0.771,
+    "matched_ci95": [
+     0.7,
+     0.837
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.754,
+    "matched_auc_on_both": 0.75
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "all_known",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.828,
+    "ci95": [
+     0.787,
+     0.867
+    ],
+    "matched_auc": 0.616,
+    "matched_ci95": [
+     0.555,
+     0.675
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0018,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.538
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "all_known",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.134,
+    "roc_auc": 0.821,
+    "ci95": [
+     0.762,
+     0.874
+    ],
+    "matched_auc": 0.758,
+    "matched_ci95": [
+     0.694,
+     0.82
+    ],
+    "positives_matched": 55,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.748,
+    "matched_auc_on_both": 0.739
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.358,
+    "roc_auc": 0.524,
+    "ci95": [
+     0.45,
+     0.609
+    ],
+    "matched_auc": 0.671,
+    "matched_ci95": [
+     0.592,
+     0.748
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0004,
+    "matched_auc_on_text_mined_count": 0.605,
+    "matched_auc_on_both": 0.625,
+    "p_holm": 0.0048
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.552,
+    "roc_auc": 0.462,
+    "ci95": [
+     0.408,
+     0.519
+    ],
+    "matched_auc": 0.683,
+    "matched_ci95": [
+     0.618,
+     0.743
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.603,
+    "matched_auc_on_both": 0.631,
+    "p_holm": 0.0039
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.482,
+    "roc_auc": 0.515,
+    "ci95": [
+     0.448,
+     0.585
+    ],
+    "matched_auc": 0.668,
+    "matched_ci95": [
+     0.595,
+     0.739
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0004,
+    "matched_auc_on_text_mined_count": 0.588,
+    "matched_auc_on_both": 0.61,
+    "p_holm": 0.0048
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.419,
+    "ci95": [
+     0.359,
+     0.48
+    ],
+    "matched_auc": 0.633,
+    "matched_ci95": [
+     0.558,
+     0.703
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0059,
+    "matched_auc_on_text_mined_count": 0.558,
+    "matched_auc_on_both": 0.577,
+    "p_holm": 0.059
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.498,
+    "roc_auc": 0.633,
+    "ci95": [
+     0.575,
+     0.69
+    ],
+    "matched_auc": 0.465,
+    "matched_ci95": [
+     0.395,
+     0.535
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.7468,
+    "matched_auc_on_text_mined_count": 0.507,
+    "matched_auc_on_both": 0.487,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.616,
+    "ci95": [
+     0.552,
+     0.682
+    ],
+    "matched_auc": 0.58,
+    "matched_ci95": [
+     0.509,
+     0.653
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0589,
+    "matched_auc_on_text_mined_count": 0.572,
+    "matched_auc_on_both": 0.583,
+    "p_holm": 0.4712
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.26,
+    "roc_auc": 0.826,
+    "ci95": [
+     0.765,
+     0.879
+    ],
+    "matched_auc": 0.69,
+    "matched_ci95": [
+     0.606,
+     0.773
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0002,
+    "matched_auc_on_text_mined_count": 0.731,
+    "matched_auc_on_both": 0.694,
+    "p_holm": 0.0028
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.691,
+    "ci95": [
+     0.659,
+     0.71
+    ],
+    "matched_auc": 0.566,
+    "matched_ci95": [
+     0.535,
+     0.589
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0995,
+    "matched_auc_on_text_mined_count": 0.584,
+    "matched_auc_on_both": 0.559,
+    "p_holm": 0.6097
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.633,
+    "ci95": [
+     0.541,
+     0.713
+    ],
+    "matched_auc": 0.507,
+    "matched_ci95": [
+     0.401,
+     0.602
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.4454,
+    "matched_auc_on_text_mined_count": 0.531,
+    "matched_auc_on_both": 0.498,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.674,
+    "ci95": [
+     0.602,
+     0.75
+    ],
+    "matched_auc": 0.601,
+    "matched_ci95": [
+     0.511,
+     0.687
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0257,
+    "matched_auc_on_text_mined_count": 0.586,
+    "matched_auc_on_both": 0.572,
+    "p_holm": 0.2313
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.634,
+    "ci95": [
+     0.561,
+     0.72
+    ],
+    "matched_auc": 0.57,
+    "matched_ci95": [
+     0.493,
+     0.651
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0871,
+    "matched_auc_on_text_mined_count": 0.575,
+    "matched_auc_on_both": 0.561,
+    "p_holm": 0.6097
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.623,
+    "ci95": [
+     0.541,
+     0.708
+    ],
+    "matched_auc": 0.489,
+    "matched_ci95": [
+     0.388,
+     0.592
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.5859,
+    "matched_auc_on_text_mined_count": 0.501,
+    "matched_auc_on_both": 0.517,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.309,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.589,
+    "ci95": [
+     0.506,
+     0.68
+    ],
+    "matched_auc": 0.47,
+    "matched_ci95": [
+     0.377,
+     0.576
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.7129,
+    "matched_auc_on_text_mined_count": 0.449,
+    "matched_auc_on_both": 0.469,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.566,
+    "ci95": [
+     0.509,
+     0.637
+    ],
+    "matched_auc": 0.501,
+    "matched_ci95": [
+     0.464,
+     0.549
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.4907,
+    "matched_auc_on_text_mined_count": 0.493,
+    "matched_auc_on_both": 0.493,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.898,
+    "ci95": [
+     0.851,
+     0.94
+    ],
+    "matched_auc": 0.783,
+    "matched_ci95": [
+     0.683,
+     0.871
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.773,
+    "matched_auc_on_both": 0.774
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.861,
+    "ci95": [
+     0.824,
+     0.899
+    ],
+    "matched_auc": 0.598,
+    "matched_ci95": [
+     0.505,
+     0.68
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0298,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.531
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "adc_from_trial_text",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.134,
+    "roc_auc": 0.879,
+    "ci95": [
+     0.81,
+     0.942
+    ],
+    "matched_auc": 0.828,
+    "matched_ci95": [
+     0.75,
+     0.9
+    ],
+    "positives_matched": 33,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.801,
+    "matched_auc_on_both": 0.81
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.542,
+    "ci95": [
+     0.437,
+     0.654
+    ],
+    "matched_auc": 0.732,
+    "matched_ci95": [
+     0.653,
+     0.815
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0018,
+    "matched_auc_on_text_mined_count": 0.668,
+    "matched_auc_on_both": 0.712,
+    "p_holm": 0.0198
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.552,
+    "roc_auc": 0.547,
+    "ci95": [
+     0.457,
+     0.633
+    ],
+    "matched_auc": 0.791,
+    "matched_ci95": [
+     0.728,
+     0.856
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.749,
+    "matched_auc_on_both": 0.792,
+    "p_holm": 0.0042
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.588,
+    "ci95": [
+     0.478,
+     0.687
+    ],
+    "matched_auc": 0.759,
+    "matched_ci95": [
+     0.677,
+     0.839
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0006,
+    "matched_auc_on_text_mined_count": 0.731,
+    "matched_auc_on_both": 0.765,
+    "p_holm": 0.0072
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.54,
+    "ci95": [
+     0.436,
+     0.649
+    ],
+    "matched_auc": 0.772,
+    "matched_ci95": [
+     0.687,
+     0.85
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0004,
+    "matched_auc_on_text_mined_count": 0.745,
+    "matched_auc_on_both": 0.763,
+    "p_holm": 0.0052
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.557,
+    "ci95": [
+     0.472,
+     0.646
+    ],
+    "matched_auc": 0.34,
+    "matched_ci95": [
+     0.252,
+     0.432
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.9784,
+    "matched_auc_on_text_mined_count": 0.349,
+    "matched_auc_on_both": 0.322,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.112,
+    "roc_auc": 0.672,
+    "ci95": [
+     0.573,
+     0.77
+    ],
+    "matched_auc": 0.623,
+    "matched_ci95": [
+     0.501,
+     0.743
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0636,
+    "matched_auc_on_text_mined_count": 0.627,
+    "matched_auc_on_both": 0.646,
+    "p_holm": 0.5724
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.596,
+    "spearman_with_attention": 0.259,
+    "roc_auc": 0.68,
+    "ci95": [
+     0.537,
+     0.815
+    ],
+    "matched_auc": 0.561,
+    "matched_ci95": [
+     0.384,
+     0.743
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.2197,
+    "matched_auc_on_text_mined_count": 0.527,
+    "matched_auc_on_both": 0.557,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.55,
+    "roc_auc": 0.586,
+    "ci95": [
+     0.49,
+     0.677
+    ],
+    "matched_auc": 0.461,
+    "matched_ci95": [
+     0.352,
+     0.556
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.6707,
+    "matched_auc_on_text_mined_count": 0.442,
+    "matched_auc_on_both": 0.462,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.575,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.573,
+    "ci95": [
+     0.428,
+     0.718
+    ],
+    "matched_auc": 0.427,
+    "matched_ci95": [
+     0.249,
+     0.607
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.8084,
+    "matched_auc_on_text_mined_count": 0.468,
+    "matched_auc_on_both": 0.409,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.085,
+    "roc_auc": 0.684,
+    "ci95": [
+     0.603,
+     0.775
+    ],
+    "matched_auc": 0.636,
+    "matched_ci95": [
+     0.55,
+     0.734
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0451,
+    "matched_auc_on_text_mined_count": 0.55,
+    "matched_auc_on_both": 0.557,
+    "p_holm": 0.451
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.616,
+    "ci95": [
+     0.494,
+     0.74
+    ],
+    "matched_auc": 0.531,
+    "matched_ci95": [
+     0.435,
+     0.647
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.3409,
+    "matched_auc_on_text_mined_count": 0.527,
+    "matched_auc_on_both": 0.517,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.711,
+    "ci95": [
+     0.582,
+     0.84
+    ],
+    "matched_auc": 0.613,
+    "matched_ci95": [
+     0.462,
+     0.751
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0799,
+    "matched_auc_on_text_mined_count": 0.579,
+    "matched_auc_on_both": 0.553,
+    "p_holm": 0.6392
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.201,
+    "roc_auc": 0.615,
+    "ci95": [
+     0.496,
+     0.744
+    ],
+    "matched_auc": 0.39,
+    "matched_ci95": [
+     0.277,
+     0.53
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.9141,
+    "matched_auc_on_text_mined_count": 0.382,
+    "matched_auc_on_both": 0.418,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "bispecific",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.63,
+    "ci95": [
+     0.539,
+     0.749
+    ],
+    "matched_auc": 0.551,
+    "matched_ci95": [
+     0.459,
+     0.659
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.2567,
+    "matched_auc_on_text_mined_count": 0.518,
+    "matched_auc_on_both": 0.54,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "bispecific",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.873,
+    "ci95": [
+     0.78,
+     0.946
+    ],
+    "matched_auc": 0.655,
+    "matched_ci95": [
+     0.524,
+     0.774
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0268,
+    "matched_auc_on_text_mined_count": 0.596,
+    "matched_auc_on_both": 0.688
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "bispecific",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.899,
+    "ci95": [
+     0.842,
+     0.948
+    ],
+    "matched_auc": 0.733,
+    "matched_ci95": [
+     0.59,
+     0.856
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0018,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.563
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "bispecific",
+    "coverage": 0.114,
+    "spearman_with_attention": 0.126,
+    "roc_auc": 0.949,
+    "ci95": [
+     0.883,
+     0.987
+    ],
+    "matched_auc": 0.907,
+    "matched_ci95": [
+     0.821,
+     0.97
+    ],
+    "positives_matched": 14,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.87,
+    "matched_auc_on_both": 0.879
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.59,
+    "ci95": [
+     0.481,
+     0.718
+    ],
+    "matched_auc": 0.701,
+    "matched_ci95": [
+     0.595,
+     0.823
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.038,
+    "matched_auc_on_text_mined_count": 0.709,
+    "matched_auc_on_both": 0.758,
+    "p_holm": 0.418
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.552,
+    "roc_auc": 0.619,
+    "ci95": [
+     0.52,
+     0.722
+    ],
+    "matched_auc": 0.79,
+    "matched_ci95": [
+     0.679,
+     0.895
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.0047,
+    "matched_auc_on_text_mined_count": 0.804,
+    "matched_auc_on_both": 0.843,
+    "p_holm": 0.0611
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.676,
+    "ci95": [
+     0.568,
+     0.785
+    ],
+    "matched_auc": 0.788,
+    "matched_ci95": [
+     0.699,
+     0.882
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.0052,
+    "matched_auc_on_text_mined_count": 0.845,
+    "matched_auc_on_both": 0.843,
+    "p_holm": 0.0624
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.659,
+    "ci95": [
+     0.523,
+     0.795
+    ],
+    "matched_auc": 0.805,
+    "matched_ci95": [
+     0.671,
+     0.912
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.0031,
+    "matched_auc_on_text_mined_count": 0.806,
+    "matched_auc_on_both": 0.825,
+    "p_holm": 0.0434
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.458,
+    "ci95": [
+     0.385,
+     0.503
+    ],
+    "matched_auc": 0.268,
+    "matched_ci95": [
+     0.175,
+     0.346
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.9798,
+    "matched_auc_on_text_mined_count": 0.242,
+    "matched_auc_on_both": 0.228,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.112,
+    "roc_auc": 0.634,
+    "ci95": [
+     0.519,
+     0.787
+    ],
+    "matched_auc": 0.569,
+    "matched_ci95": [
+     0.398,
+     0.743
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.271,
+    "matched_auc_on_text_mined_count": 0.6,
+    "matched_auc_on_both": 0.619,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.596,
+    "spearman_with_attention": 0.259,
+    "roc_auc": 0.558,
+    "ci95": [
+     0.304,
+     0.788
+    ],
+    "matched_auc": 0.507,
+    "matched_ci95": [
+     0.229,
+     0.795
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.4697,
+    "matched_auc_on_text_mined_count": 0.444,
+    "matched_auc_on_both": 0.496,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.55,
+    "roc_auc": 0.458,
+    "ci95": [
+     0.277,
+     0.64
+    ],
+    "matched_auc": 0.369,
+    "matched_ci95": [
+     0.191,
+     0.543
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.867,
+    "matched_auc_on_text_mined_count": 0.315,
+    "matched_auc_on_both": 0.364,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.575,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.452,
+    "ci95": [
+     0.274,
+     0.658
+    ],
+    "matched_auc": 0.333,
+    "matched_ci95": [
+     0.089,
+     0.584
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.9265,
+    "matched_auc_on_text_mined_count": 0.355,
+    "matched_auc_on_both": 0.321,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.085,
+    "roc_auc": 0.64,
+    "ci95": [
+     0.545,
+     0.772
+    ],
+    "matched_auc": 0.629,
+    "matched_ci95": [
+     0.512,
+     0.76
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.1287,
+    "matched_auc_on_text_mined_count": 0.528,
+    "matched_auc_on_both": 0.568,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.46,
+    "ci95": [
+     0.456,
+     0.464
+    ],
+    "matched_auc": 0.4,
+    "matched_ci95": [
+     0.346,
+     0.452
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.8017,
+    "matched_auc_on_text_mined_count": 0.41,
+    "matched_auc_on_both": 0.372,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.638,
+    "ci95": [
+     0.497,
+     0.791
+    ],
+    "matched_auc": 0.614,
+    "matched_ci95": [
+     0.439,
+     0.778
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.1584,
+    "matched_auc_on_text_mined_count": 0.511,
+    "matched_auc_on_both": 0.441,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.201,
+    "roc_auc": 0.457,
+    "ci95": [
+     0.344,
+     0.618
+    ],
+    "matched_auc": 0.255,
+    "matched_ci95": [
+     0.227,
+     0.281
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.9852,
+    "matched_auc_on_text_mined_count": 0.295,
+    "matched_auc_on_both": 0.245,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.481,
+    "ci95": [
+     0.478,
+     0.484
+    ],
+    "matched_auc": 0.432,
+    "matched_ci95": [
+     0.383,
+     0.474
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.7184,
+    "matched_auc_on_text_mined_count": 0.403,
+    "matched_auc_on_both": 0.408,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.804,
+    "ci95": [
+     0.648,
+     0.936
+    ],
+    "matched_auc": 0.546,
+    "matched_ci95": [
+     0.373,
+     0.719
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.338,
+    "matched_auc_on_text_mined_count": 0.437,
+    "matched_auc_on_both": 0.587
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.905,
+    "ci95": [
+     0.82,
+     0.972
+    ],
+    "matched_auc": 0.873,
+    "matched_ci95": [
+     0.798,
+     0.941
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.0004,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.673
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "bispecific_not_adc",
+    "coverage": 0.114,
+    "spearman_with_attention": 0.126,
+    "roc_auc": 0.908,
+    "ci95": [
+     0.774,
+     0.983
+    ],
+    "matched_auc": 0.847,
+    "matched_ci95": [
+     0.692,
+     0.971
+    ],
+    "positives_matched": 7,
+    "p_above_random": 0.0012,
+    "matched_auc_on_text_mined_count": 0.816,
+    "matched_auc_on_both": 0.826
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.358,
+    "roc_auc": 0.595,
+    "ci95": [
+     0.536,
+     0.649
+    ],
+    "matched_auc": 0.73,
+    "matched_ci95": [
+     0.681,
+     0.779
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.686,
+    "matched_auc_on_both": 0.72,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.553,
+    "roc_auc": 0.523,
+    "ci95": [
+     0.47,
+     0.572
+    ],
+    "matched_auc": 0.711,
+    "matched_ci95": [
+     0.659,
+     0.762
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.691,
+    "matched_auc_on_both": 0.7,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.482,
+    "roc_auc": 0.595,
+    "ci95": [
+     0.539,
+     0.648
+    ],
+    "matched_auc": 0.728,
+    "matched_ci95": [
+     0.671,
+     0.78
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.702,
+    "matched_auc_on_both": 0.727,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.538,
+    "roc_auc": 0.513,
+    "ci95": [
+     0.458,
+     0.563
+    ],
+    "matched_auc": 0.701,
+    "matched_ci95": [
+     0.645,
+     0.751
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.674,
+    "matched_auc_on_both": 0.678,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.591,
+    "ci95": [
+     0.54,
+     0.641
+    ],
+    "matched_auc": 0.435,
+    "matched_ci95": [
+     0.378,
+     0.493
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.9371,
+    "matched_auc_on_text_mined_count": 0.435,
+    "matched_auc_on_both": 0.432,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.111,
+    "roc_auc": 0.665,
+    "ci95": [
+     0.598,
+     0.724
+    ],
+    "matched_auc": 0.631,
+    "matched_ci95": [
+     0.562,
+     0.701
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0007,
+    "matched_auc_on_text_mined_count": 0.621,
+    "matched_auc_on_both": 0.626,
+    "p_holm": 0.0063
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.596,
+    "spearman_with_attention": 0.257,
+    "roc_auc": 0.71,
+    "ci95": [
+     0.637,
+     0.778
+    ],
+    "matched_auc": 0.574,
+    "matched_ci95": [
+     0.486,
+     0.658
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0386,
+    "matched_auc_on_text_mined_count": 0.571,
+    "matched_auc_on_both": 0.568,
+    "p_holm": 0.3088
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.616,
+    "ci95": [
+     0.562,
+     0.665
+    ],
+    "matched_auc": 0.502,
+    "matched_ci95": [
+     0.449,
+     0.548
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.4839,
+    "matched_auc_on_text_mined_count": 0.489,
+    "matched_auc_on_both": 0.491,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.112,
+    "roc_auc": 0.577,
+    "ci95": [
+     0.509,
+     0.65
+    ],
+    "matched_auc": 0.448,
+    "matched_ci95": [
+     0.369,
+     0.534
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.8872,
+    "matched_auc_on_text_mined_count": 0.465,
+    "matched_auc_on_both": 0.458,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.084,
+    "roc_auc": 0.714,
+    "ci95": [
+     0.649,
+     0.769
+    ],
+    "matched_auc": 0.635,
+    "matched_ci95": [
+     0.567,
+     0.703
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0006,
+    "matched_auc_on_text_mined_count": 0.628,
+    "matched_auc_on_both": 0.631,
+    "p_holm": 0.006
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.607,
+    "roc_auc": 0.58,
+    "ci95": [
+     0.526,
+     0.64
+    ],
+    "matched_auc": 0.52,
+    "matched_ci95": [
+     0.469,
+     0.575
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.3312,
+    "matched_auc_on_text_mined_count": 0.518,
+    "matched_auc_on_both": 0.498,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.605,
+    "ci95": [
+     0.541,
+     0.671
+    ],
+    "matched_auc": 0.483,
+    "matched_ci95": [
+     0.409,
+     0.561
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.6471,
+    "matched_auc_on_text_mined_count": 0.481,
+    "matched_auc_on_both": 0.473,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.2,
+    "roc_auc": 0.567,
+    "ci95": [
+     0.496,
+     0.64
+    ],
+    "matched_auc": 0.457,
+    "matched_ci95": [
+     0.387,
+     0.533
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.8394,
+    "matched_auc_on_text_mined_count": 0.441,
+    "matched_auc_on_both": 0.454,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "cart",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.243,
+    "roc_auc": 0.545,
+    "ci95": [
+     0.506,
+     0.591
+    ],
+    "matched_auc": 0.488,
+    "matched_ci95": [
+     0.454,
+     0.529
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.6046,
+    "matched_auc_on_text_mined_count": 0.477,
+    "matched_auc_on_both": 0.472,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "cart",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.869,
+    "ci95": [
+     0.824,
+     0.908
+    ],
+    "matched_auc": 0.738,
+    "matched_ci95": [
+     0.665,
+     0.808
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.687,
+    "matched_auc_on_both": 0.7
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "cart",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.855,
+    "ci95": [
+     0.818,
+     0.89
+    ],
+    "matched_auc": 0.68,
+    "matched_ci95": [
+     0.614,
+     0.744
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.575
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "cart",
+    "coverage": 0.113,
+    "spearman_with_attention": 0.123,
+    "roc_auc": 0.776,
+    "ci95": [
+     0.712,
+     0.838
+    ],
+    "matched_auc": 0.711,
+    "matched_ci95": [
+     0.64,
+     0.782
+    ],
+    "positives_matched": 52,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.694,
+    "matched_auc_on_both": 0.688
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.358,
+    "roc_auc": 0.631,
+    "ci95": [
+     0.563,
+     0.707
+    ],
+    "matched_auc": 0.744,
+    "matched_ci95": [
+     0.679,
+     0.809
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.702,
+    "matched_auc_on_both": 0.734,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.553,
+    "roc_auc": 0.543,
+    "ci95": [
+     0.481,
+     0.607
+    ],
+    "matched_auc": 0.702,
+    "matched_ci95": [
+     0.63,
+     0.771
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0004,
+    "matched_auc_on_text_mined_count": 0.705,
+    "matched_auc_on_both": 0.709,
+    "p_holm": 0.0044
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.482,
+    "roc_auc": 0.616,
+    "ci95": [
+     0.548,
+     0.684
+    ],
+    "matched_auc": 0.73,
+    "matched_ci95": [
+     0.65,
+     0.807
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0002,
+    "matched_auc_on_text_mined_count": 0.721,
+    "matched_auc_on_both": 0.744,
+    "p_holm": 0.0026
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.538,
+    "roc_auc": 0.549,
+    "ci95": [
+     0.48,
+     0.619
+    ],
+    "matched_auc": 0.712,
+    "matched_ci95": [
+     0.641,
+     0.783
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.717,
+    "matched_auc_on_both": 0.701,
+    "p_holm": 0.0036
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.555,
+    "ci95": [
+     0.486,
+     0.621
+    ],
+    "matched_auc": 0.416,
+    "matched_ci95": [
+     0.341,
+     0.491
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.9337,
+    "matched_auc_on_text_mined_count": 0.392,
+    "matched_auc_on_both": 0.399,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.111,
+    "roc_auc": 0.655,
+    "ci95": [
+     0.564,
+     0.736
+    ],
+    "matched_auc": 0.62,
+    "matched_ci95": [
+     0.53,
+     0.707
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0123,
+    "matched_auc_on_text_mined_count": 0.615,
+    "matched_auc_on_both": 0.613,
+    "p_holm": 0.1107
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.596,
+    "spearman_with_attention": 0.257,
+    "roc_auc": 0.667,
+    "ci95": [
+     0.555,
+     0.763
+    ],
+    "matched_auc": 0.571,
+    "matched_ci95": [
+     0.459,
+     0.68
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.1019,
+    "matched_auc_on_text_mined_count": 0.54,
+    "matched_auc_on_both": 0.547,
+    "p_holm": 0.8152
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.578,
+    "ci95": [
+     0.499,
+     0.645
+    ],
+    "matched_auc": 0.479,
+    "matched_ci95": [
+     0.404,
+     0.549
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.6429,
+    "matched_auc_on_text_mined_count": 0.446,
+    "matched_auc_on_both": 0.462,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.112,
+    "roc_auc": 0.606,
+    "ci95": [
+     0.513,
+     0.702
+    ],
+    "matched_auc": 0.499,
+    "matched_ci95": [
+     0.392,
+     0.612
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.5084,
+    "matched_auc_on_text_mined_count": 0.498,
+    "matched_auc_on_both": 0.497,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.084,
+    "roc_auc": 0.7,
+    "ci95": [
+     0.626,
+     0.779
+    ],
+    "matched_auc": 0.625,
+    "matched_ci95": [
+     0.54,
+     0.71
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0098,
+    "matched_auc_on_text_mined_count": 0.622,
+    "matched_auc_on_both": 0.634,
+    "p_holm": 0.098
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.607,
+    "roc_auc": 0.559,
+    "ci95": [
+     0.493,
+     0.629
+    ],
+    "matched_auc": 0.526,
+    "matched_ci95": [
+     0.467,
+     0.598
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.315,
+    "matched_auc_on_text_mined_count": 0.523,
+    "matched_auc_on_both": 0.499,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.597,
+    "ci95": [
+     0.519,
+     0.68
+    ],
+    "matched_auc": 0.488,
+    "matched_ci95": [
+     0.393,
+     0.598
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.5793,
+    "matched_auc_on_text_mined_count": 0.478,
+    "matched_auc_on_both": 0.472,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.2,
+    "roc_auc": 0.592,
+    "ci95": [
+     0.5,
+     0.694
+    ],
+    "matched_auc": 0.497,
+    "matched_ci95": [
+     0.405,
+     0.594
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.5217,
+    "matched_auc_on_text_mined_count": 0.495,
+    "matched_auc_on_both": 0.492,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "cart_not_adc",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.243,
+    "roc_auc": 0.53,
+    "ci95": [
+     0.483,
+     0.582
+    ],
+    "matched_auc": 0.499,
+    "matched_ci95": [
+     0.45,
+     0.56
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.5018,
+    "matched_auc_on_text_mined_count": 0.491,
+    "matched_auc_on_both": 0.481,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "cart_not_adc",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.837,
+    "ci95": [
+     0.777,
+     0.896
+    ],
+    "matched_auc": 0.73,
+    "matched_ci95": [
+     0.635,
+     0.814
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0002,
+    "matched_auc_on_text_mined_count": 0.652,
+    "matched_auc_on_both": 0.69
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "cart_not_adc",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.833,
+    "ci95": [
+     0.78,
+     0.884
+    ],
+    "matched_auc": 0.692,
+    "matched_ci95": [
+     0.602,
+     0.781
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0004,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.596
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "cart_not_adc",
+    "coverage": 0.113,
+    "spearman_with_attention": 0.123,
+    "roc_auc": 0.647,
+    "ci95": [
+     0.563,
+     0.736
+    ],
+    "matched_auc": 0.593,
+    "matched_ci95": [
+     0.502,
+     0.692
+    ],
+    "positives_matched": 30,
+    "p_above_random": 0.0456,
+    "matched_auc_on_text_mined_count": 0.586,
+    "matched_auc_on_both": 0.579
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.558,
+    "ci95": [
+     0.492,
+     0.627
+    ],
+    "matched_auc": 0.696,
+    "matched_ci95": [
+     0.632,
+     0.758
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.622,
+    "matched_auc_on_both": 0.681,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.551,
+    "roc_auc": 0.491,
+    "ci95": [
+     0.439,
+     0.546
+    ],
+    "matched_auc": 0.684,
+    "matched_ci95": [
+     0.619,
+     0.746
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.638,
+    "matched_auc_on_both": 0.675,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.549,
+    "ci95": [
+     0.495,
+     0.606
+    ],
+    "matched_auc": 0.692,
+    "matched_ci95": [
+     0.623,
+     0.754
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.631,
+    "matched_auc_on_both": 0.673,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.456,
+    "ci95": [
+     0.401,
+     0.513
+    ],
+    "matched_auc": 0.64,
+    "matched_ci95": [
+     0.579,
+     0.699
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.582,
+    "matched_auc_on_both": 0.621,
+    "p_holm": 0.003
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.603,
+    "ci95": [
+     0.554,
+     0.651
+    ],
+    "matched_auc": 0.445,
+    "matched_ci95": [
+     0.387,
+     0.499
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.9017,
+    "matched_auc_on_text_mined_count": 0.468,
+    "matched_auc_on_both": 0.449,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.64,
+    "ci95": [
+     0.592,
+     0.698
+    ],
+    "matched_auc": 0.606,
+    "matched_ci95": [
+     0.541,
+     0.67
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0051,
+    "matched_auc_on_text_mined_count": 0.596,
+    "matched_auc_on_both": 0.613,
+    "p_holm": 0.0408
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.261,
+    "roc_auc": 0.805,
+    "ci95": [
+     0.74,
+     0.864
+    ],
+    "matched_auc": 0.707,
+    "matched_ci95": [
+     0.633,
+     0.78
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.718,
+    "matched_auc_on_both": 0.706,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.653,
+    "ci95": [
+     0.611,
+     0.691
+    ],
+    "matched_auc": 0.533,
+    "matched_ci95": [
+     0.489,
+     0.569
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.2144,
+    "matched_auc_on_text_mined_count": 0.536,
+    "matched_auc_on_both": 0.529,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.575,
+    "ci95": [
+     0.495,
+     0.644
+    ],
+    "matched_auc": 0.444,
+    "matched_ci95": [
+     0.353,
+     0.537
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.908,
+    "matched_auc_on_text_mined_count": 0.476,
+    "matched_auc_on_both": 0.426,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.694,
+    "ci95": [
+     0.635,
+     0.754
+    ],
+    "matched_auc": 0.626,
+    "matched_ci95": [
+     0.56,
+     0.691
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0012,
+    "matched_auc_on_text_mined_count": 0.608,
+    "matched_auc_on_both": 0.613,
+    "p_holm": 0.0108
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.579,
+    "ci95": [
+     0.526,
+     0.634
+    ],
+    "matched_auc": 0.514,
+    "matched_ci95": [
+     0.463,
+     0.567
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.364,
+    "matched_auc_on_text_mined_count": 0.523,
+    "matched_auc_on_both": 0.502,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.623,
+    "ci95": [
+     0.563,
+     0.693
+    ],
+    "matched_auc": 0.496,
+    "matched_ci95": [
+     0.421,
+     0.572
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.5378,
+    "matched_auc_on_text_mined_count": 0.493,
+    "matched_auc_on_both": 0.493,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.605,
+    "ci95": [
+     0.529,
+     0.673
+    ],
+    "matched_auc": 0.487,
+    "matched_ci95": [
+     0.413,
+     0.567
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.6167,
+    "matched_auc_on_text_mined_count": 0.488,
+    "matched_auc_on_both": 0.472,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "any_class_solid",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.544,
+    "ci95": [
+     0.506,
+     0.588
+    ],
+    "matched_auc": 0.48,
+    "matched_ci95": [
+     0.449,
+     0.518
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.679,
+    "matched_auc_on_text_mined_count": 0.482,
+    "matched_auc_on_both": 0.475,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "any_class_solid",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.901,
+    "ci95": [
+     0.863,
+     0.937
+    ],
+    "matched_auc": 0.796,
+    "matched_ci95": [
+     0.72,
+     0.861
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.789,
+    "matched_auc_on_both": 0.802
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "any_class_solid",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.856,
+    "ci95": [
+     0.82,
+     0.885
+    ],
+    "matched_auc": 0.61,
+    "matched_ci95": [
+     0.539,
+     0.68
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.004,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.537
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "any_class_solid",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.133,
+    "roc_auc": 0.79,
+    "ci95": [
+     0.724,
+     0.854
+    ],
+    "matched_auc": 0.719,
+    "matched_ci95": [
+     0.648,
+     0.792
+    ],
+    "positives_matched": 53,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.711,
+    "matched_auc_on_both": 0.706
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.583,
+    "ci95": [
+     0.509,
+     0.663
+    ],
+    "matched_auc": 0.698,
+    "matched_ci95": [
+     0.629,
+     0.764
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.685,
+    "matched_auc_on_both": 0.7,
+    "p_holm": 0.0036
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.551,
+    "roc_auc": 0.533,
+    "ci95": [
+     0.473,
+     0.593
+    ],
+    "matched_auc": 0.704,
+    "matched_ci95": [
+     0.639,
+     0.763
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.691,
+    "matched_auc_on_both": 0.699,
+    "p_holm": 0.0036
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.598,
+    "ci95": [
+     0.525,
+     0.673
+    ],
+    "matched_auc": 0.717,
+    "matched_ci95": [
+     0.652,
+     0.782
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0002,
+    "matched_auc_on_text_mined_count": 0.71,
+    "matched_auc_on_both": 0.716,
+    "p_holm": 0.0026
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.566,
+    "ci95": [
+     0.485,
+     0.644
+    ],
+    "matched_auc": 0.743,
+    "matched_ci95": [
+     0.666,
+     0.813
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.745,
+    "matched_auc_on_both": 0.72,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.585,
+    "ci95": [
+     0.513,
+     0.655
+    ],
+    "matched_auc": 0.43,
+    "matched_ci95": [
+     0.346,
+     0.51
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.8784,
+    "matched_auc_on_text_mined_count": 0.423,
+    "matched_auc_on_both": 0.421,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.645,
+    "ci95": [
+     0.551,
+     0.733
+    ],
+    "matched_auc": 0.601,
+    "matched_ci95": [
+     0.501,
+     0.692
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0487,
+    "matched_auc_on_text_mined_count": 0.616,
+    "matched_auc_on_both": 0.606,
+    "p_holm": 0.487
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.261,
+    "roc_auc": 0.61,
+    "ci95": [
+     0.501,
+     0.721
+    ],
+    "matched_auc": 0.465,
+    "matched_ci95": [
+     0.339,
+     0.589
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.7209,
+    "matched_auc_on_text_mined_count": 0.457,
+    "matched_auc_on_both": 0.467,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.567,
+    "ci95": [
+     0.476,
+     0.652
+    ],
+    "matched_auc": 0.453,
+    "matched_ci95": [
+     0.364,
+     0.532
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.7883,
+    "matched_auc_on_text_mined_count": 0.433,
+    "matched_auc_on_both": 0.447,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.602,
+    "ci95": [
+     0.508,
+     0.689
+    ],
+    "matched_auc": 0.487,
+    "matched_ci95": [
+     0.38,
+     0.592
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.5851,
+    "matched_auc_on_text_mined_count": 0.48,
+    "matched_auc_on_both": 0.498,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.664,
+    "ci95": [
+     0.562,
+     0.763
+    ],
+    "matched_auc": 0.596,
+    "matched_ci95": [
+     0.484,
+     0.693
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0587,
+    "matched_auc_on_text_mined_count": 0.593,
+    "matched_auc_on_both": 0.577,
+    "p_holm": 0.5283
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.564,
+    "ci95": [
+     0.484,
+     0.649
+    ],
+    "matched_auc": 0.533,
+    "matched_ci95": [
+     0.459,
+     0.621
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.2956,
+    "matched_auc_on_text_mined_count": 0.52,
+    "matched_auc_on_both": 0.522,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.594,
+    "ci95": [
+     0.496,
+     0.686
+    ],
+    "matched_auc": 0.483,
+    "matched_ci95": [
+     0.378,
+     0.59
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.6132,
+    "matched_auc_on_text_mined_count": 0.488,
+    "matched_auc_on_both": 0.486,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.534,
+    "ci95": [
+     0.437,
+     0.635
+    ],
+    "matched_auc": 0.432,
+    "matched_ci95": [
+     0.334,
+     0.536
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.8738,
+    "matched_auc_on_text_mined_count": 0.395,
+    "matched_auc_on_both": 0.435,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "any_class_blood",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.522,
+    "ci95": [
+     0.48,
+     0.582
+    ],
+    "matched_auc": 0.496,
+    "matched_ci95": [
+     0.449,
+     0.56
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.5258,
+    "matched_auc_on_text_mined_count": 0.476,
+    "matched_auc_on_both": 0.487,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "any_class_blood",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.808,
+    "ci95": [
+     0.741,
+     0.873
+    ],
+    "matched_auc": 0.632,
+    "matched_ci95": [
+     0.54,
+     0.723
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0149,
+    "matched_auc_on_text_mined_count": 0.522,
+    "matched_auc_on_both": 0.552
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "any_class_blood",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.85,
+    "ci95": [
+     0.795,
+     0.905
+    ],
+    "matched_auc": 0.747,
+    "matched_ci95": [
+     0.658,
+     0.824
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.635
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "any_class_blood",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.133,
+    "roc_auc": 0.798,
+    "ci95": [
+     0.706,
+     0.889
+    ],
+    "matched_auc": 0.76,
+    "matched_ci95": [
+     0.664,
+     0.851
+    ],
+    "positives_matched": 25,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.727,
+    "matched_auc_on_both": 0.729
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.527,
+    "ci95": [
+     0.445,
+     0.617
+    ],
+    "matched_auc": 0.677,
+    "matched_ci95": [
+     0.585,
+     0.762
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0004,
+    "matched_auc_on_text_mined_count": 0.586,
+    "matched_auc_on_both": 0.661,
+    "p_holm": 0.0052
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.551,
+    "roc_auc": 0.459,
+    "ci95": [
+     0.393,
+     0.523
+    ],
+    "matched_auc": 0.67,
+    "matched_ci95": [
+     0.581,
+     0.752
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0008,
+    "matched_auc_on_text_mined_count": 0.593,
+    "matched_auc_on_both": 0.659,
+    "p_holm": 0.0096
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.511,
+    "ci95": [
+     0.438,
+     0.583
+    ],
+    "matched_auc": 0.668,
+    "matched_ci95": [
+     0.579,
+     0.75
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0009,
+    "matched_auc_on_text_mined_count": 0.57,
+    "matched_auc_on_both": 0.64,
+    "p_holm": 0.0099
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.411,
+    "ci95": [
+     0.343,
+     0.479
+    ],
+    "matched_auc": 0.607,
+    "matched_ci95": [
+     0.524,
+     0.685
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0264,
+    "matched_auc_on_text_mined_count": 0.515,
+    "matched_auc_on_both": 0.587,
+    "p_holm": 0.2304
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.647,
+    "ci95": [
+     0.589,
+     0.706
+    ],
+    "matched_auc": 0.491,
+    "matched_ci95": [
+     0.421,
+     0.556
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.5671,
+    "matched_auc_on_text_mined_count": 0.537,
+    "matched_auc_on_both": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.638,
+    "ci95": [
+     0.574,
+     0.709
+    ],
+    "matched_auc": 0.608,
+    "matched_ci95": [
+     0.53,
+     0.693
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0256,
+    "matched_auc_on_text_mined_count": 0.601,
+    "matched_auc_on_both": 0.621,
+    "p_holm": 0.2304
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.261,
+    "roc_auc": 0.864,
+    "ci95": [
+     0.814,
+     0.907
+    ],
+    "matched_auc": 0.762,
+    "matched_ci95": [
+     0.68,
+     0.833
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.805,
+    "matched_auc_on_both": 0.767,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.69,
+    "ci95": [
+     0.658,
+     0.711
+    ],
+    "matched_auc": 0.565,
+    "matched_ci95": [
+     0.523,
+     0.592
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.1194,
+    "matched_auc_on_text_mined_count": 0.588,
+    "matched_auc_on_both": 0.552,
+    "p_holm": 0.8358
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.616,
+    "ci95": [
+     0.52,
+     0.708
+    ],
+    "matched_auc": 0.489,
+    "matched_ci95": [
+     0.376,
+     0.601
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.584,
+    "matched_auc_on_text_mined_count": 0.537,
+    "matched_auc_on_both": 0.451,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.693,
+    "ci95": [
+     0.62,
+     0.769
+    ],
+    "matched_auc": 0.627,
+    "matched_ci95": [
+     0.528,
+     0.716
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0113,
+    "matched_auc_on_text_mined_count": 0.619,
+    "matched_auc_on_both": 0.602,
+    "p_holm": 0.113
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.584,
+    "ci95": [
+     0.52,
+     0.661
+    ],
+    "matched_auc": 0.511,
+    "matched_ci95": [
+     0.45,
+     0.583
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.4166,
+    "matched_auc_on_text_mined_count": 0.523,
+    "matched_auc_on_both": 0.511,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.628,
+    "ci95": [
+     0.551,
+     0.71
+    ],
+    "matched_auc": 0.487,
+    "matched_ci95": [
+     0.39,
+     0.595
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.5987,
+    "matched_auc_on_text_mined_count": 0.504,
+    "matched_auc_on_both": 0.527,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.598,
+    "ci95": [
+     0.514,
+     0.696
+    ],
+    "matched_auc": 0.497,
+    "matched_ci95": [
+     0.397,
+     0.605
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.522,
+    "matched_auc_on_text_mined_count": 0.488,
+    "matched_auc_on_both": 0.478,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "adc_solid",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.556,
+    "ci95": [
+     0.499,
+     0.617
+    ],
+    "matched_auc": 0.483,
+    "matched_ci95": [
+     0.45,
+     0.524
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.6224,
+    "matched_auc_on_text_mined_count": 0.496,
+    "matched_auc_on_both": 0.486,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "adc_solid",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.909,
+    "ci95": [
+     0.857,
+     0.952
+    ],
+    "matched_auc": 0.835,
+    "matched_ci95": [
+     0.749,
+     0.912
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.869,
+    "matched_auc_on_both": 0.85
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "adc_solid",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.836,
+    "ci95": [
+     0.795,
+     0.879
+    ],
+    "matched_auc": 0.556,
+    "matched_ci95": [
+     0.473,
+     0.638
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.1572,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.503
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "adc_solid",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.133,
+    "roc_auc": 0.854,
+    "ci95": [
+     0.787,
+     0.918
+    ],
+    "matched_auc": 0.787,
+    "matched_ci95": [
+     0.698,
+     0.868
+    ],
+    "positives_matched": 31,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.791,
+    "matched_auc_on_both": 0.785
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.498,
+    "ci95": [
+     0.384,
+     0.608
+    ],
+    "matched_auc": 0.624,
+    "matched_ci95": [
+     0.529,
+     0.71
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.0844,
+    "matched_auc_on_text_mined_count": 0.596,
+    "matched_auc_on_both": 0.594,
+    "p_holm": 0.9284
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.551,
+    "roc_auc": 0.481,
+    "ci95": [
+     0.392,
+     0.567
+    ],
+    "matched_auc": 0.67,
+    "matched_ci95": [
+     0.573,
+     0.764
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.0261,
+    "matched_auc_on_text_mined_count": 0.615,
+    "matched_auc_on_both": 0.625,
+    "p_holm": 0.3224
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.538,
+    "ci95": [
+     0.43,
+     0.657
+    ],
+    "matched_auc": 0.671,
+    "matched_ci95": [
+     0.582,
+     0.76
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.0248,
+    "matched_auc_on_text_mined_count": 0.629,
+    "matched_auc_on_both": 0.623,
+    "p_holm": 0.3224
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.492,
+    "ci95": [
+     0.374,
+     0.61
+    ],
+    "matched_auc": 0.694,
+    "matched_ci95": [
+     0.57,
+     0.808
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.0134,
+    "matched_auc_on_text_mined_count": 0.652,
+    "matched_auc_on_both": 0.637,
+    "p_holm": 0.1876
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.636,
+    "ci95": [
+     0.532,
+     0.733
+    ],
+    "matched_auc": 0.463,
+    "matched_ci95": [
+     0.336,
+     0.594
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.663,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.479,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.652,
+    "ci95": [
+     0.543,
+     0.761
+    ],
+    "matched_auc": 0.596,
+    "matched_ci95": [
+     0.46,
+     0.739
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.1447,
+    "matched_auc_on_text_mined_count": 0.617,
+    "matched_auc_on_both": 0.611,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.261,
+    "roc_auc": 0.644,
+    "ci95": [
+     0.508,
+     0.776
+    ],
+    "matched_auc": 0.457,
+    "matched_ci95": [
+     0.304,
+     0.621
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.6884,
+    "matched_auc_on_text_mined_count": 0.471,
+    "matched_auc_on_both": 0.475,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.623,
+    "ci95": [
+     0.503,
+     0.708
+    ],
+    "matched_auc": 0.498,
+    "matched_ci95": [
+     0.395,
+     0.575
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.5088,
+    "matched_auc_on_text_mined_count": 0.488,
+    "matched_auc_on_both": 0.499,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.566,
+    "ci95": [
+     0.451,
+     0.663
+    ],
+    "matched_auc": 0.423,
+    "matched_ci95": [
+     0.298,
+     0.539
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.8119,
+    "matched_auc_on_text_mined_count": 0.41,
+    "matched_auc_on_both": 0.46,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.647,
+    "ci95": [
+     0.483,
+     0.781
+    ],
+    "matched_auc": 0.575,
+    "matched_ci95": [
+     0.42,
+     0.722
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.1989,
+    "matched_auc_on_text_mined_count": 0.554,
+    "matched_auc_on_both": 0.544,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.632,
+    "ci95": [
+     0.503,
+     0.767
+    ],
+    "matched_auc": 0.59,
+    "matched_ci95": [
+     0.45,
+     0.74
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.1578,
+    "matched_auc_on_text_mined_count": 0.571,
+    "matched_auc_on_both": 0.577,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.609,
+    "ci95": [
+     0.463,
+     0.765
+    ],
+    "matched_auc": 0.48,
+    "matched_ci95": [
+     0.317,
+     0.648
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.5906,
+    "matched_auc_on_text_mined_count": 0.498,
+    "matched_auc_on_both": 0.482,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.584,
+    "ci95": [
+     0.439,
+     0.721
+    ],
+    "matched_auc": 0.425,
+    "matched_ci95": [
+     0.3,
+     0.563
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.8052,
+    "matched_auc_on_text_mined_count": 0.377,
+    "matched_auc_on_both": 0.434,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "adc_blood",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.523,
+    "ci95": [
+     0.479,
+     0.606
+    ],
+    "matched_auc": 0.489,
+    "matched_ci95": [
+     0.424,
+     0.589
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.5458,
+    "matched_auc_on_text_mined_count": 0.45,
+    "matched_auc_on_both": 0.479,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "adc_blood",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.875,
+    "ci95": [
+     0.798,
+     0.932
+    ],
+    "matched_auc": 0.615,
+    "matched_ci95": [
+     0.465,
+     0.761
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.1006,
+    "matched_auc_on_text_mined_count": 0.55,
+    "matched_auc_on_both": 0.536
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "adc_blood",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.914,
+    "ci95": [
+     0.864,
+     0.957
+    ],
+    "matched_auc": 0.716,
+    "matched_ci95": [
+     0.577,
+     0.837
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.0053,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.583
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "adc_blood",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.133,
+    "roc_auc": 0.963,
+    "ci95": [
+     0.945,
+     0.98
+    ],
+    "matched_auc": 0.909,
+    "matched_ci95": [
+     0.876,
+     0.941
+    ],
+    "positives_matched": 12,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.858,
+    "matched_auc_on_both": 0.868
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.594,
+    "ci95": [
+     0.51,
+     0.679
+    ],
+    "matched_auc": 0.751,
+    "matched_ci95": [
+     0.679,
+     0.817
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.669,
+    "matched_auc_on_both": 0.715,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.551,
+    "roc_auc": 0.508,
+    "ci95": [
+     0.434,
+     0.579
+    ],
+    "matched_auc": 0.712,
+    "matched_ci95": [
+     0.624,
+     0.788
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.676,
+    "matched_auc_on_both": 0.691,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.582,
+    "ci95": [
+     0.505,
+     0.657
+    ],
+    "matched_auc": 0.738,
+    "matched_ci95": [
+     0.647,
+     0.818
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.678,
+    "matched_auc_on_both": 0.715,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.47,
+    "ci95": [
+     0.397,
+     0.541
+    ],
+    "matched_auc": 0.664,
+    "matched_ci95": [
+     0.583,
+     0.737
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0015,
+    "matched_auc_on_text_mined_count": 0.607,
+    "matched_auc_on_both": 0.637,
+    "p_holm": 0.015
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.601,
+    "ci95": [
+     0.539,
+     0.664
+    ],
+    "matched_auc": 0.439,
+    "matched_ci95": [
+     0.363,
+     0.512
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.8554,
+    "matched_auc_on_text_mined_count": 0.456,
+    "matched_auc_on_both": 0.446,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.67,
+    "ci95": [
+     0.594,
+     0.745
+    ],
+    "matched_auc": 0.644,
+    "matched_ci95": [
+     0.547,
+     0.728
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0044,
+    "matched_auc_on_text_mined_count": 0.622,
+    "matched_auc_on_both": 0.632,
+    "p_holm": 0.0352
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.261,
+    "roc_auc": 0.782,
+    "ci95": [
+     0.693,
+     0.868
+    ],
+    "matched_auc": 0.673,
+    "matched_ci95": [
+     0.57,
+     0.769
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0006,
+    "matched_auc_on_text_mined_count": 0.664,
+    "matched_auc_on_both": 0.657,
+    "p_holm": 0.0066
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.645,
+    "ci95": [
+     0.587,
+     0.696
+    ],
+    "matched_auc": 0.534,
+    "matched_ci95": [
+     0.471,
+     0.584
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.2775,
+    "matched_auc_on_text_mined_count": 0.522,
+    "matched_auc_on_both": 0.516,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.565,
+    "ci95": [
+     0.47,
+     0.656
+    ],
+    "matched_auc": 0.419,
+    "matched_ci95": [
+     0.305,
+     0.537
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.922,
+    "matched_auc_on_text_mined_count": 0.447,
+    "matched_auc_on_both": 0.429,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.733,
+    "ci95": [
+     0.659,
+     0.795
+    ],
+    "matched_auc": 0.648,
+    "matched_ci95": [
+     0.56,
+     0.732
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0036,
+    "matched_auc_on_text_mined_count": 0.636,
+    "matched_auc_on_both": 0.654,
+    "p_holm": 0.0324
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.602,
+    "ci95": [
+     0.536,
+     0.683
+    ],
+    "matched_auc": 0.525,
+    "matched_ci95": [
+     0.459,
+     0.599
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.3253,
+    "matched_auc_on_text_mined_count": 0.531,
+    "matched_auc_on_both": 0.496,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.622,
+    "ci95": [
+     0.539,
+     0.704
+    ],
+    "matched_auc": 0.491,
+    "matched_ci95": [
+     0.386,
+     0.6
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.5601,
+    "matched_auc_on_text_mined_count": 0.489,
+    "matched_auc_on_both": 0.467,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.597,
+    "ci95": [
+     0.501,
+     0.692
+    ],
+    "matched_auc": 0.478,
+    "matched_ci95": [
+     0.384,
+     0.578
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.6436,
+    "matched_auc_on_text_mined_count": 0.478,
+    "matched_auc_on_both": 0.463,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "cart_solid",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.558,
+    "ci95": [
+     0.51,
+     0.621
+    ],
+    "matched_auc": 0.478,
+    "matched_ci95": [
+     0.437,
+     0.532
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.6465,
+    "matched_auc_on_text_mined_count": 0.475,
+    "matched_auc_on_both": 0.464,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "cart_solid",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.922,
+    "ci95": [
+     0.873,
+     0.961
+    ],
+    "matched_auc": 0.833,
+    "matched_ci95": [
+     0.742,
+     0.917
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.823,
+    "matched_auc_on_both": 0.829
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "cart_solid",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.867,
+    "ci95": [
+     0.823,
+     0.906
+    ],
+    "matched_auc": 0.616,
+    "matched_ci95": [
+     0.526,
+     0.695
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0191,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.52
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "cart_solid",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.133,
+    "roc_auc": 0.775,
+    "ci95": [
+     0.687,
+     0.858
+    ],
+    "matched_auc": 0.69,
+    "matched_ci95": [
+     0.594,
+     0.785
+    ],
+    "positives_matched": 29,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.688,
+    "matched_auc_on_both": 0.682
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.597,
+    "ci95": [
+     0.519,
+     0.671
+    ],
+    "matched_auc": 0.711,
+    "matched_ci95": [
+     0.643,
+     0.778
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.697,
+    "matched_auc_on_both": 0.722,
+    "p_holm": 0.0039
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.551,
+    "roc_auc": 0.545,
+    "ci95": [
+     0.491,
+     0.606
+    ],
+    "matched_auc": 0.714,
+    "matched_ci95": [
+     0.658,
+     0.777
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.705,
+    "matched_auc_on_both": 0.717,
+    "p_holm": 0.0039
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.613,
+    "ci95": [
+     0.545,
+     0.689
+    ],
+    "matched_auc": 0.729,
+    "matched_ci95": [
+     0.66,
+     0.798
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0003,
+    "matched_auc_on_text_mined_count": 0.727,
+    "matched_auc_on_both": 0.737,
+    "p_holm": 0.0039
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.574,
+    "ci95": [
+     0.501,
+     0.644
+    ],
+    "matched_auc": 0.757,
+    "matched_ci95": [
+     0.689,
+     0.818
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.758,
+    "matched_auc_on_both": 0.738,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.579,
+    "ci95": [
+     0.5,
+     0.65
+    ],
+    "matched_auc": 0.429,
+    "matched_ci95": [
+     0.338,
+     0.52
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.8742,
+    "matched_auc_on_text_mined_count": 0.416,
+    "matched_auc_on_both": 0.409,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.659,
+    "ci95": [
+     0.561,
+     0.752
+    ],
+    "matched_auc": 0.623,
+    "matched_ci95": [
+     0.514,
+     0.732
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0264,
+    "matched_auc_on_text_mined_count": 0.625,
+    "matched_auc_on_both": 0.615,
+    "p_holm": 0.264
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.261,
+    "roc_auc": 0.611,
+    "ci95": [
+     0.493,
+     0.721
+    ],
+    "matched_auc": 0.457,
+    "matched_ci95": [
+     0.329,
+     0.58
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.7591,
+    "matched_auc_on_text_mined_count": 0.451,
+    "matched_auc_on_both": 0.46,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.577,
+    "ci95": [
+     0.486,
+     0.658
+    ],
+    "matched_auc": 0.464,
+    "matched_ci95": [
+     0.368,
+     0.545
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.7172,
+    "matched_auc_on_text_mined_count": 0.444,
+    "matched_auc_on_both": 0.457,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.598,
+    "ci95": [
+     0.502,
+     0.693
+    ],
+    "matched_auc": 0.487,
+    "matched_ci95": [
+     0.381,
+     0.599
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.5801,
+    "matched_auc_on_text_mined_count": 0.492,
+    "matched_auc_on_both": 0.492,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.689,
+    "ci95": [
+     0.588,
+     0.788
+    ],
+    "matched_auc": 0.62,
+    "matched_ci95": [
+     0.506,
+     0.716
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0294,
+    "matched_auc_on_text_mined_count": 0.622,
+    "matched_auc_on_both": 0.603,
+    "p_holm": 0.2646
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.55,
+    "ci95": [
+     0.482,
+     0.64
+    ],
+    "matched_auc": 0.521,
+    "matched_ci95": [
+     0.451,
+     0.604
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.369,
+    "matched_auc_on_text_mined_count": 0.505,
+    "matched_auc_on_both": 0.508,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.584,
+    "ci95": [
+     0.488,
+     0.679
+    ],
+    "matched_auc": 0.473,
+    "matched_ci95": [
+     0.358,
+     0.593
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.6667,
+    "matched_auc_on_text_mined_count": 0.472,
+    "matched_auc_on_both": 0.476,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.527,
+    "ci95": [
+     0.425,
+     0.635
+    ],
+    "matched_auc": 0.426,
+    "matched_ci95": [
+     0.324,
+     0.531
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.886,
+    "matched_auc_on_text_mined_count": 0.398,
+    "matched_auc_on_both": 0.43,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "cart_blood",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.525,
+    "ci95": [
+     0.48,
+     0.591
+    ],
+    "matched_auc": 0.503,
+    "matched_ci95": [
+     0.451,
+     0.564
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.4849,
+    "matched_auc_on_text_mined_count": 0.481,
+    "matched_auc_on_both": 0.489,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "cart_blood",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.798,
+    "ci95": [
+     0.727,
+     0.862
+    ],
+    "matched_auc": 0.628,
+    "matched_ci95": [
+     0.537,
+     0.726
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0211,
+    "matched_auc_on_text_mined_count": 0.515,
+    "matched_auc_on_both": 0.55
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "cart_blood",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.842,
+    "ci95": [
+     0.781,
+     0.9
+    ],
+    "matched_auc": 0.757,
+    "matched_ci95": [
+     0.666,
+     0.832
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.64
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "cart_blood",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.133,
+    "roc_auc": 0.781,
+    "ci95": [
+     0.685,
+     0.877
+    ],
+    "matched_auc": 0.743,
+    "matched_ci95": [
+     0.638,
+     0.837
+    ],
+    "positives_matched": 23,
+    "p_above_random": 0.0002,
+    "matched_auc_on_text_mined_count": 0.71,
+    "matched_auc_on_both": 0.712
+   },
+   {
+    "label": "Normal-tissue specificity",
+    "column": "prio_tissueSpecificity",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.357,
+    "roc_auc": 0.635,
+    "ci95": [
+     0.605,
+     0.663
+    ],
+    "matched_auc": 0.733,
+    "matched_ci95": [
+     0.707,
+     0.758
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.694,
+    "matched_auc_on_both": 0.719,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction",
+    "column": "prio_tissueDistribution",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.978,
+    "spearman_with_attention": -0.551,
+    "roc_auc": 0.557,
+    "ci95": [
+     0.533,
+     0.582
+    ],
+    "matched_auc": 0.718,
+    "matched_ci95": [
+     0.692,
+     0.743
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.688,
+    "matched_auc_on_both": 0.714,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue specificity (GTEx)",
+    "column": "gtex_tau",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.941,
+    "spearman_with_attention": -0.481,
+    "roc_auc": 0.598,
+    "ci95": [
+     0.572,
+     0.624
+    ],
+    "matched_auc": 0.706,
+    "matched_ci95": [
+     0.679,
+     0.732
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.683,
+    "matched_auc_on_both": 0.705,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Normal-tissue restriction (GTEx)",
+    "column": "gtex_restriction",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.979,
+    "spearman_with_attention": -0.537,
+    "roc_auc": 0.549,
+    "ci95": [
+     0.524,
+     0.575
+    ],
+    "matched_auc": 0.697,
+    "matched_ci95": [
+     0.67,
+     0.724
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.667,
+    "matched_auc_on_both": 0.694,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Tumour expression breadth",
+    "column": "hpa_tumour_breadth",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.497,
+    "roc_auc": 0.431,
+    "ci95": [
+     0.404,
+     0.458
+    ],
+    "matched_auc": 0.277,
+    "matched_ci95": [
+     0.25,
+     0.305
+    ],
+    "positives_matched": 294,
+    "p_above_random": 1.0,
+    "matched_auc_on_text_mined_count": 0.299,
+    "matched_auc_on_both": 0.279,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour minus normal breadth",
+    "column": "hpa_tumour_minus_normal",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.97,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.479,
+    "ci95": [
+     0.446,
+     0.507
+    ],
+    "matched_auc": 0.442,
+    "matched_ci95": [
+     0.411,
+     0.475
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.9989,
+    "matched_auc_on_text_mined_count": 0.448,
+    "matched_auc_on_both": 0.441,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour over matched normal, protein",
+    "column": "cptac_max_logfc",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.597,
+    "spearman_with_attention": 0.261,
+    "roc_auc": 0.436,
+    "ci95": [
+     0.407,
+     0.463
+    ],
+    "matched_auc": 0.272,
+    "matched_ci95": [
+     0.246,
+     0.301
+    ],
+    "positives_matched": 294,
+    "p_above_random": 1.0,
+    "matched_auc_on_text_mined_count": 0.293,
+    "matched_auc_on_both": 0.274,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Detected in tumour proteomes",
+    "column": "cptac_detected",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.549,
+    "roc_auc": 0.497,
+    "ci95": [
+     0.467,
+     0.524
+    ],
+    "matched_auc": 0.38,
+    "matched_ci95": [
+     0.352,
+     0.408
+    ],
+    "positives_matched": 294,
+    "p_above_random": 1.0,
+    "matched_auc_on_text_mined_count": 0.387,
+    "matched_auc_on_both": 0.38,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Tumour staining level",
+    "column": "ihc_tumour_max_h",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.576,
+    "spearman_with_attention": 0.113,
+    "roc_auc": 0.514,
+    "ci95": [
+     0.483,
+     0.545
+    ],
+    "matched_auc": 0.375,
+    "matched_ci95": [
+     0.346,
+     0.406
+    ],
+    "positives_matched": 294,
+    "p_above_random": 1.0,
+    "matched_auc_on_text_mined_count": 0.402,
+    "matched_auc_on_both": 0.377,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Antibody accessibility",
+    "column": "ab_surface_evidence",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.911,
+    "spearman_with_attention": 0.083,
+    "roc_auc": 0.639,
+    "ci95": [
+     0.616,
+     0.663
+    ],
+    "matched_auc": 0.592,
+    "matched_ci95": [
+     0.569,
+     0.616
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.569,
+    "matched_auc_on_both": 0.584,
+    "p_holm": 0.0014
+   },
+   {
+    "label": "Somatic mutation evidence",
+    "column": "cancer_somatic_mutation",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.082,
+    "spearman_with_attention": 0.609,
+    "roc_auc": 0.545,
+    "ci95": [
+     0.524,
+     0.568
+    ],
+    "matched_auc": 0.514,
+    "matched_ci95": [
+     0.496,
+     0.534
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.2333,
+    "matched_auc_on_text_mined_count": 0.523,
+    "matched_auc_on_both": 0.506,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Genetic association",
+    "column": "cancer_genetic_association",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.777,
+    "spearman_with_attention": 0.069,
+    "roc_auc": 0.634,
+    "ci95": [
+     0.608,
+     0.661
+    ],
+    "matched_auc": 0.536,
+    "matched_ci95": [
+     0.505,
+     0.568
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.03,
+    "matched_auc_on_text_mined_count": 0.534,
+    "matched_auc_on_both": 0.528,
+    "p_holm": 0.27
+   },
+   {
+    "label": "Animal model evidence",
+    "column": "cancer_animal_model",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.308,
+    "spearman_with_attention": 0.203,
+    "roc_auc": 0.589,
+    "ci95": [
+     0.56,
+     0.619
+    ],
+    "matched_auc": 0.497,
+    "matched_ci95": [
+     0.468,
+     0.528
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.5604,
+    "matched_auc_on_text_mined_count": 0.502,
+    "matched_auc_on_both": 0.495,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Pathway evidence",
+    "column": "cancer_affected_pathway",
+    "kind": "biology",
+    "label_set": "small_molecule_control",
+    "coverage": 0.039,
+    "spearman_with_attention": 0.246,
+    "roc_auc": 0.526,
+    "ci95": [
+     0.511,
+     0.543
+    ],
+    "matched_auc": 0.5,
+    "matched_ci95": [
+     0.487,
+     0.516
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.4889,
+    "matched_auc_on_text_mined_count": 0.509,
+    "matched_auc_on_both": 0.499,
+    "p_holm": 1.0
+   },
+   {
+    "label": "Cancer literature score",
+    "column": "cancer_literature",
+    "kind": "literature",
+    "label_set": "small_molecule_control",
+    "coverage": 0.882,
+    "spearman_with_attention": 0.736,
+    "roc_auc": 0.637,
+    "ci95": [
+     0.61,
+     0.665
+    ],
+    "matched_auc": 0.388,
+    "matched_ci95": [
+     0.357,
+     0.419
+    ],
+    "positives_matched": 294,
+    "p_above_random": 1.0,
+    "matched_auc_on_text_mined_count": 0.385,
+    "matched_auc_on_both": 0.367
+   },
+   {
+    "label": "Text-mined paper count",
+    "column": "ot_literature_count",
+    "kind": "literature",
+    "label_set": "small_molecule_control",
+    "coverage": 0.984,
+    "spearman_with_attention": 0.895,
+    "roc_auc": 0.768,
+    "ci95": [
+     0.745,
+     0.79
+    ],
+    "matched_auc": 0.595,
+    "matched_ci95": [
+     0.564,
+     0.626
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.5,
+    "matched_auc_on_both": 0.527
+   },
+   {
+    "label": "Clinical evidence (holds the labels)",
+    "column": "cancer_clinical",
+    "kind": "control",
+    "label_set": "small_molecule_control",
+    "coverage": 0.115,
+    "spearman_with_attention": 0.133,
+    "roc_auc": 0.905,
+    "ci95": [
+     0.882,
+     0.924
+    ],
+    "matched_auc": 0.883,
+    "matched_ci95": [
+     0.859,
+     0.904
+    ],
+    "positives_matched": 294,
+    "p_above_random": 0.0001,
+    "matched_auc_on_text_mined_count": 0.88,
+    "matched_auc_on_both": 0.88
+   }
+  ],
+  "label_sets": {
+   "rule_chembl_plus_text": {
+    "n": 27,
+    "positives_matched": 25,
+    "null_sd": 0.061,
+    "null_95th_percentile": 0.599,
+    "record_count_when_both_matched": 0.426,
+    "text_mined_count_when_both_matched": 0.564,
+    "gene_universe": "adc"
+   },
+   "all_known": {
+    "n": 57,
+    "positives_matched": 55,
+    "null_sd": 0.041,
+    "null_95th_percentile": 0.567,
+    "record_count_when_both_matched": 0.454,
+    "text_mined_count_when_both_matched": 0.538,
+    "gene_universe": "adc"
+   },
+   "adc_from_trial_text": {
+    "n": 36,
+    "positives_matched": 33,
+    "null_sd": 0.052,
+    "null_95th_percentile": 0.585,
+    "record_count_when_both_matched": 0.473,
+    "text_mined_count_when_both_matched": 0.531,
+    "gene_universe": "adctext"
+   },
+   "bispecific": {
+    "n": 17,
+    "positives_matched": 14,
+    "null_sd": 0.08,
+    "null_95th_percentile": 0.633,
+    "record_count_when_both_matched": 0.447,
+    "text_mined_count_when_both_matched": 0.563,
+    "gene_universe": "bispecific"
+   },
+   "bispecific_not_adc": {
+    "n": 8,
+    "positives_matched": 7,
+    "null_sd": 0.114,
+    "null_95th_percentile": 0.686,
+    "record_count_when_both_matched": 0.334,
+    "text_mined_count_when_both_matched": 0.673,
+    "gene_universe": "bispecific"
+   },
+   "cart": {
+    "n": 56,
+    "positives_matched": 52,
+    "null_sd": 0.042,
+    "null_95th_percentile": 0.57,
+    "record_count_when_both_matched": 0.427,
+    "text_mined_count_when_both_matched": 0.575,
+    "gene_universe": "cart"
+   },
+   "cart_not_adc": {
+    "n": 31,
+    "positives_matched": 30,
+    "null_sd": 0.056,
+    "null_95th_percentile": 0.591,
+    "record_count_when_both_matched": 0.405,
+    "text_mined_count_when_both_matched": 0.596,
+    "gene_universe": "cart"
+   },
+   "any_class_solid": {
+    "n": 57,
+    "positives_matched": 53,
+    "null_sd": 0.042,
+    "null_95th_percentile": 0.569,
+    "record_count_when_both_matched": 0.463,
+    "text_mined_count_when_both_matched": 0.537,
+    "gene_universe": "all"
+   },
+   "any_class_blood": {
+    "n": 25,
+    "positives_matched": 25,
+    "null_sd": 0.06,
+    "null_95th_percentile": 0.6,
+    "record_count_when_both_matched": 0.375,
+    "text_mined_count_when_both_matched": 0.635,
+    "gene_universe": "all"
+   },
+   "adc_solid": {
+    "n": 34,
+    "positives_matched": 31,
+    "null_sd": 0.054,
+    "null_95th_percentile": 0.589,
+    "record_count_when_both_matched": 0.497,
+    "text_mined_count_when_both_matched": 0.503,
+    "gene_universe": "all"
+   },
+   "adc_blood": {
+    "n": 12,
+    "positives_matched": 12,
+    "null_sd": 0.087,
+    "null_95th_percentile": 0.645,
+    "record_count_when_both_matched": 0.428,
+    "text_mined_count_when_both_matched": 0.583,
+    "gene_universe": "all"
+   },
+   "cart_solid": {
+    "n": 33,
+    "positives_matched": 29,
+    "null_sd": 0.057,
+    "null_95th_percentile": 0.591,
+    "record_count_when_both_matched": 0.474,
+    "text_mined_count_when_both_matched": 0.52,
+    "gene_universe": "all"
+   },
+   "cart_blood": {
+    "n": 23,
+    "positives_matched": 23,
+    "null_sd": 0.063,
+    "null_95th_percentile": 0.605,
+    "record_count_when_both_matched": 0.371,
+    "text_mined_count_when_both_matched": 0.64,
+    "gene_universe": "all"
+   },
+   "small_molecule_control": {
+    "n": 298,
+    "positives_matched": 294,
+    "null_sd": 0.019,
+    "null_95th_percentile": 0.531,
+    "record_count_when_both_matched": 0.474,
+    "text_mined_count_when_both_matched": 0.527,
+    "gene_universe": "all"
+   }
+  },
+  "family": {
+   "signals_in_family": 14,
+   "correction": "Holm",
+   "null_draws": 10000
+  },
+  "forward": {
+   "first_tried_from_2015": {
+    "n": 56,
+    "positives_matched": 56,
+    "null_sd": 0.041,
+    "null_95th_percentile": 0.568,
+    "attention_frozen_at": 2015,
+    "signals": [
+     {
+      "label": "Normal-tissue specificity",
+      "column": "prio_tissueSpecificity",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.283,
+      "roc_auc": 0.576,
+      "ci95": [
+       0.514,
+       0.634
+      ],
+      "matched_auc": 0.665,
+      "matched_ci95": [
+       0.602,
+       0.726
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.0001,
+      "p_holm": 0.0014
+     },
+     {
+      "label": "Normal-tissue restriction",
+      "column": "prio_tissueDistribution",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.485,
+      "roc_auc": 0.514,
+      "ci95": [
+       0.461,
+       0.567
+      ],
+      "matched_auc": 0.649,
+      "matched_ci95": [
+       0.586,
+       0.709
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.0001,
+      "p_holm": 0.0014
+     },
+     {
+      "label": "Normal-tissue specificity (GTEx)",
+      "column": "gtex_tau",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.941,
+      "spearman_with_attention": -0.407,
+      "roc_auc": 0.57,
+      "ci95": [
+       0.517,
+       0.623
+      ],
+      "matched_auc": 0.659,
+      "matched_ci95": [
+       0.592,
+       0.719
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.0001,
+      "p_holm": 0.0014
+     },
+     {
+      "label": "Normal-tissue restriction (GTEx)",
+      "column": "gtex_restriction",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.979,
+      "spearman_with_attention": -0.477,
+      "roc_auc": 0.529,
+      "ci95": [
+       0.472,
+       0.591
+      ],
+      "matched_auc": 0.654,
+      "matched_ci95": [
+       0.584,
+       0.717
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.0001,
+      "p_holm": 0.0014
+     },
+     {
+      "label": "Tumour expression breadth",
+      "column": "hpa_tumour_breadth",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.434,
+      "roc_auc": 0.569,
+      "ci95": [
+       0.516,
+       0.616
+      ],
+      "matched_auc": 0.436,
+      "matched_ci95": [
+       0.383,
+       0.493
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.9404,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour minus normal breadth",
+      "column": "hpa_tumour_minus_normal",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.094,
+      "roc_auc": 0.636,
+      "ci95": [
+       0.577,
+       0.699
+      ],
+      "matched_auc": 0.599,
+      "matched_ci95": [
+       0.537,
+       0.66
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.008,
+      "p_holm": 0.064
+     },
+     {
+      "label": "Tumour over matched normal, protein",
+      "column": "cptac_max_logfc",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.597,
+      "spearman_with_attention": 0.203,
+      "roc_auc": 0.708,
+      "ci95": [
+       0.629,
+       0.774
+      ],
+      "matched_auc": 0.626,
+      "matched_ci95": [
+       0.547,
+       0.706
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.0007,
+      "p_holm": 0.007
+     },
+     {
+      "label": "Detected in tumour proteomes",
+      "column": "cptac_detected",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.984,
+      "spearman_with_attention": 0.502,
+      "roc_auc": 0.599,
+      "ci95": [
+       0.541,
+       0.648
+      ],
+      "matched_auc": 0.497,
+      "matched_ci95": [
+       0.446,
+       0.547
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.5266,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour staining level",
+      "column": "ihc_tumour_max_h",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.576,
+      "spearman_with_attention": 0.047,
+      "roc_auc": 0.596,
+      "ci95": [
+       0.527,
+       0.663
+      ],
+      "matched_auc": 0.5,
+      "matched_ci95": [
+       0.418,
+       0.578
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.5003,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Antibody accessibility",
+      "column": "ab_surface_evidence",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.911,
+      "spearman_with_attention": 0.114,
+      "roc_auc": 0.66,
+      "ci95": [
+       0.595,
+       0.724
+      ],
+      "matched_auc": 0.616,
+      "matched_ci95": [
+       0.543,
+       0.685
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.002,
+      "p_holm": 0.018
+     },
+     {
+      "label": "Somatic mutation evidence",
+      "column": "cancer_somatic_mutation",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.082,
+      "spearman_with_attention": 0.575,
+      "roc_auc": 0.58,
+      "ci95": [
+       0.525,
+       0.636
+      ],
+      "matched_auc": 0.538,
+      "matched_ci95": [
+       0.487,
+       0.595
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.1737,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Genetic association",
+      "column": "cancer_genetic_association",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.777,
+      "spearman_with_attention": 0.062,
+      "roc_auc": 0.652,
+      "ci95": [
+       0.588,
+       0.715
+      ],
+      "matched_auc": 0.551,
+      "matched_ci95": [
+       0.476,
+       0.624
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.1056,
+      "p_holm": 0.7392
+     },
+     {
+      "label": "Animal model evidence",
+      "column": "cancer_animal_model",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.308,
+      "spearman_with_attention": 0.192,
+      "roc_auc": 0.605,
+      "ci95": [
+       0.535,
+       0.673
+      ],
+      "matched_auc": 0.516,
+      "matched_ci95": [
+       0.445,
+       0.589
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.3535,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Pathway evidence",
+      "column": "cancer_affected_pathway",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015",
+      "coverage": 0.039,
+      "spearman_with_attention": 0.298,
+      "roc_auc": 0.545,
+      "ci95": [
+       0.506,
+       0.59
+      ],
+      "matched_auc": 0.501,
+      "matched_ci95": [
+       0.463,
+       0.542
+      ],
+      "positives_matched": 56,
+      "p_above_random": 0.4887,
+      "p_holm": 1.0
+     }
+    ]
+   },
+   "first_tried_from_2015_solid": {
+    "n": 34,
+    "positives_matched": 34,
+    "null_sd": 0.052,
+    "null_95th_percentile": 0.585,
+    "attention_frozen_at": 2015,
+    "signals": [
+     {
+      "label": "Normal-tissue specificity",
+      "column": "prio_tissueSpecificity",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.283,
+      "roc_auc": 0.561,
+      "ci95": [
+       0.487,
+       0.642
+      ],
+      "matched_auc": 0.642,
+      "matched_ci95": [
+       0.563,
+       0.721
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.0029,
+      "p_holm": 0.0348
+     },
+     {
+      "label": "Normal-tissue restriction",
+      "column": "prio_tissueDistribution",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.485,
+      "roc_auc": 0.494,
+      "ci95": [
+       0.426,
+       0.56
+      ],
+      "matched_auc": 0.624,
+      "matched_ci95": [
+       0.548,
+       0.698
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.0084,
+      "p_holm": 0.084
+     },
+     {
+      "label": "Normal-tissue specificity (GTEx)",
+      "column": "gtex_tau",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.941,
+      "spearman_with_attention": -0.407,
+      "roc_auc": 0.563,
+      "ci95": [
+       0.494,
+       0.636
+      ],
+      "matched_auc": 0.654,
+      "matched_ci95": [
+       0.565,
+       0.737
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.0013,
+      "p_holm": 0.0182
+     },
+     {
+      "label": "Normal-tissue restriction (GTEx)",
+      "column": "gtex_restriction",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.979,
+      "spearman_with_attention": -0.477,
+      "roc_auc": 0.494,
+      "ci95": [
+       0.417,
+       0.579
+      ],
+      "matched_auc": 0.617,
+      "matched_ci95": [
+       0.534,
+       0.702
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.012,
+      "p_holm": 0.108
+     },
+     {
+      "label": "Tumour expression breadth",
+      "column": "hpa_tumour_breadth",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.434,
+      "roc_auc": 0.583,
+      "ci95": [
+       0.519,
+       0.644
+      ],
+      "matched_auc": 0.448,
+      "matched_ci95": [
+       0.376,
+       0.518
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.8416,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour minus normal breadth",
+      "column": "hpa_tumour_minus_normal",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.094,
+      "roc_auc": 0.64,
+      "ci95": [
+       0.563,
+       0.715
+      ],
+      "matched_auc": 0.605,
+      "matched_ci95": [
+       0.528,
+       0.683
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.0213,
+      "p_holm": 0.1704
+     },
+     {
+      "label": "Tumour over matched normal, protein",
+      "column": "cptac_max_logfc",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.597,
+      "spearman_with_attention": 0.203,
+      "roc_auc": 0.745,
+      "ci95": [
+       0.648,
+       0.829
+      ],
+      "matched_auc": 0.651,
+      "matched_ci95": [
+       0.551,
+       0.755
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.0014,
+      "p_holm": 0.0182
+     },
+     {
+      "label": "Detected in tumour proteomes",
+      "column": "cptac_detected",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.984,
+      "spearman_with_attention": 0.502,
+      "roc_auc": 0.618,
+      "ci95": [
+       0.553,
+       0.675
+      ],
+      "matched_auc": 0.509,
+      "matched_ci95": [
+       0.444,
+       0.568
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.437,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour staining level",
+      "column": "ihc_tumour_max_h",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.576,
+      "spearman_with_attention": 0.047,
+      "roc_auc": 0.576,
+      "ci95": [
+       0.487,
+       0.661
+      ],
+      "matched_auc": 0.467,
+      "matched_ci95": [
+       0.372,
+       0.566
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.7369,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Antibody accessibility",
+      "column": "ab_surface_evidence",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.911,
+      "spearman_with_attention": 0.114,
+      "roc_auc": 0.683,
+      "ci95": [
+       0.599,
+       0.762
+      ],
+      "matched_auc": 0.634,
+      "matched_ci95": [
+       0.545,
+       0.721
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.0047,
+      "p_holm": 0.0517
+     },
+     {
+      "label": "Somatic mutation evidence",
+      "column": "cancer_somatic_mutation",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.082,
+      "spearman_with_attention": 0.575,
+      "roc_auc": 0.611,
+      "ci95": [
+       0.538,
+       0.69
+      ],
+      "matched_auc": 0.567,
+      "matched_ci95": [
+       0.5,
+       0.642
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.1026,
+      "p_holm": 0.7182
+     },
+     {
+      "label": "Genetic association",
+      "column": "cancer_genetic_association",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.777,
+      "spearman_with_attention": 0.062,
+      "roc_auc": 0.657,
+      "ci95": [
+       0.576,
+       0.739
+      ],
+      "matched_auc": 0.552,
+      "matched_ci95": [
+       0.462,
+       0.644
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.1636,
+      "p_holm": 0.9816
+     },
+     {
+      "label": "Animal model evidence",
+      "column": "cancer_animal_model",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.308,
+      "spearman_with_attention": 0.192,
+      "roc_auc": 0.631,
+      "ci95": [
+       0.535,
+       0.726
+      ],
+      "matched_auc": 0.527,
+      "matched_ci95": [
+       0.434,
+       0.621
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.3038,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Pathway evidence",
+      "column": "cancer_affected_pathway",
+      "kind": "biology",
+      "label_set": "first_tried_from_2015_solid",
+      "coverage": 0.039,
+      "spearman_with_attention": 0.298,
+      "roc_auc": 0.541,
+      "ci95": [
+       0.495,
+       0.601
+      ],
+      "matched_auc": 0.503,
+      "matched_ci95": [
+       0.454,
+       0.556
+      ],
+      "positives_matched": 34,
+      "p_above_random": 0.4792,
+      "p_holm": 1.0
+     }
+    ]
+   },
+   "first_tried_from_2020": {
+    "n": 21,
+    "positives_matched": 21,
+    "null_sd": 0.066,
+    "null_95th_percentile": 0.609,
+    "attention_frozen_at": 2020,
+    "signals": [
+     {
+      "label": "Normal-tissue specificity",
+      "column": "prio_tissueSpecificity",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.319,
+      "roc_auc": 0.67,
+      "ci95": [
+       0.562,
+       0.765
+      ],
+      "matched_auc": 0.741,
+      "matched_ci95": [
+       0.649,
+       0.831
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.0002,
+      "p_holm": 0.0026
+     },
+     {
+      "label": "Normal-tissue restriction",
+      "column": "prio_tissueDistribution",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.519,
+      "roc_auc": 0.586,
+      "ci95": [
+       0.495,
+       0.668
+      ],
+      "matched_auc": 0.734,
+      "matched_ci95": [
+       0.636,
+       0.829
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.0002,
+      "p_holm": 0.0026
+     },
+     {
+      "label": "Normal-tissue specificity (GTEx)",
+      "column": "gtex_tau",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.941,
+      "spearman_with_attention": -0.444,
+      "roc_auc": 0.666,
+      "ci95": [
+       0.582,
+       0.741
+      ],
+      "matched_auc": 0.755,
+      "matched_ci95": [
+       0.672,
+       0.833
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.0001,
+      "p_holm": 0.0014
+     },
+     {
+      "label": "Normal-tissue restriction (GTEx)",
+      "column": "gtex_restriction",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.979,
+      "spearman_with_attention": -0.506,
+      "roc_auc": 0.604,
+      "ci95": [
+       0.513,
+       0.687
+      ],
+      "matched_auc": 0.741,
+      "matched_ci95": [
+       0.65,
+       0.819
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.0002,
+      "p_holm": 0.0026
+     },
+     {
+      "label": "Tumour expression breadth",
+      "column": "hpa_tumour_breadth",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.466,
+      "roc_auc": 0.515,
+      "ci95": [
+       0.431,
+       0.605
+      ],
+      "matched_auc": 0.39,
+      "matched_ci95": [
+       0.298,
+       0.482
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.9538,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour minus normal breadth",
+      "column": "hpa_tumour_minus_normal",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.104,
+      "roc_auc": 0.64,
+      "ci95": [
+       0.528,
+       0.754
+      ],
+      "matched_auc": 0.628,
+      "matched_ci95": [
+       0.514,
+       0.739
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.0258,
+      "p_holm": 0.2322
+     },
+     {
+      "label": "Tumour over matched normal, protein",
+      "column": "cptac_max_logfc",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.597,
+      "spearman_with_attention": 0.234,
+      "roc_auc": 0.705,
+      "ci95": [
+       0.56,
+       0.834
+      ],
+      "matched_auc": 0.641,
+      "matched_ci95": [
+       0.493,
+       0.799
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.0169,
+      "p_holm": 0.169
+     },
+     {
+      "label": "Detected in tumour proteomes",
+      "column": "cptac_detected",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.984,
+      "spearman_with_attention": 0.526,
+      "roc_auc": 0.588,
+      "ci95": [
+       0.491,
+       0.664
+      ],
+      "matched_auc": 0.473,
+      "matched_ci95": [
+       0.378,
+       0.567
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.664,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour staining level",
+      "column": "ihc_tumour_max_h",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.576,
+      "spearman_with_attention": 0.08,
+      "roc_auc": 0.542,
+      "ci95": [
+       0.431,
+       0.648
+      ],
+      "matched_auc": 0.427,
+      "matched_ci95": [
+       0.304,
+       0.555
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.8671,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Antibody accessibility",
+      "column": "ab_surface_evidence",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.911,
+      "spearman_with_attention": 0.101,
+      "roc_auc": 0.671,
+      "ci95": [
+       0.576,
+       0.757
+      ],
+      "matched_auc": 0.617,
+      "matched_ci95": [
+       0.521,
+       0.713
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.0381,
+      "p_holm": 0.3048
+     },
+     {
+      "label": "Somatic mutation evidence",
+      "column": "cancer_somatic_mutation",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.082,
+      "spearman_with_attention": 0.597,
+      "roc_auc": 0.58,
+      "ci95": [
+       0.503,
+       0.673
+      ],
+      "matched_auc": 0.541,
+      "matched_ci95": [
+       0.464,
+       0.628
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.2685,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Genetic association",
+      "column": "cancer_genetic_association",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.777,
+      "spearman_with_attention": 0.065,
+      "roc_auc": 0.56,
+      "ci95": [
+       0.481,
+       0.65
+      ],
+      "matched_auc": 0.434,
+      "matched_ci95": [
+       0.339,
+       0.542
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.843,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Animal model evidence",
+      "column": "cancer_animal_model",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.308,
+      "spearman_with_attention": 0.199,
+      "roc_auc": 0.54,
+      "ci95": [
+       0.424,
+       0.657
+      ],
+      "matched_auc": 0.479,
+      "matched_ci95": [
+       0.368,
+       0.611
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.6276,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Pathway evidence",
+      "column": "cancer_affected_pathway",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020",
+      "coverage": 0.039,
+      "spearman_with_attention": 0.271,
+      "roc_auc": 0.529,
+      "ci95": [
+       0.48,
+       0.6
+      ],
+      "matched_auc": 0.517,
+      "matched_ci95": [
+       0.468,
+       0.579
+      ],
+      "positives_matched": 21,
+      "p_above_random": 0.401,
+      "p_holm": 1.0
+     }
+    ]
+   },
+   "first_tried_from_2020_solid": {
+    "n": 15,
+    "positives_matched": 15,
+    "null_sd": 0.077,
+    "null_95th_percentile": 0.628,
+    "attention_frozen_at": 2020,
+    "signals": [
+     {
+      "label": "Normal-tissue specificity",
+      "column": "prio_tissueSpecificity",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.319,
+      "roc_auc": 0.656,
+      "ci95": [
+       0.528,
+       0.787
+      ],
+      "matched_auc": 0.72,
+      "matched_ci95": [
+       0.603,
+       0.832
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.002,
+      "p_holm": 0.026
+     },
+     {
+      "label": "Normal-tissue restriction",
+      "column": "prio_tissueDistribution",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.978,
+      "spearman_with_attention": -0.519,
+      "roc_auc": 0.571,
+      "ci95": [
+       0.468,
+       0.676
+      ],
+      "matched_auc": 0.712,
+      "matched_ci95": [
+       0.582,
+       0.829
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.003,
+      "p_holm": 0.033
+     },
+     {
+      "label": "Normal-tissue specificity (GTEx)",
+      "column": "gtex_tau",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.941,
+      "spearman_with_attention": -0.444,
+      "roc_auc": 0.651,
+      "ci95": [
+       0.557,
+       0.753
+      ],
+      "matched_auc": 0.728,
+      "matched_ci95": [
+       0.617,
+       0.828
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.0016,
+      "p_holm": 0.0224
+     },
+     {
+      "label": "Normal-tissue restriction (GTEx)",
+      "column": "gtex_restriction",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.979,
+      "spearman_with_attention": -0.506,
+      "roc_auc": 0.563,
+      "ci95": [
+       0.459,
+       0.666
+      ],
+      "matched_auc": 0.701,
+      "matched_ci95": [
+       0.582,
+       0.803
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.0039,
+      "p_holm": 0.039
+     },
+     {
+      "label": "Tumour expression breadth",
+      "column": "hpa_tumour_breadth",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.466,
+      "roc_auc": 0.527,
+      "ci95": [
+       0.424,
+       0.632
+      ],
+      "matched_auc": 0.408,
+      "matched_ci95": [
+       0.298,
+       0.526
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.8812,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour minus normal breadth",
+      "column": "hpa_tumour_minus_normal",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.97,
+      "spearman_with_attention": 0.104,
+      "roc_auc": 0.649,
+      "ci95": [
+       0.514,
+       0.765
+      ],
+      "matched_auc": 0.64,
+      "matched_ci95": [
+       0.515,
+       0.756
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.0357,
+      "p_holm": 0.3213
+     },
+     {
+      "label": "Tumour over matched normal, protein",
+      "column": "cptac_max_logfc",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.597,
+      "spearman_with_attention": 0.234,
+      "roc_auc": 0.772,
+      "ci95": [
+       0.634,
+       0.9
+      ],
+      "matched_auc": 0.72,
+      "matched_ci95": [
+       0.547,
+       0.88
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.0021,
+      "p_holm": 0.026
+     },
+     {
+      "label": "Detected in tumour proteomes",
+      "column": "cptac_detected",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.984,
+      "spearman_with_attention": 0.526,
+      "roc_auc": 0.639,
+      "ci95": [
+       0.541,
+       0.707
+      ],
+      "matched_auc": 0.523,
+      "matched_ci95": [
+       0.421,
+       0.603
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.3824,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Tumour staining level",
+      "column": "ihc_tumour_max_h",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.576,
+      "spearman_with_attention": 0.08,
+      "roc_auc": 0.519,
+      "ci95": [
+       0.383,
+       0.655
+      ],
+      "matched_auc": 0.401,
+      "matched_ci95": [
+       0.255,
+       0.548
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.901,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Antibody accessibility",
+      "column": "ab_surface_evidence",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.911,
+      "spearman_with_attention": 0.101,
+      "roc_auc": 0.647,
+      "ci95": [
+       0.548,
+       0.748
+      ],
+      "matched_auc": 0.595,
+      "matched_ci95": [
+       0.471,
+       0.71
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.1129,
+      "p_holm": 0.9032
+     },
+     {
+      "label": "Somatic mutation evidence",
+      "column": "cancer_somatic_mutation",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.082,
+      "spearman_with_attention": 0.597,
+      "roc_auc": 0.627,
+      "ci95": [
+       0.498,
+       0.759
+      ],
+      "matched_auc": 0.581,
+      "matched_ci95": [
+       0.476,
+       0.688
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.1504,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Genetic association",
+      "column": "cancer_genetic_association",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.777,
+      "spearman_with_attention": 0.065,
+      "roc_auc": 0.561,
+      "ci95": [
+       0.467,
+       0.662
+      ],
+      "matched_auc": 0.452,
+      "matched_ci95": [
+       0.328,
+       0.589
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.7367,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Animal model evidence",
+      "column": "cancer_animal_model",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.308,
+      "spearman_with_attention": 0.199,
+      "roc_auc": 0.616,
+      "ci95": [
+       0.467,
+       0.759
+      ],
+      "matched_auc": 0.566,
+      "matched_ci95": [
+       0.417,
+       0.717
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.1989,
+      "p_holm": 1.0
+     },
+     {
+      "label": "Pathway evidence",
+      "column": "cancer_affected_pathway",
+      "kind": "biology",
+      "label_set": "first_tried_from_2020_solid",
+      "coverage": 0.039,
+      "spearman_with_attention": 0.271,
+      "roc_auc": 0.548,
+      "ci95": [
+       0.48,
+       0.646
+      ],
+      "matched_auc": 0.536,
+      "matched_ci95": [
+       0.474,
+       0.619
+      ],
+      "positives_matched": 15,
+      "p_above_random": 0.3229,
+      "p_holm": 1.0
+     }
+    ]
+   }
+  },
+  "replication": {
+   "prio_tissueSpecificity": {
+    "label": "Normal-tissue specificity",
+    "passes_holm_in": [
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "adc_blood",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "label_sets": 14
+   },
+   "prio_tissueDistribution": {
+    "label": "Normal-tissue restriction",
+    "passes_holm_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "adc_blood",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "label_sets": 14
+   },
+   "gtex_tau": {
+    "label": "Normal-tissue specificity (GTEx)",
+    "passes_holm_in": [
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "adc_blood",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "label_sets": 14
+   },
+   "gtex_restriction": {
+    "label": "Normal-tissue restriction (GTEx)",
+    "passes_holm_in": [
+     "all_known",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "adc_blood",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "label_sets": 14
+   },
+   "hpa_tumour_breadth": {
+    "label": "Tumour expression breadth",
+    "passes_holm_in": [],
+    "above_half_in": [],
+    "label_sets": 14
+   },
+   "hpa_tumour_minus_normal": {
+    "label": "Tumour minus normal breadth",
+    "passes_holm_in": [
+     "all_known",
+     "cart",
+     "any_class_solid",
+     "cart_solid"
+    ],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "adc_blood",
+     "cart_solid",
+     "cart_blood"
+    ],
+    "label_sets": 14
+   },
+   "cptac_max_logfc": {
+    "label": "Tumour over matched normal, protein",
+    "passes_holm_in": [
+     "all_known",
+     "adc_from_trial_text",
+     "any_class_solid",
+     "adc_solid",
+     "cart_solid"
+    ],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "adc_solid",
+     "cart_solid"
+    ],
+    "label_sets": 14
+   },
+   "cptac_detected": {
+    "label": "Detected in tumour proteomes",
+    "passes_holm_in": [],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "cart",
+     "any_class_solid",
+     "adc_solid",
+     "cart_solid"
+    ],
+    "label_sets": 14
+   },
+   "ihc_tumour_max_h": {
+    "label": "Tumour staining level",
+    "passes_holm_in": [],
+    "above_half_in": [
+     "all_known",
+     "adc_from_trial_text"
+    ],
+    "label_sets": 14
+   },
+   "ab_surface_evidence": {
+    "label": "Antibody accessibility",
+    "passes_holm_in": [
+     "all_known",
+     "cart",
+     "any_class_solid",
+     "cart_solid",
+     "small_molecule_control"
+    ],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "bispecific_not_adc",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "adc_blood",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "label_sets": 14
+   },
+   "cancer_somatic_mutation": {
+    "label": "Somatic mutation evidence",
+    "passes_holm_in": [],
+    "above_half_in": [
+     "rule_chembl_plus_text",
+     "all_known",
+     "adc_from_trial_text",
+     "bispecific",
+     "cart",
+     "cart_not_adc",
+     "any_class_solid",
+     "any_class_blood",
+     "adc_solid",
+     "adc_blood",
+     "cart_solid",
+     "cart_blood",
+     "small_molecule_control"
+    ],
+    "label_sets": 14
+   },
+   "cancer_genetic_association": {
+    "label": "Genetic association",
+    "passes_holm_in": [],
+    "above_half_in": [
+     "all_known",
+     "bispecific",
+     "bispecific_not_adc",
+     "small_molecule_control"
+    ],
+    "label_sets": 14
+   },
+   "cancer_animal_model": {
+    "label": "Animal model evidence",
+    "passes_holm_in": [],
+    "above_half_in": [],
+    "label_sets": 14
+   },
+   "cancer_affected_pathway": {
+    "label": "Pathway evidence",
+    "passes_holm_in": [],
+    "above_half_in": [
+     "adc_from_trial_text",
+     "bispecific",
+     "cart_blood"
+    ],
+    "label_sets": 14
+   }
+  }
+ },
+ "second_attention_measure": {
+  "measure": "Open Targets literature occurrences (Europe PMC text mining)",
+  "genes_with_a_count": 4045,
+  "universe": 4112,
+  "spearman_with_gene2pubmed": 0.895,
+  "label_sets": {
+   "rule_chembl": {
+    "n": 24,
+    "roc_auc": 0.9,
+    "ci95": [
+     0.858,
+     0.938
+    ]
+   },
+   "rule_chembl_plus_text": {
+    "n": 27,
+    "roc_auc": 0.893,
+    "ci95": [
+     0.851,
+     0.932
+    ]
+   },
+   "hand": {
+    "n": 54,
+    "roc_auc": 0.82,
+    "ci95": [
+     0.777,
+     0.861
+    ]
+   }
+  }
+ },
+ "bispecific_threshold_sweep": [
+  {
+   "share": 0.02,
+   "drugs": 37,
+   "targets": 17,
+   "roc_auc": 0.88,
+   "ci95": [
+    0.811,
+    0.935
+   ]
+  },
+  {
+   "share": 0.05,
+   "drugs": 33,
+   "targets": 17,
+   "roc_auc": 0.88,
+   "ci95": [
+    0.811,
+    0.935
+   ]
+  },
+  {
+   "share": 0.1,
+   "drugs": 29,
+   "targets": 14,
+   "roc_auc": 0.87,
+   "ci95": [
+    0.802,
+    0.931
+   ]
+  },
+  {
+   "share": 0.15,
+   "drugs": 24,
+   "targets": 11,
+   "roc_auc": 0.906,
+   "ci95": [
+    0.858,
+    0.949
+   ]
+  },
+  {
+   "share": 0.25,
+   "drugs": 19,
+   "targets": 9,
+   "roc_auc": 0.919,
+   "ci95": [
+    0.873,
+    0.966
+   ]
+  },
+  {
+   "share": 0.4,
+   "drugs": 13,
+   "targets": 8,
+   "roc_auc": 0.935,
+   "ci95": [
+    0.893,
+    0.975
+   ]
+  }
+ ],
+ "shortlists": {
+  "kathad2024_after_stem_cell_filter_94": {
+   "genes_listed": 94,
+   "genes_recognised": 93,
+   "not_recognised": [
+    "TMEM30A"
+   ],
+   "all_listed": {
+    "genes": 93,
+    "median_records": 144.0,
+    "median_records_rest": 55.0,
+    "attention_auc": 0.67,
+    "known_targets_in_list": 8,
+    "known_targets": [
+     "CD276",
+     "EGFR",
+     "ERBB2",
+     "MSLN",
+     "MUC16",
+     "NCAM1",
+     "NECTIN4",
+     "SLC39A6"
+    ],
+    "expected_if_random": 1.3,
+    "expected_if_attention_matched": 1.9,
+    "attention_matched_95th_percentile": 4,
+    "p_at_least_this_many": 0.0004
+   },
+   "within_audit_universe": {
+    "genes": 76,
+    "median_records": 184.5,
+    "median_records_rest": 55.0,
+    "attention_auc": 0.716,
+    "known_targets_in_list": 8,
+    "known_targets": [
+     "CD276",
+     "EGFR",
+     "ERBB2",
+     "MSLN",
+     "MUC16",
+     "NCAM1",
+     "NECTIN4",
+     "SLC39A6"
+    ],
+    "expected_if_random": 1.1,
+    "expected_if_attention_matched": 1.7,
+    "attention_matched_95th_percentile": 4,
+    "p_at_least_this_many": 0.0002
+   }
+  },
+  "kathad2024_candidates_122": {
+   "genes_listed": 122,
+   "genes_recognised": 121,
+   "not_recognised": [
+    "TMEM30A"
+   ],
+   "all_listed": {
+    "genes": 121,
+    "median_records": 125.0,
+    "median_records_rest": 54.0,
+    "attention_auc": 0.667,
+    "known_targets_in_list": 11,
+    "known_targets": [
+     "CD276",
+     "CD37",
+     "CD74",
+     "EGFR",
+     "ERBB2",
+     "LY75",
+     "MSLN",
+     "MUC16",
+     "NCAM1",
+     "NECTIN4",
+     "SLC39A6"
+    ],
+    "expected_if_random": 1.7,
+    "expected_if_attention_matched": 2.3,
+    "attention_matched_95th_percentile": 5,
+    "p_at_least_this_many": 0.0
+   },
+   "within_audit_universe": {
+    "genes": 97,
+    "median_records": 165.0,
+    "median_records_rest": 54.0,
+    "attention_auc": 0.706,
+    "known_targets_in_list": 11,
+    "known_targets": [
+     "CD276",
+     "CD37",
+     "CD74",
+     "EGFR",
+     "ERBB2",
+     "LY75",
+     "MSLN",
+     "MUC16",
+     "NCAM1",
+     "NECTIN4",
+     "SLC39A6"
+    ],
+    "expected_if_random": 1.3,
+    "expected_if_attention_matched": 2.1,
+    "attention_matched_95th_percentile": 5,
+    "p_at_least_this_many": 0.0
+   }
+  },
+  "kathad2024_shortlist_82": {
+   "genes_listed": 82,
+   "genes_recognised": 81,
+   "not_recognised": [
+    "TMEM30A"
+   ],
+   "all_listed": {
+    "genes": 81,
+    "median_records": 165.0,
+    "median_records_rest": 55.0,
+    "attention_auc": 0.694,
+    "known_targets_in_list": 8,
+    "known_targets": [
+     "CD276",
+     "EGFR",
+     "ERBB2",
+     "MSLN",
+     "MUC16",
+     "NCAM1",
+     "NECTIN4",
+     "SLC39A6"
+    ],
+    "expected_if_random": 1.1,
+    "expected_if_attention_matched": 1.9,
+    "attention_matched_95th_percentile": 4,
+    "p_at_least_this_many": 0.0005
+   },
+   "within_audit_universe": {
+    "genes": 64,
+    "median_records": 216.0,
+    "median_records_rest": 55.0,
+    "attention_auc": 0.756,
+    "known_targets_in_list": 8,
+    "known_targets": [
+     "CD276",
+     "EGFR",
+     "ERBB2",
+     "MSLN",
+     "MUC16",
+     "NCAM1",
+     "NECTIN4",
+     "SLC39A6"
+    ],
+    "expected_if_random": 0.9,
+    "expected_if_attention_matched": 1.7,
+    "attention_matched_95th_percentile": 4,
+    "p_at_least_this_many": 0.0
+   },
+   "papers_own_validation": {
+    "marked_already_tested": 22,
+    "not_marked": 59,
+    "median_records_marked": 491.0,
+    "median_records_not_marked": 105.0,
+    "attention_auc_marked_vs_not": 0.769,
+    "ci95": [
+     0.649,
+     0.867
+    ],
+    "marked_and_in_this_audits_known_set": 8,
+    "evidence_score_spearman_with_attention": 0.522
+   }
+  },
+  "razzaghdoust2021_candidates_23": {
+   "genes_listed": 23,
+   "genes_recognised": 23,
+   "not_recognised": [],
+   "all_listed": {
+    "genes": 23,
+    "median_records": 202.0,
+    "median_records_rest": 55.0,
+    "attention_auc": 0.741,
+    "known_targets_in_list": 7,
+    "known_targets": [
+     "CD19",
+     "CD276",
+     "CD79B",
+     "ERBB2",
+     "MSLN",
+     "MUC16",
+     "NECTIN4"
+    ],
+    "expected_if_random": 0.3,
+    "expected_if_attention_matched": 0.4,
+    "attention_matched_95th_percentile": 2,
+    "p_at_least_this_many": 0.0
+   },
+   "within_audit_universe": {
+    "genes": 22,
+    "median_records": 214.0,
+    "median_records_rest": 55.0,
+    "attention_auc": 0.75,
+    "known_targets_in_list": 7,
+    "known_targets": [
+     "CD19",
+     "CD276",
+     "CD79B",
+     "ERBB2",
+     "MSLN",
+     "MUC16",
+     "NECTIN4"
+    ],
+    "expected_if_random": 0.3,
+    "expected_if_attention_matched": 0.4,
+    "attention_matched_95th_percentile": 2,
+    "p_at_least_this_many": 0.0
+   }
+  },
+  "razzaghdoust2021_potential_332": {
+   "genes_listed": 332,
+   "genes_recognised": 328,
+   "not_recognised": [
+    "MFSD5",
+    "PQLC2",
+    "TMCO3",
+    "TMEM30A"
+   ],
+   "all_listed": {
+    "genes": 328,
+    "median_records": 87.5,
+    "median_records_rest": 54.0,
+    "attention_auc": 0.615,
+    "known_targets_in_list": 18,
+    "known_targets": [
+     "CD19",
+     "CD276",
+     "CD33",
+     "CD37",
+     "CD74",
+     "CD79B",
+     "EFNA4",
+     "ERBB2",
+     "FOLH1",
+     "HAVCR1",
+     "ITGB6",
+     "MSLN",
+     "MUC16",
+     "NECTIN4",
+     "NOTCH3",
+     "PTK7",
+     "ROR2",
+     "SLC39A6"
+    ],
+    "expected_if_random": 4.5,
+    "expected_if_attention_matched": 5.2,
+    "attention_matched_95th_percentile": 9,
+    "p_at_least_this_many": 0.0
+   },
+   "within_audit_universe": {
+    "genes": 255,
+    "median_records": 92.0,
+    "median_records_rest": 54.0,
+    "attention_auc": 0.645,
+    "known_targets_in_list": 18,
+    "known_targets": [
+     "CD19",
+     "CD276",
+     "CD33",
+     "CD37",
+     "CD74",
+     "CD79B",
+     "EFNA4",
+     "ERBB2",
+     "FOLH1",
+     "HAVCR1",
+     "ITGB6",
+     "MSLN",
+     "MUC16",
+     "NECTIN4",
+     "NOTCH3",
+     "PTK7",
+     "ROR2",
+     "SLC39A6"
+    ],
+    "expected_if_random": 3.5,
+    "expected_if_attention_matched": 4.5,
+    "attention_matched_95th_percentile": 8,
+    "p_at_least_this_many": 0.0
+   }
+  }
+ },
+ "open_targets_check": {
+  "checked": "2026-12-27",
+  "control_antibody_targets": [
+   "ERBB2"
+  ],
+  "adc": {
+   "drugs_without_chembl_target": 11,
+   "with_open_targets_record": 9,
+   "antibody_target_recovered": 0,
+   "at_approval_stage": []
+  },
+  "bispecific": {
+   "drugs_without_chembl_target": 18,
+   "with_open_targets_record": 16,
+   "antibody_target_recovered": 0,
+   "at_approval_stage": [
+    "ivonescimab",
+    "linvoseltamab"
+   ]
+  }
+ },
+ "missing_targets": {
+  "EDNRB": {
+   "code": "DEDN6526A",
+   "trials": 1,
+   "first_registered": "2012-01-20",
+   "trials_naming_the_target": 0,
+   "trials_calling_it_an_adc": 0
+  },
+  "FGFR3": {
+   "code": "LY3076226",
+   "trials": 1,
+   "first_registered": "2015-08-19",
+   "trials_naming_the_target": 1,
+   "trials_calling_it_an_adc": 1
+  },
+  "MMP14": {
+   "code": "BT1718",
+   "trials": 1,
+   "first_registered": "2018-01-18",
+   "trials_naming_the_target": 1,
+   "trials_calling_it_an_adc": 0
+  },
+  "SLC44A4": {
+   "code": "ASG-5ME",
+   "trials": 2,
+   "first_registered": "2010-07-19",
+   "trials_naming_the_target": 0,
+   "trials_calling_it_an_adc": 0
+  }
+ }
+}
