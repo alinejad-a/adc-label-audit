@@ -119,7 +119,8 @@ textarea:focus,button:focus-visible,input:focus-visible,select:focus-visible,a:f
 svg{display:block;max-width:100%;height:auto;overflow:visible}
 svg text{font-family:var(--ui)}
 svg .hot{cursor:pointer}
-#stripSvg{touch-action:pan-y;cursor:ew-resize}
+#stripSvg{touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+svg text{user-select:none;-webkit-user-select:none}
 #datesSvg circle{transition:cy .55s cubic-bezier(.3,.7,.2,1),r .15s,opacity .3s}
 #datesSvg #dMed,#datesSvg #dMedT{transition:transform .55s cubic-bezier(.3,.7,.2,1)}
 
@@ -874,10 +875,13 @@ function buildStrip(){
     const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width;
     setN(nFromCount(Math.round(inv(px))));
   };
-  svg.addEventListener("pointerdown", e => { drag = true; svg.setPointerCapture(e.pointerId); move(e); });
+  svg.addEventListener("pointerdown", e => {
+    const g = e.target.dataset && e.target.dataset.g;
+    if (g != null) { $("find").value = G[+g][0]; pick(+g); return; }      // a target's dot selects the gene; anywhere else moves the cut-off
+    e.preventDefault(); drag = true; svg.setPointerCapture(e.pointerId); move(e);
+  });
   svg.addEventListener("pointermove", e => { if (drag) move(e); });
   ["pointerup", "pointercancel"].forEach(ev => svg.addEventListener(ev, () => { drag = false; }));
-  svg.addEventListener("click", e => { const g = e.target.dataset && e.target.dataset.g; if (g != null) pick(+g); });
 }
 
 let roc = null;
